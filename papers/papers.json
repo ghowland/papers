@@ -34,7 +34,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.857991+00:00"
+    "extracted_at": "2026-12-06T11:17:22.635654+00:00"
   },
   {
     "file_path": "papers/BODY/HOWL-BODY-2-2026/manuscript.md",
@@ -69,7 +69,7 @@
       "errors": [],
       "warnings": []
     },
-    "extracted_at": "2026-12-06T10:04:48.858037+00:00"
+    "extracted_at": "2026-12-06T11:17:22.635702+00:00"
   },
   {
     "file_path": "papers/COMP/HOWL-COMP-1-2026/manuscript.md",
@@ -109,7 +109,7 @@
       "errors": [],
       "warnings": []
     },
-    "extracted_at": "2026-12-06T10:04:48.858052+00:00"
+    "extracted_at": "2026-12-06T11:17:22.635717+00:00"
   },
   {
     "file_path": "papers/COMP/HOWL-COMP-10-2026/manuscript.md",
@@ -156,7 +156,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858066+00:00"
+    "extracted_at": "2026-12-06T11:17:22.635731+00:00"
   },
   {
     "file_path": "papers/COMP/HOWL-COMP-11-2026/manuscript.md",
@@ -204,7 +204,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858079+00:00"
+    "extracted_at": "2026-12-06T11:17:22.635744+00:00"
   },
   {
     "file_path": "papers/COMP/HOWL-COMP-12-2026/manuscript.md",
@@ -253,7 +253,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858092+00:00"
+    "extracted_at": "2026-12-06T11:17:22.635756+00:00"
   },
   {
     "file_path": "papers/COMP/HOWL-COMP-13-2026/manuscript.md",
@@ -302,7 +302,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858105+00:00"
+    "extracted_at": "2026-12-06T11:17:22.635770+00:00"
   },
   {
     "file_path": "papers/COMP/HOWL-COMP-14-2026/manuscript.md",
@@ -353,7 +353,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858124+00:00"
+    "extracted_at": "2026-12-06T11:17:22.635783+00:00"
   },
   {
     "file_path": "papers/COMP/HOWL-COMP-15-2026/manuscript.md",
@@ -388,7 +388,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858140+00:00"
+    "extracted_at": "2026-12-06T11:17:22.635796+00:00"
   },
   {
     "file_path": "papers/COMP/HOWL-COMP-16-2026/manuscript.md",
@@ -432,7 +432,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858154+00:00"
+    "extracted_at": "2026-12-06T11:17:22.635809+00:00"
   },
   {
     "file_path": "papers/COMP/HOWL-COMP-17-2026/manuscript.md",
@@ -468,7 +468,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858167+00:00"
+    "extracted_at": "2026-12-06T11:17:22.635822+00:00"
   },
   {
     "file_path": "papers/COMP/HOWL-COMP-18-2026/manuscript.md",
@@ -513,7 +513,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858180+00:00"
+    "extracted_at": "2026-12-06T11:17:22.635835+00:00"
   },
   {
     "file_path": "papers/COMP/HOWL-COMP-19-2026/manuscript.md",
@@ -549,7 +549,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858192+00:00"
+    "extracted_at": "2026-12-06T11:17:22.635848+00:00"
   },
   {
     "file_path": "papers/COMP/HOWL-COMP-2-2026/manuscript.md",
@@ -589,7 +589,7 @@
       "errors": [],
       "warnings": []
     },
-    "extracted_at": "2026-12-06T10:04:48.858205+00:00"
+    "extracted_at": "2026-12-06T11:17:22.635860+00:00"
   },
   {
     "file_path": "papers/COMP/HOWL-COMP-3-2026/manuscript.md",
@@ -631,7 +631,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858217+00:00"
+    "extracted_at": "2026-12-06T11:17:22.635873+00:00"
   },
   {
     "file_path": "papers/COMP/HOWL-COMP-4-2026/manuscript.md",
@@ -673,7 +673,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858234+00:00"
+    "extracted_at": "2026-12-06T11:17:22.635885+00:00"
   },
   {
     "file_path": "papers/COMP/HOWL-COMP-5-2026/manuscript.md",
@@ -713,7 +713,7 @@
       "errors": [],
       "warnings": []
     },
-    "extracted_at": "2026-12-06T10:04:48.858246+00:00"
+    "extracted_at": "2026-12-06T11:17:22.635898+00:00"
   },
   {
     "file_path": "papers/COMP/HOWL-COMP-6-2026/manuscript.md",
@@ -756,7 +756,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858259+00:00"
+    "extracted_at": "2026-12-06T11:17:22.635911+00:00"
   },
   {
     "file_path": "papers/COMP/HOWL-COMP-7-2026/manuscript.md",
@@ -800,7 +800,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858271+00:00"
+    "extracted_at": "2026-12-06T11:17:22.635924+00:00"
   },
   {
     "file_path": "papers/COMP/HOWL-COMP-8-2026/manuscript.md",
@@ -843,7 +843,7 @@
       "errors": [],
       "warnings": []
     },
-    "extracted_at": "2026-12-06T10:04:48.858283+00:00"
+    "extracted_at": "2026-12-06T11:17:22.635936+00:00"
   },
   {
     "file_path": "papers/COMP/HOWL-COMP-9-2026/manuscript.md",
@@ -889,7 +889,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858295+00:00"
+    "extracted_at": "2026-12-06T11:17:22.635948+00:00"
   },
   {
     "file_path": "papers/CULT/HOWL-CULT-1-2026/manuscript.md",
@@ -929,7 +929,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858307+00:00"
+    "extracted_at": "2026-12-06T11:17:22.635961+00:00"
   },
   {
     "file_path": "papers/CULT/HOWL-CULT-10-2026/manuscript.md",
@@ -967,7 +967,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858319+00:00"
+    "extracted_at": "2026-12-06T11:17:22.635973+00:00"
   },
   {
     "file_path": "papers/CULT/HOWL-CULT-11-2026/manuscript.md",
@@ -1004,7 +1004,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858332+00:00"
+    "extracted_at": "2026-12-06T11:17:22.635985+00:00"
   },
   {
     "file_path": "papers/CULT/HOWL-CULT-12-2026/manuscript.md",
@@ -1054,7 +1054,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858344+00:00"
+    "extracted_at": "2026-12-06T11:17:22.635998+00:00"
   },
   {
     "file_path": "papers/CULT/HOWL-CULT-13-2026/manuscript.md",
@@ -1103,7 +1103,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858357+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636010+00:00"
   },
   {
     "file_path": "papers/CULT/HOWL-CULT-14-2026/manuscript.md",
@@ -1152,7 +1152,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858369+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636022+00:00"
   },
   {
     "file_path": "papers/CULT/HOWL-CULT-15-2026/manuscript.md",
@@ -1203,7 +1203,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858385+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636035+00:00"
   },
   {
     "file_path": "papers/CULT/HOWL-CULT-16-2026/manuscript.md",
@@ -1255,7 +1255,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858397+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636048+00:00"
   },
   {
     "file_path": "papers/CULT/HOWL-CULT-17-2026/manuscript.md",
@@ -1309,7 +1309,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858409+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636060+00:00"
   },
   {
     "file_path": "papers/CULT/HOWL-CULT-18-2026/manuscript.md",
@@ -1365,7 +1365,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858422+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636073+00:00"
   },
   {
     "file_path": "papers/CULT/HOWL-CULT-2-2026/manuscript.md",
@@ -1406,7 +1406,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858435+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636085+00:00"
   },
   {
     "file_path": "papers/CULT/HOWL-CULT-3-2026/manuscript.md",
@@ -1449,7 +1449,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858447+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636097+00:00"
   },
   {
     "file_path": "papers/CULT/HOWL-CULT-4-2026/manuscript.md",
@@ -1493,7 +1493,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858461+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636109+00:00"
   },
   {
     "file_path": "papers/CULT/HOWL-CULT-5-2026/manuscript.md",
@@ -1538,7 +1538,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858473+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636121+00:00"
   },
   {
     "file_path": "papers/CULT/HOWL-CULT-6-2026/manuscript.md",
@@ -1584,7 +1584,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858486+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636134+00:00"
   },
   {
     "file_path": "papers/CULT/HOWL-CULT-7-2026/manuscript.md",
@@ -1632,7 +1632,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858499+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636146+00:00"
   },
   {
     "file_path": "papers/CULT/HOWL-CULT-8-2026/manuscript.md",
@@ -1682,7 +1682,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858511+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636158+00:00"
   },
   {
     "file_path": "papers/CULT/HOWL-CULT-9-2026/manuscript.md",
@@ -1733,7 +1733,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858524+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636170+00:00"
   },
   {
     "file_path": "papers/DATA/HOWL-DATA-1-2026/manuscript.md",
@@ -1772,7 +1772,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858537+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636183+00:00"
   },
   {
     "file_path": "papers/DATA/HOWL-DATA-2-2026/manuscript.md",
@@ -1811,7 +1811,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858549+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636195+00:00"
   },
   {
     "file_path": "papers/DATA/HOWL-DATA-3-2026/manuscript.md",
@@ -1851,7 +1851,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858562+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636207+00:00"
   },
   {
     "file_path": "papers/DATA/HOWL-DATA-4-2026/manuscript.md",
@@ -1893,7 +1893,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858574+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636219+00:00"
   },
   {
     "file_path": "papers/DATA/HOWL-DATA-5-2026/manuscript.md",
@@ -1935,7 +1935,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858586+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636232+00:00"
   },
   {
     "file_path": "papers/DATA/HOWL-DATA-6-2026/manuscript.md",
@@ -1988,7 +1988,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858598+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636243+00:00"
   },
   {
     "file_path": "papers/DATA/HOWL-DATA-7-2026/manuscript.md",
@@ -2032,7 +2032,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858611+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636256+00:00"
   },
   {
     "file_path": "papers/DISC/HOWL-DISC-1-2026/manuscript.md",
@@ -2069,7 +2069,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858623+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636268+00:00"
   },
   {
     "file_path": "papers/DISC/HOWL-DISC-10-2026/manuscript.md",
@@ -2109,7 +2109,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858636+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636280+00:00"
   },
   {
     "file_path": "papers/DISC/HOWL-DISC-11-2026/manuscript.md",
@@ -2150,7 +2150,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858648+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636293+00:00"
   },
   {
     "file_path": "papers/DISC/HOWL-DISC-12-2026/manuscript.md",
@@ -2193,7 +2193,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858660+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636305+00:00"
   },
   {
     "file_path": "papers/DISC/HOWL-DISC-13-2026/manuscript.md",
@@ -2234,7 +2234,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858672+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636316+00:00"
   },
   {
     "file_path": "papers/DISC/HOWL-DISC-14-2026/manuscript.md",
@@ -2275,7 +2275,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858684+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636328+00:00"
   },
   {
     "file_path": "papers/DISC/HOWL-DISC-2-2026/manuscript.md",
@@ -2311,7 +2311,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858697+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636340+00:00"
   },
   {
     "file_path": "papers/DISC/HOWL-DISC-3-2026/manuscript.md",
@@ -2353,7 +2353,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858709+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636351+00:00"
   },
   {
     "file_path": "papers/DISC/HOWL-DISC-4-2026/manuscript.md",
@@ -2397,7 +2397,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858720+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636363+00:00"
   },
   {
     "file_path": "papers/DISC/HOWL-DISC-5-2026/manuscript.md",
@@ -2441,7 +2441,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858733+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636375+00:00"
   },
   {
     "file_path": "papers/DISC/HOWL-DISC-6-2026/manuscript.md",
@@ -2484,7 +2484,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858745+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636387+00:00"
   },
   {
     "file_path": "papers/DISC/HOWL-DISC-7-2026/manuscript.md",
@@ -2525,7 +2525,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858757+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636424+00:00"
   },
   {
     "file_path": "papers/DISC/HOWL-DISC-8-2026/manuscript.md",
@@ -2567,7 +2567,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858769+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636447+00:00"
   },
   {
     "file_path": "papers/DISC/HOWL-DISC-9-2026/manuscript.md",
@@ -2610,7 +2610,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858782+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636461+00:00"
   },
   {
     "file_path": "papers/ENG/HOWL-ENG-1-2026/manuscript.md",
@@ -2647,7 +2647,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858796+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636475+00:00"
   },
   {
     "file_path": "papers/ENG/HOWL-ENG-2-2026/manuscript.md",
@@ -2687,7 +2687,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858810+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636487+00:00"
   },
   {
     "file_path": "papers/ENG/HOWL-ENG-3-2026/manuscript.md",
@@ -2727,7 +2727,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858824+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636500+00:00"
   },
   {
     "file_path": "papers/GAME/HOWL-GAME-1-2026/manuscript.md",
@@ -2768,7 +2768,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858836+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636512+00:00"
   },
   {
     "file_path": "papers/GAME/HOWL-GAME-2-2026/manuscript.md",
@@ -2804,7 +2804,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858848+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636525+00:00"
   },
   {
     "file_path": "papers/GAME/HOWL-GAME-3-2026/manuscript.md",
@@ -2839,7 +2839,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858861+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636537+00:00"
   },
   {
     "file_path": "papers/GAME/HOWL-GAME-4-2026/manuscript.md",
@@ -2876,7 +2876,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858873+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636549+00:00"
   },
   {
     "file_path": "papers/GAME/HOWL-GAME-5-2026/manuscript.md",
@@ -2914,7 +2914,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858904+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636562+00:00"
   },
   {
     "file_path": "papers/INFO/HOWL-INFO-1-2026/manuscript.md",
@@ -2953,7 +2953,7 @@
       "errors": [],
       "warnings": []
     },
-    "extracted_at": "2026-12-06T10:04:48.858927+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636574+00:00"
   },
   {
     "file_path": "papers/INFO/HOWL-INFO-10-2026/manuscript.md",
@@ -2998,7 +2998,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858941+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636586+00:00"
   },
   {
     "file_path": "papers/INFO/HOWL-INFO-11-2026/manuscript.md",
@@ -3047,7 +3047,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858954+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636598+00:00"
   },
   {
     "file_path": "papers/INFO/HOWL-INFO-12-2026/manuscript.md",
@@ -3097,7 +3097,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858966+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636610+00:00"
   },
   {
     "file_path": "papers/INFO/HOWL-INFO-13-2026/manuscript.md",
@@ -3147,7 +3147,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858979+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636622+00:00"
   },
   {
     "file_path": "papers/INFO/HOWL-INFO-14-2026/manuscript.md",
@@ -3191,7 +3191,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.858992+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636635+00:00"
   },
   {
     "file_path": "papers/INFO/HOWL-INFO-15-2026/manuscript.md",
@@ -3236,7 +3236,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859004+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636647+00:00"
   },
   {
     "file_path": "papers/INFO/HOWL-INFO-16-2026/manuscript.md",
@@ -3282,7 +3282,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859016+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636659+00:00"
   },
   {
     "file_path": "papers/INFO/HOWL-INFO-17-2026/manuscript.md",
@@ -3328,7 +3328,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859028+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636671+00:00"
   },
   {
     "file_path": "papers/INFO/HOWL-INFO-18-2026/manuscript.md",
@@ -3367,7 +3367,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859040+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636683+00:00"
   },
   {
     "file_path": "papers/INFO/HOWL-INFO-2-2026/manuscript.md",
@@ -3406,7 +3406,7 @@
       "errors": [],
       "warnings": []
     },
-    "extracted_at": "2026-12-06T10:04:48.859052+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636695+00:00"
   },
   {
     "file_path": "papers/INFO/HOWL-INFO-3-2026/manuscript.md",
@@ -3484,7 +3484,7 @@
       "errors": [],
       "warnings": []
     },
-    "extracted_at": "2026-12-06T10:04:48.859064+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636707+00:00"
   },
   {
     "file_path": "papers/INFO/HOWL-INFO-4-2026/manuscript.md",
@@ -3524,7 +3524,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859076+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636719+00:00"
   },
   {
     "file_path": "papers/INFO/HOWL-INFO-5-2026/manuscript.md",
@@ -3568,7 +3568,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859088+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636731+00:00"
   },
   {
     "file_path": "papers/INFO/HOWL-INFO-6-2026/manuscript.md",
@@ -3607,7 +3607,7 @@
       "errors": [],
       "warnings": []
     },
-    "extracted_at": "2026-12-06T10:04:48.859101+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636742+00:00"
   },
   {
     "file_path": "papers/INFO/HOWL-INFO-7-2026/manuscript.md",
@@ -3647,7 +3647,7 @@
       "errors": [],
       "warnings": []
     },
-    "extracted_at": "2026-12-06T10:04:48.859113+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636754+00:00"
   },
   {
     "file_path": "papers/INFO/HOWL-INFO-8-2026/manuscript.md",
@@ -3688,7 +3688,7 @@
       "errors": [],
       "warnings": []
     },
-    "extracted_at": "2026-12-06T10:04:48.859125+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636767+00:00"
   },
   {
     "file_path": "papers/INFO/HOWL-INFO-9-2026/manuscript.md",
@@ -3730,7 +3730,7 @@
       "errors": [],
       "warnings": []
     },
-    "extracted_at": "2026-12-06T10:04:48.859138+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636779+00:00"
   },
   {
     "file_path": "papers/INFRA/HOWL-INFRA-1-2026/manuscript.md",
@@ -3766,7 +3766,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859150+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636791+00:00"
   },
   {
     "file_path": "papers/INFRA/HOWL-INFRA-2-2026/manuscript.md",
@@ -3805,7 +3805,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859163+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636803+00:00"
   },
   {
     "file_path": "papers/INFRA/HOWL-INFRA-3-2026/manuscript.md",
@@ -3845,7 +3845,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859176+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636815+00:00"
   },
   {
     "file_path": "papers/INFRA/HOWL-INFRA-4-2026/manuscript.md",
@@ -3886,7 +3886,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859189+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636827+00:00"
   },
   {
     "file_path": "papers/INFRA/HOWL-INFRA-5-2026/manuscript.md",
@@ -3928,7 +3928,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859202+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636839+00:00"
   },
   {
     "file_path": "papers/INFRA/HOWL-INFRA-6-2026/manuscript.md",
@@ -3971,7 +3971,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859214+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636851+00:00"
   },
   {
     "file_path": "papers/INFRA/HOWL-INFRA-7-2026/manuscript.md",
@@ -4015,7 +4015,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859227+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636863+00:00"
   },
   {
     "file_path": "papers/INFRA/HOWL-INFRA-8-2026/manuscript.md",
@@ -4060,7 +4060,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859239+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636875+00:00"
   },
   {
     "file_path": "papers/INFRA/HOWL-INFRA-9-2026/manuscript.md",
@@ -4106,7 +4106,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859252+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636888+00:00"
   },
   {
     "file_path": "papers/LLM/HOWL-LLM-1-2026/manuscript.md",
@@ -4150,7 +4150,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859265+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636900+00:00"
   },
   {
     "file_path": "papers/LLM/HOWL-LLM-10-2026/manuscript.md",
@@ -4185,7 +4185,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859277+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636912+00:00"
   },
   {
     "file_path": "papers/LLM/HOWL-LLM-11-2026/manuscript.md",
@@ -4223,7 +4223,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859293+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636924+00:00"
   },
   {
     "file_path": "papers/LLM/HOWL-LLM-12-2026/manuscript.md",
@@ -4264,7 +4264,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859305+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636935+00:00"
   },
   {
     "file_path": "papers/LLM/HOWL-LLM-13-2026/manuscript.md",
@@ -4300,7 +4300,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859317+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636947+00:00"
   },
   {
     "file_path": "papers/LLM/HOWL-LLM-14-2026/manuscript.md",
@@ -4334,7 +4334,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859329+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636959+00:00"
   },
   {
     "file_path": "papers/LLM/HOWL-LLM-2-2026/manuscript.md",
@@ -4369,7 +4369,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859341+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636971+00:00"
   },
   {
     "file_path": "papers/LLM/HOWL-LLM-3-2026/manuscript.md",
@@ -4408,7 +4408,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859353+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636982+00:00"
   },
   {
     "file_path": "papers/LLM/HOWL-LLM-4-2026/manuscript.md",
@@ -4447,7 +4447,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859432+00:00"
+    "extracted_at": "2026-12-06T11:17:22.636994+00:00"
   },
   {
     "file_path": "papers/LLM/HOWL-LLM-5-2026/manuscript.md",
@@ -4487,7 +4487,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859461+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637006+00:00"
   },
   {
     "file_path": "papers/LLM/HOWL-LLM-6-2026/manuscript.md",
@@ -4529,7 +4529,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859476+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637018+00:00"
   },
   {
     "file_path": "papers/LLM/HOWL-LLM-7-2026/manuscript.md",
@@ -4571,7 +4571,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859489+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637029+00:00"
   },
   {
     "file_path": "papers/LLM/HOWL-LLM-8-2026/manuscript.md",
@@ -4620,7 +4620,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859502+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637041+00:00"
   },
   {
     "file_path": "papers/LLM/HOWL-LLM-9-2026/manuscript.md",
@@ -4660,7 +4660,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859515+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637053+00:00"
   },
   {
     "file_path": "papers/LYRIC/HOWL-LYRIC-1-2026/manuscript.md",
@@ -4700,7 +4700,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859527+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637064+00:00"
   },
   {
     "file_path": "papers/LYRIC/HOWL-LYRIC-2-2026/manuscript.md",
@@ -4741,7 +4741,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859539+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637076+00:00"
   },
   {
     "file_path": "papers/MATH/HOWL-MATH-1-2026/manuscript.md",
@@ -4781,7 +4781,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859552+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637088+00:00"
   },
   {
     "file_path": "papers/MATH/HOWL-MATH-10-2026/manuscript.md",
@@ -4824,7 +4824,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859564+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637100+00:00"
   },
   {
     "file_path": "papers/MATH/HOWL-MATH-11-2026/manuscript.md",
@@ -4865,7 +4865,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859577+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637112+00:00"
   },
   {
     "file_path": "papers/MATH/HOWL-MATH-12-2026/manuscript.md",
@@ -4905,7 +4905,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859589+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637125+00:00"
   },
   {
     "file_path": "papers/MATH/HOWL-MATH-13-2026/manuscript.md",
@@ -4947,7 +4947,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859602+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637137+00:00"
   },
   {
     "file_path": "papers/MATH/HOWL-MATH-14-2026/manuscript.md",
@@ -4987,7 +4987,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859614+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637150+00:00"
   },
   {
     "file_path": "papers/MATH/HOWL-MATH-15-2026/manuscript.md",
@@ -5028,7 +5028,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859626+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637162+00:00"
   },
   {
     "file_path": "papers/MATH/HOWL-MATH-16-2026/manuscript.md",
@@ -5071,7 +5071,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859638+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637175+00:00"
   },
   {
     "file_path": "papers/MATH/HOWL-MATH-17-2026/manuscript.md",
@@ -5115,7 +5115,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859651+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637186+00:00"
   },
   {
     "file_path": "papers/MATH/HOWL-MATH-18-2026/manuscript.md",
@@ -5160,7 +5160,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859663+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637198+00:00"
   },
   {
     "file_path": "papers/MATH/HOWL-MATH-19-2026/manuscript.md",
@@ -5206,7 +5206,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859675+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637209+00:00"
   },
   {
     "file_path": "papers/MATH/HOWL-MATH-2-2026/manuscript.md",
@@ -5247,7 +5247,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859687+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637221+00:00"
   },
   {
     "file_path": "papers/MATH/HOWL-MATH-20-2026/manuscript.md",
@@ -5294,7 +5294,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859700+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637234+00:00"
   },
   {
     "file_path": "papers/MATH/HOWL-MATH-21-2026/manuscript.md",
@@ -5329,7 +5329,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859712+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637246+00:00"
   },
   {
     "file_path": "papers/MATH/HOWL-MATH-3-2026/manuscript.md",
@@ -5373,7 +5373,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859724+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637258+00:00"
   },
   {
     "file_path": "papers/MATH/HOWL-MATH-4-2026/manuscript.md",
@@ -5414,7 +5414,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859737+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637270+00:00"
   },
   {
     "file_path": "papers/MATH/HOWL-MATH-5-2026/manuscript.md",
@@ -5456,7 +5456,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859750+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637283+00:00"
   },
   {
     "file_path": "papers/MATH/HOWL-MATH-6-2026/manuscript.md",
@@ -5499,7 +5499,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859763+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637295+00:00"
   },
   {
     "file_path": "papers/MATH/HOWL-MATH-7-2026/manuscript.md",
@@ -5540,7 +5540,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859776+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637307+00:00"
   },
   {
     "file_path": "papers/MATH/HOWL-MATH-8-2026/manuscript.md",
@@ -5582,7 +5582,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859788+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637319+00:00"
   },
   {
     "file_path": "papers/MATH/HOWL-MATH-9-2026/manuscript.md",
@@ -5624,7 +5624,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859800+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637333+00:00"
   },
   {
     "file_path": "papers/NET/HOWL-NET-1-2026/manuscript.md",
@@ -5662,7 +5662,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859812+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637347+00:00"
   },
   {
     "file_path": "papers/NET/HOWL-NET-2-2026/manuscript.md",
@@ -5701,7 +5701,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859825+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637359+00:00"
   },
   {
     "file_path": "papers/NET/HOWL-NET-3-2026/manuscript.md",
@@ -5741,7 +5741,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859837+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637371+00:00"
   },
   {
     "file_path": "papers/NET/HOWL-NET-4-2026/manuscript.md",
@@ -5784,7 +5784,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859849+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637383+00:00"
   },
   {
     "file_path": "papers/NET/HOWL-NET-5-2026/manuscript.md",
@@ -5828,7 +5828,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859861+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637423+00:00"
   },
   {
     "file_path": "papers/NEURO/HOWL-NEURO-1-2026/manuscript.md",
@@ -5864,7 +5864,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859873+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637444+00:00"
   },
   {
     "file_path": "papers/NEURO/HOWL-NEURO-2-2026/manuscript.md",
@@ -5900,7 +5900,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859902+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637458+00:00"
   },
   {
     "file_path": "papers/NEURO/HOWL-NEURO-3-2026/manuscript.md",
@@ -5939,7 +5939,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859924+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637470+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-1-2026/manuscript.md",
@@ -5976,7 +5976,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859938+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637482+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-10-2026/manuscript.md",
@@ -6019,7 +6019,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859951+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637494+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-11-2026/manuscript.md",
@@ -6065,7 +6065,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859964+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637507+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-12-2026/manuscript.md",
@@ -6111,7 +6111,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.859977+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637520+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-13-2026/manuscript.md",
@@ -6158,7 +6158,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860039+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637532+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-14-2026/manuscript.md",
@@ -6206,7 +6206,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860068+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637544+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-15-2026/manuscript.md",
@@ -6254,7 +6254,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860084+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637556+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-16-2026/manuscript.md",
@@ -6305,7 +6305,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860099+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637569+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-17-2026/manuscript.md",
@@ -6356,7 +6356,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860114+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637580+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-18-2026/manuscript.md",
@@ -6408,7 +6408,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860131+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637594+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-19-2026/manuscript.md",
@@ -6461,7 +6461,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860143+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637606+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-2-2026/manuscript.md",
@@ -6499,7 +6499,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860156+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637618+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-20-2026/manuscript.md",
@@ -6553,7 +6553,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860168+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637630+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-21-2026/manuscript.md",
@@ -6608,7 +6608,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860180+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637642+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-22-2026/manuscript.md",
@@ -6664,7 +6664,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860193+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637653+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-23-2026/manuscript.md",
@@ -6721,7 +6721,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860205+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637666+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-24-2026/manuscript.md",
@@ -6763,7 +6763,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860217+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637678+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-25-2026/manuscript.md",
@@ -6806,7 +6806,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860229+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637690+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-26-2026/manuscript.md",
@@ -6850,7 +6850,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860245+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637701+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-27-2026/manuscript.md",
@@ -6895,7 +6895,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860258+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637714+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-28-2026/manuscript.md",
@@ -6941,7 +6941,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860270+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637725+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-29-2026/manuscript.md",
@@ -6988,7 +6988,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860282+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637737+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-3-2026/manuscript.md",
@@ -7029,7 +7029,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860295+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637750+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-30-2026/manuscript.md",
@@ -7077,7 +7077,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860307+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637762+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-31-2026/manuscript.md",
@@ -7122,7 +7122,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860320+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637774+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-32-2026/manuscript.md",
@@ -7165,7 +7165,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860332+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637786+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-33-2026/manuscript.md",
@@ -7206,7 +7206,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860345+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637799+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-34-2026/manuscript.md",
@@ -7250,7 +7250,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860357+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637812+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-35-2026/manuscript.md",
@@ -7293,7 +7293,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860370+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637824+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-36-2026/manuscript.md",
@@ -7333,7 +7333,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860383+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637837+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-37-2026/manuscript.md",
@@ -7374,7 +7374,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860395+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637849+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-38-2026/manuscript.md",
@@ -7416,7 +7416,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860408+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637861+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-39-2026/manuscript.md",
@@ -7459,7 +7459,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860420+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637873+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-4-2026/manuscript.md",
@@ -7501,7 +7501,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860432+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637885+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-40-2026/manuscript.md",
@@ -7546,7 +7546,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860445+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637897+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-41-2026/manuscript.md",
@@ -7589,7 +7589,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860457+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637909+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-42-2026/manuscript.md",
@@ -7630,7 +7630,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860469+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637921+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-43-2026/manuscript.md",
@@ -7671,7 +7671,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860480+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637933+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-44-2026/manuscript.md",
@@ -7713,7 +7713,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860492+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637946+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-45-2026/manuscript.md",
@@ -7756,7 +7756,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860504+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637957+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-46-2026/manuscript.md",
@@ -7797,7 +7797,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860516+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637970+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-47-2026/manuscript.md",
@@ -7839,7 +7839,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860529+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637982+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-48-2026/manuscript.md",
@@ -7881,7 +7881,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860541+00:00"
+    "extracted_at": "2026-12-06T11:17:22.637994+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-49-2026/manuscript.md",
@@ -7925,7 +7925,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860553+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638006+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-5-2026/manuscript.md",
@@ -7969,7 +7969,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860565+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638018+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-50-2026/manuscript.md",
@@ -8010,7 +8010,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860577+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638030+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-51-2026/manuscript.md",
@@ -8051,7 +8051,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860589+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638042+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-52-2026/manuscript.md",
@@ -8092,7 +8092,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860601+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638055+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-53-2026/manuscript.md",
@@ -8133,7 +8133,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860614+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638067+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-54-2026/manuscript.md",
@@ -8171,7 +8171,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860625+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638079+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-55-2026/manuscript.md",
@@ -8218,7 +8218,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860638+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638091+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-56-2026/manuscript.md",
@@ -8264,7 +8264,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860650+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638103+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-57-2026/manuscript.md",
@@ -8302,7 +8302,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860661+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638115+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-58-2026/manuscript.md",
@@ -8347,7 +8347,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860674+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638127+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-59-2026/manuscript.md",
@@ -8382,7 +8382,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860686+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638139+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-6-2026/manuscript.md",
@@ -8427,7 +8427,44 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860698+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638151+00:00"
+  },
+  {
+    "file_path": "papers/PHYS/HOWL-PHYS-60-2026/manuscript.md",
+    "paper_id": "HOWL-PHYS-60-2026",
+    "subject": "PHYS",
+    "number": 60,
+    "year": 2026,
+    "title": "The Channel Budget: Entanglement Limits from Discrete Quantum Exchange",
+    "key_result": null,
+    "skip": false,
+    "subtitle": "Bilateral Channel Maximums Across the Standard Model, the PCTRM Remainder-Budget Derivation, and Computational Proof via VDR Exact Arithmetic",
+    "doi": {
+      "raw": "10.5281/zenodo.zzz",
+      "is_stub": true,
+      "zenodo_id": null,
+      "status": "draft"
+    },
+    "frontmatter": {
+      "Registry": "HOWL-PHYS-60-2026",
+      "Series Path": "[HOWL-MATH-1-2026] → [HOWL-MATH-11-2026] → [HOWL-MATH-12-2026] → [HOWL-PHYS-50-2026] → [HOWL-PHYS-52-2026] → [HOWL-PHYS-53-2026] → [HOWL-PHYS-54-2026] → [HOWL-PHYS-58-2026] → [HOWL-PHYS-59-2026] → [HOWL-PHYS-60-2026]",
+      "Date": "December, 2026",
+      "DOI": "10.5281/zenodo.zzz",
+      "Domain": "Quantum Information Theory / Discrete Substrate Physics / Exact Computational Methods",
+      "AI Usage Disclosure": "Only top metadata, figure captions, references, and copyright sections edited by the author. All paper content was LLM-generated using Anthropic's Claude Opus 4.6."
+    },
+    "abstract": null,
+    "dependencies": [],
+    "validation": {
+      "is_valid": true,
+      "errors": [],
+      "warnings": [
+        "DOI is stub (.zzz)",
+        "Missing ::: {#refs} ::: delimiter",
+        "No abstract section found"
+      ]
+    },
+    "extracted_at": "2026-12-06T11:17:22.638162+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-7-2026/manuscript.md",
@@ -8469,7 +8506,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860711+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638174+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-8-2026/manuscript.md",
@@ -8511,7 +8548,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860723+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638185+00:00"
   },
   {
     "file_path": "papers/PHYS/HOWL-PHYS-9-2026/manuscript.md",
@@ -8555,7 +8592,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860735+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638197+00:00"
   },
   {
     "file_path": "papers/SOPH/HOWL-SOPH-1-2026/manuscript.md",
@@ -8588,7 +8625,7 @@
       "errors": [],
       "warnings": []
     },
-    "extracted_at": "2026-12-06T10:04:48.860749+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638208+00:00"
   },
   {
     "file_path": "papers/SOPH/HOWL-SOPH-2-2026/manuscript.md",
@@ -8631,7 +8668,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860761+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638220+00:00"
   },
   {
     "file_path": "papers/SOPH/HOWL-SOPH-3-2026/manuscript.md",
@@ -8663,7 +8700,7 @@
       "errors": [],
       "warnings": []
     },
-    "extracted_at": "2026-12-06T10:04:48.860774+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638232+00:00"
   },
   {
     "file_path": "papers/USER/HOWL-USER-1-2026/manuscript.md",
@@ -8707,7 +8744,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860787+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638244+00:00"
   },
   {
     "file_path": "papers/USER/HOWL-USER-2-2026/manuscript.md",
@@ -8747,7 +8784,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860800+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638255+00:00"
   },
   {
     "file_path": "papers/USER/HOWL-USER-3-2026/manuscript.md",
@@ -8788,7 +8825,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860812+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638267+00:00"
   },
   {
     "file_path": "papers/USER/HOWL-USER-4-2026/manuscript.md",
@@ -8830,7 +8867,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860824+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638278+00:00"
   },
   {
     "file_path": "papers/USER/HOWL-USER-5-2026/manuscript.md",
@@ -8873,7 +8910,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860837+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638290+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-1-2026/manuscript.md",
@@ -8907,7 +8944,7 @@
         "Missing ## References section"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860849+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638303+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-10-2026/manuscript.md",
@@ -8956,7 +8993,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860862+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638317+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-11-2026/manuscript.md",
@@ -9007,7 +9044,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860875+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638331+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-12-2026/manuscript.md",
@@ -9059,7 +9096,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860887+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638344+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-13-2026/manuscript.md",
@@ -9112,7 +9149,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860901+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638356+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-14-2026/manuscript.md",
@@ -9165,7 +9202,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860933+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638368+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-15-2026/manuscript.md",
@@ -9219,7 +9256,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860954+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638379+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-16-2026/manuscript.md",
@@ -9274,7 +9311,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860968+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638391+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-17-2026/manuscript.md",
@@ -9317,7 +9354,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860980+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638431+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-18-2026/manuscript.md",
@@ -9362,7 +9399,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.860993+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638452+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-19-2026/manuscript.md",
@@ -9408,7 +9445,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.861006+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638465+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-2-2026/manuscript.md",
@@ -9443,7 +9480,7 @@
       "errors": [],
       "warnings": []
     },
-    "extracted_at": "2026-12-06T10:04:48.861018+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638478+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-20-2026/manuscript.md",
@@ -9489,7 +9526,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.861030+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638490+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-21-2026/manuscript.md",
@@ -9533,7 +9570,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.861043+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638502+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-22-2026/manuscript.md",
@@ -9579,7 +9616,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.861055+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638514+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-23-2026/manuscript.md",
@@ -9626,7 +9663,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.861067+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638526+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-24-2026/manuscript.md",
@@ -9672,7 +9709,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.861080+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638538+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-25-2026/manuscript.md",
@@ -9723,7 +9760,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.861092+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638550+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-26-2026/manuscript.md",
@@ -9770,7 +9807,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.861105+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638561+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-27-2026/manuscript.md",
@@ -9818,7 +9855,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.861117+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638573+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-28-2026/manuscript.md",
@@ -9867,7 +9904,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.861129+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638584+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-29-2026/manuscript.md",
@@ -9917,7 +9954,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.861141+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638596+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-3-2026/manuscript.md",
@@ -9958,7 +9995,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.861153+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638608+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-30-2026/manuscript.md",
@@ -10009,7 +10046,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.861166+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638619+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-31-2026/manuscript.md",
@@ -10061,7 +10098,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.861178+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638631+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-32-2026/manuscript.md",
@@ -10115,7 +10152,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.861190+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638643+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-33-2026/manuscript.md",
@@ -10168,7 +10205,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.861202+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638655+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-34-2026/manuscript.md",
@@ -10231,7 +10268,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.861215+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638667+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-35-2026/manuscript.md",
@@ -10290,7 +10327,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.861228+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638678+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-36-2026/manuscript.md",
@@ -10344,7 +10381,7 @@
         "No abstract section found"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.861240+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638690+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-4-2026/manuscript.md",
@@ -10386,7 +10423,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.861252+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638703+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-5-2026/manuscript.md",
@@ -10430,7 +10467,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.861264+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638715+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-6-2026/manuscript.md",
@@ -10475,7 +10512,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.861277+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638728+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-7-2026/manuscript.md",
@@ -10521,7 +10558,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.861289+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638740+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-8-2026/manuscript.md",
@@ -10568,7 +10605,7 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.861302+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638752+00:00"
   },
   {
     "file_path": "papers/VDR/HOWL-VDR-9-2026/manuscript.md",
@@ -10616,6 +10653,6 @@
         "Missing ::: {#refs} ::: delimiter"
       ]
     },
-    "extracted_at": "2026-12-06T10:04:48.861313+00:00"
+    "extracted_at": "2026-12-06T11:17:22.638764+00:00"
   }
 ]

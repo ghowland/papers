@@ -1,0 +1,22 @@
+{
+    "file_name": "manuscript.md",
+    "title": "The Channel Budget: Entanglement Limits from Discrete Quantum Exchange",
+    "registry_id": "HOWL-0-2026",
+    "series_path": "[HOWL-MATH-1-2026] \u2192 [HOWL-MATH-11-2026] \u2192 [HOWL-MATH-12-2026] \u2192 [HOWL-PHYS-50-2026] \u2192 [HOWL-PHYS-52-2026] \u2192 [HOWL-PHYS-53-2026] \u2192 [HOWL-PHYS-54-2026] \u2192 [HOWL-PHYS-58-2026] \u2192 [HOWL-PHYS-59-2026] \u2192 [HOWL-PHYS-60-2026]",
+    "doi": "10.5281/zenodo.zzz",
+    "abstract": "",
+    "dependencies": [
+        "[HOWL-MATH-1-2026]",
+        "[HOWL-MATH-11-2026]",
+        "[HOWL-MATH-12-2026]",
+        "[HOWL-MATH-8-2026]",
+        "[HOWL-PHYS-50-2026]",
+        "[HOWL-PHYS-52-2026]",
+        "[HOWL-PHYS-53-2026]",
+        "[HOWL-PHYS-54-2026]",
+        "[HOWL-PHYS-58-2026]",
+        "[HOWL-PHYS-59-2026]",
+        "[HOWL-PHYS-60-2026]"
+    ],
+    "raw_content_preview": "# The Channel Budget: Entanglement Limits from Discrete Quantum Exchange ## Bilateral Channel Maximums Across the Standard Model, the PCTRM Remainder-Budget Derivation, and Computational Proof via VDR..."
+}
