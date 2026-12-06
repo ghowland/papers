@@ -7,7 +7,7 @@
 
 **Date:** December, 2026
 
-**DOI:** 10.5281/zenodo.zzz
+**DOI:** 10.5281/zenodo.24888960
 
 **Domain:** Quantum Information Theory / Discrete Substrate Physics / Foundations of Quantum Mechanics
 
@@ -752,6 +752,72 @@ This provides a fourth independent route to the paper's conclusion:
 4. **PCTRM remainder budget:** the substrate cannot supply remainder to maintain N-1 channels per qubit (Section 4)
 
 Each route is independently sufficient. Routes 1-3 use only accepted physics. Route 4 provides the physical mechanism.
+
+---
+
+## 10. Why PCTRM Matters for This Problem, and What We Know Without It
+
+### 10.1 What is established without PCTRM
+
+The core result of this paper does not depend on the PCTRM substrate model. Three conclusions follow from accepted physics alone:
+
+**First.** The CKW monogamy inequality bounds per-pair entanglement in an all-to-all entangled register to τ ≤ 1/(N-1). This is a proven theorem. At N = 4,099 (Shor's algorithm on RSA-2048), τ per pair ≤ 2.44 × 10⁻⁴. The budget cannot be selectively allocated because no mechanism in quantum mechanics meters tangle distribution across partners. Each gate draws from the same undifferentiated pool.
+
+**Second.** Entanglement is mediated by discrete quantum exchange — integer-counted photons, phonons, and coupling quanta. The continuous tangle formalism permits arbitrary subdivision of the budget. The physics does not. Entanglement sudden death (Yu and Eberly, 2004; Almeida et al., 2007) demonstrates experimentally that entanglement below a threshold ε_min vanishes completely — not asymptotically, but exactly to zero in finite time. A channel below ε_min does not carry weak correlation. It ceases to exist. This converts the smooth CKW degradation into a hard ceiling at N_max = floor(1/ε_min) + 1.
+
+**Third.** The experimental record is consistent with a hard ceiling and inconsistent with scaling. No quantum computer has factored any integer using the general Shor's algorithm. Every reported factorization used compiled circuits embedding prior knowledge of the answer. The largest compiled demonstration (21 on 10 qubits, 2012) produced a signal 2-3% above the random baseline, extracted from 819,200 runs with error mitigation. Thirty years of hardware improvement across every parameter — qubit count, coherence time, gate fidelity — have produced zero improvement in general factoring capability.
+
+These three results — a proven theorem, an experimentally observed phenomenon, and three decades of consistent evidence — establish that a hard ceiling on quantum computational scale exists and that it lies far below the register sizes required for cryptographically relevant algorithms.
+
+### 10.2 What is not established without PCTRM
+
+Without PCTRM or a replacement framework, three things remain unknown:
+
+**The numerical value of ε_min.** The existence of a nonzero minimum channel cost is established by the discrete nature of quantum exchange and by entanglement sudden death experiments. The specific value is not. Reported ESD thresholds are system-dependent and range from approximately 10⁻² to 10⁻¹. Whether a universal minimum exists, independent of the physical qubit implementation, is unknown. Without a value for ε_min, the ceiling exists but cannot be computed precisely. It is somewhere between 5 and 100 qubits, depending on the system. It is not 4,099.
+
+**The physical mechanism for monogamy.** The CKW inequality is a mathematical property of the quantum state space. It is proven from the structure of Hilbert space. Why Hilbert space has this property — what physical mechanism enforces the entanglement budget — is not explained by any standard interpretation. Copenhagen postulates the state space without explaining its constraints. Many-worlds derives nothing about entanglement budgets from branching. Pilot wave theory distributes entanglement through the pilot wave but does not explain why the distribution is bounded. No standard interpretation provides a mechanism.
+
+**Why the ceiling exists.** Standard physics can establish that the ceiling exists (from CKW plus discreteness) and can bound its approximate location (from ESD experiments). It cannot explain why reality has this structure. The monogamy of entanglement is a fact without a cause in standard physics — a mathematical property of the formalism that is confirmed by experiment but has no physical derivation.
+
+### 10.3 What PCTRM provides
+
+PCTRM provides what standard physics lacks: a physical mechanism that produces the monogamy constraint, derives its numerical value, and explains why the ceiling exists.
+
+**The mechanism.** Each soliton (qubit) extracts finite remainder from the substrate quiver per tick. This remainder is consumed by mass maintenance (Higgs tick-cost), gravitational hierarchy (parent soliton drain at every nesting level), thermal channels (environmental coupling), and entanglement channels. The remainder budget is finite and non-negotiable. Entanglement channels compete with all other channels for this budget. The number of simultaneous entanglement channels is bounded by the available remainder divided by the per-channel cost.
+
+**The numerical value.** The per-channel cost E is derived from the substrate's round-trip structure. Maintaining one entanglement channel requires sustaining a correlated pattern across two endpoints per tick. The cost is related to the action quantum ℏ and the phase maintenance requirement. The estimates produce E in the range 1/12 to 1/4, giving ceilings of 4-12 qubits. These values are consistent with the ESD threshold range and with the experimentally observed coherent entanglement ceiling.
+
+**The explanation.** The ceiling exists because the substrate has finite per-tick resources. The quiver extraction R is determined by the graph structure — one unit per cell per tick. This is not a parameter that can be adjusted by engineering, cooling, or technology choice. It is a property of the substrate. The ceiling is structural, not environmental. It persists at absolute zero, in pure vacuum, and across all qubit technologies, because it is a property of what spacetime is, not of what we build in it.
+
+**The derivation of the Born rule.** PCTRM derives the Born rule from the round-trip structure of measurement on a unit-adjacency graph. The exponent 2 in |⟨α|ψ⟩|² counts two traversals — forward and return. This is the only framework that derives the Born rule from first principles rather than postulating it. The derivation is at the stage of structural argument, not formal proof, but it provides a candidate explanation where no other exists.
+
+**The resolution of Bell non-locality.** PCTRM resolves apparent non-locality through the graph-Euclidean asymmetry. Entangled particles share a channel that is one edge in the DAG (graph-local) but projects to arbitrary separation in Euclidean coordinates (Euclidean-non-local). This provides a mechanism for Bell correlations without superluminal signaling, action at a distance, or abandonment of realism.
+
+### 10.4 The relationship between the two levels of argument
+
+The paper's argument operates at two levels. The reader may accept either or both.
+
+**Level 1 (Sections 2, 3, 9): Standard physics only.** The CKW inequality, discrete quantum exchange, entanglement sudden death, and the experimental record establish that a hard ceiling exists on quantum computational scale. The ceiling is in the single digits to low dozens of qubits. Its exact value is unknown but is bounded by ESD experiments. This level requires no new physics, no new framework, and no departure from accepted quantum information theory. It requires only applying a proven theorem and an observed phenomenon to a question that the literature has not addressed.
+
+**Level 2 (Sections 4, 9.4): PCTRM substrate model.** The PCTRM model provides the physical mechanism for the ceiling, derives its specific value (4-12 qubits), explains why it is independent of technology and temperature, and provides the only available derivation of the Born rule and resolution of Bell non-locality. This level requires accepting the PCTRM framework, which is not peer-reviewed and whose key derivations are structural arguments rather than formal proofs.
+
+The two levels are independent. Rejecting Level 2 does not weaken Level 1. The CKW ceiling exists regardless of whether PCTRM provides the mechanism. Accepting Level 2 strengthens Level 1 by providing the physical explanation for why the ceiling has the value it has.
+
+### 10.5 The state of the competing position
+
+The quantum computing industry's scaling claim rests on:
+
+**A mathematical theorem about an ideal machine.** Shor's algorithm is proven to factor integers in polynomial time on a quantum computer. The proof assumes a perfect quantum computer with unlimited qubits, perfect gates, and no decoherence. The theorem is correct. Its assumptions are not met and, under the analysis in this paper, cannot be met.
+
+**An extrapolation of the continuous formalism.** The quantum state space is a continuous Hilbert space that permits arbitrary entanglement distributions. The scaling claim assumes that this mathematical structure maps faithfully to physical reality at arbitrary scale. The discrete channel argument (Section 9) identifies where this mapping breaks: when per-channel entanglement drops below the single-quantum level. The continuous formalism is an approximation. The approximation fails at the scale where it would need to hold for Shor's algorithm to work.
+
+**Compiled-circuit demonstrations.** Every quantum factoring demonstration has used circuits compiled with prior knowledge of the answer. No general Shor factoring has been demonstrated on any quantum hardware. The compiled demonstrations confirm that small quantum circuits produce correct outputs at low but detectable rates. They do not demonstrate the capability that the scaling claim requires.
+
+**The threshold theorem.** The theorem proves that error correction can suppress logical errors below any target rate, given independent physical errors below a threshold rate. The theorem is correct. Its independence assumption is violated by CKW budget competition at scale, as correlated errors arising from shared entanglement resources are structural, not environmental. Experimental evidence (Google Willow's correlated error events at distance-29) is consistent with this violation.
+
+No element of the competing position addresses the CKW constraint on all-to-all entanglement, the discrete nature of entanglement channels, or the entanglement sudden death threshold. The scaling claim has no mechanism, no calculation of the entanglement budget at target scale, and no experimental support beyond compiled demonstrations at scales far below the target.
+
+PCTRM provides a mechanism and a calculation. Standard physics provides a theorem and an experimental bound. The competing position provides an extrapolation. The reader may evaluate the relative weight of these contributions.
 
 ---
 
