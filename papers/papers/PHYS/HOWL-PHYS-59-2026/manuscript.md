@@ -494,6 +494,198 @@ The monogamy inequality has been accepted since 2000. Its implication for quantu
 
 ---
 
+## Section 8 — Responses to Anticipated Criticisms
+
+This section addresses objections to the paper's arguments. Each objection is stated in its strongest form, then responded to from two independent frameworks: the CKW inequality (accepted standard quantum information theory) and the PCTRM substrate model. The paper's conclusions require only the CKW responses. The PCTRM responses provide the physical mechanism.
+
+---
+
+### 8.1 "The QFT does not require equal entanglement across all pairs. Distant qubits interact with exponentially small rotation angles."
+
+**The objection.** The QFT applies controlled-R_k gates with rotation angle θ = π/2^(k-j) between qubits j and j+k. For distant pairs, θ is exponentially small. The entanglement demand is not uniform — distant pairs need less entanglement than nearby pairs. The equal-distribution model τ = 1/(N-1) overstates the demand.
+
+**CKW response.** The equal-distribution model is not an assumption about the demand; it is a consequence of the constraint. CKW bounds the total tangle any single qubit can share with all partners to ≤ 1. How that budget is distributed among partners is irrelevant to the total. If qubit A₁ allocates most of its budget to nearby partners and little to distant partners, the nearby partners have more tangle and the distant partners have less. But the QFT output state requires specific correlations with every partner — including the distant ones. The question is not whether the budget can be distributed non-uniformly (it can), but whether any distribution produces an output state whose probability distribution is sufficiently peaked to identify the period.
+
+The QFT output state encodes the period r through phase correlations across all qubit pairs. The measurement probability at the correct period multiple is determined by the coherent sum of all pairwise phase contributions. If distant pairs contribute negligible phase information (because their tangle is negligible), the probability peak is degraded. The peak must rise above the noise floor of a 2^N-dimensional measurement space. For N = 4,099, the noise floor is 2^-4099. The peak must be at least O(1/r²) above this floor for the period to be identifiable. Whether non-uniform tangle distribution achieves this is a quantitative question that depends on the specific entanglement profile of the QFT output state. The paper's equal-distribution model gives a lower bound on the ceiling. A non-uniform model may give a somewhat higher ceiling. The quantitative question is whether "somewhat higher" means 10 qubits or 4,099 qubits. Given that the equal-distribution ceiling is 2-11, even an order-of-magnitude increase from non-uniform allocation does not approach 4,099.
+
+**PCTRM response.** Each entanglement channel costs E per tick to maintain, regardless of the rotation angle of the gate that created it. A channel carrying a small phase correlation and a channel carrying a large phase correlation consume the same remainder — both are edges in the DAG, both require pattern maintenance per tick, both compete for the same budget. The rotation angle determines the information content of the channel, not its maintenance cost. A qubit with 4,098 channels, each carrying exponentially small phase information, still pays 4,098 × E per tick in remainder. The quiver provides 1 unit per tick. The channels cannot be maintained regardless of how little information each one carries. The substrate does not discount channel cost for low-information channels.
+
+---
+
+### 8.2 "Gates are sequential, not simultaneous. The entanglement budget can be recycled between gates."
+
+**The objection.** The QFT applies gates in sequence. After a controlled-phase gate between qubits i and j, the entanglement from that gate does not need to be maintained as a separate resource. The budget used for the i-j interaction is released and available for the next interaction. The CKW constraint applies to simultaneous entanglement, not to the total entanglement created across all sequential gates.
+
+**CKW response.** This objection misunderstands how entanglement accumulates in a quantum circuit. After a controlled-phase gate between qubits i and j, the two qubits are entangled. That entanglement is not released. It persists in the register's global state. The next gate between i and k adds entanglement between i and k, but does not remove the entanglement between i and j. The register state after M gates carries the cumulative entanglement from all M interactions. By the end of the QFT, qubit 1 has interacted with qubits 2, 3, ..., N. Its tangle is shared across N-1 partners simultaneously, not sequentially. The CKW inequality constrains this final state.
+
+Entanglement is not a resource that is consumed and released by a gate. A gate creates entanglement. The entanglement persists in the state until a measurement or decoherence event terminates it. There is no "release" operation in quantum mechanics that disentangles two qubits without measurement (which destroys information) or a specifically calibrated disentangling gate (which must be perfect to avoid introducing additional noise). The budget is not recycled because the entanglement is not consumed — it accumulates.
+
+**PCTRM response.** In the substrate, a gate interaction creates a channel between two solitons. That channel persists until terminated by measurement or decoherence (PCTRM-2, Section V.3). There is no mechanism for a circuit designer to selectively terminate a channel. The channel is soliton-bound — it moves with the solitons and persists as long as the pattern coherence is maintained. After 4,098 sequential gates from qubit 1, qubit 1 has 4,098 active channels. Each consumes E per tick. The budget is not recycled because the channels are not closed. They are open edges in the DAG, consuming remainder, until the substrate terminates them through decoherence — which is precisely the event the quantum computer is trying to prevent.
+
+The irony is precise: preventing decoherence (the goal of quantum computing) means preventing channel termination, which means all channels from all gates remain open, which means the remainder budget is consumed by all channels simultaneously, which means decoherence from remainder starvation is inevitable. The quantum computer must keep channels open to compute, but keeping channels open exhausts the budget that keeps them open.
+
+---
+
+### 8.3 "Gate fidelity depends on the quality of the physical interaction, not on the pre-existing entanglement between qubits."
+
+**The objection.** A CNOT gate between two qubits with τ = 0 (completely unentangled) can produce τ = 1 between them, provided the physical gate mechanism (microwave pulse, laser beam) is high-fidelity. Gate fidelity is an engineering parameter determined by hardware quality, not a consequence of the register state's entanglement structure. The bound F ≤ (1+τ)/2 applies to resource-state consumption, not to physical gate operations.
+
+**CKW response.** This objection is correct for two isolated qubits. It is incorrect for two qubits within a register.
+
+When qubit i is already entangled with qubits 1 through i-1 (from prior gates in the QFT), applying a CNOT between qubit i and qubit j does not produce τ = 1 between them. Qubit i's tangle budget is already partially consumed by its existing entanglement with qubits 1 through i-1. The CKW inequality constrains the total: τ(i,1) + τ(i,2) + ... + τ(i,j) + ... ≤ 1. The new gate can add at most 1 - Σ(existing tangle) to the i-j pair. After many prior gates, the remaining budget approaches zero.
+
+The gate's physical interaction may be perfect. The resulting entanglement is still bounded by the monogamy constraint on the global state. A perfect gate on a qubit whose budget is exhausted produces less entanglement than the same perfect gate on a fresh qubit. This is not a hardware limitation. It is a theorem about what states can exist.
+
+However, the paper acknowledges that the bound F ≤ (1+τ)/2 is a simplified model for mapping tangle to gate fidelity. The stronger argument does not depend on this mapping. The stronger argument is: the QFT output state required by Shor's algorithm has entanglement properties that cannot be satisfied under CKW at N = 4,099. The state does not exist. No sequence of gates — perfect or imperfect — produces a state that does not exist.
+
+**PCTRM response.** A gate is a physical interaction — a microwave pulse or laser beam — that creates a channel between two solitons. The channel is created from the solitons' available remainder. If a soliton's remainder budget is already consumed by existing channels, the new interaction does not have remainder to draw from. The gate pulse arrives, but the channel it creates is immediately in competition with existing channels for the same finite budget. The new channel's pattern coherence is degraded by remainder starvation from the moment it is created.
+
+The gate's physical quality (pulse shape, timing, calibration) determines how well the interaction couples the two solitons. The monogamy constraint determines how much of that coupling can produce lasting entanglement in a soliton that is already channeled to many partners. These are independent factors, and both must be satisfied. Perfect hardware with an exhausted remainder budget produces the same result as imperfect hardware: insufficient entanglement.
+
+---
+
+### 8.4 "The threshold theorem proves that arbitrarily long quantum computations can be performed reliably below a physical error rate threshold."
+
+**The objection.** The threshold theorem (Aharonov and Ben-Or, 1997; Kitaev, 1997) is a proven result in quantum information theory. It states that if the physical error rate per gate is below a critical threshold (approximately 1% for the surface code), then quantum error correction can suppress logical errors to arbitrarily low rates with polynomial overhead. This is a mathematical theorem, proven rigorously. The paper does not engage with it.
+
+**CKW response.** The threshold theorem is proven under the assumption that errors are independent and identically distributed (or at most weakly correlated with exponential decay). This assumption is essential to the proof — it is what allows the error correction code to function, because independent errors can be detected and corrected by local syndrome measurements.
+
+The CKW inequality produces correlated errors at scale. When qubit i is entangled with qubits 1 through N-1 and its tangle budget is saturated, any perturbation to qubit i's state affects all N-1 entanglement partners simultaneously. This is not independent noise. It is monogamy-induced correlation — a structural feature of the entanglement distribution, not an environmental noise source.
+
+The threshold theorem does not apply when errors are correlated across the code block. This is not a gap in the proof; it is a stated assumption of the theorem. The theorem is correct. Its assumptions are violated by the physics at the scale where it would need to operate.
+
+Experimental evidence supports this. Google's Willow result found that at distance-29, logical performance was limited by rare correlated error events. These correlated events occur at a rate that increases with system size. The threshold theorem predicts exponential error suppression with increasing code distance. Correlated errors prevent this suppression from being realized at large code distances.
+
+**PCTRM response.** In the substrate, error correction requires entangling data qubits with syndrome qubits. Each syndrome qubit must be entangled with approximately 4 data qubits (surface code weight-4 stabilizers). These entanglement channels consume remainder from both the data and syndrome qubits.
+
+The data qubits are already consuming remainder for their computational entanglement (their channels to other logical qubits in the register). Adding syndrome qubits adds more channels competing for the same remainder budget. This produces correlated errors through remainder competition: when a data qubit's budget is consumed by a computational channel, its syndrome channels are starved, and vice versa. The correlation is structural — it arises from the finite budget, not from environmental noise.
+
+The threshold theorem assumes that adding physical qubits (for error correction) adds error-correction capacity. In the PCTRM model, adding physical qubits adds channel contention. Beyond a scale determined by the remainder budget, adding physical qubits degrades performance because each additional qubit is a competitor for finite remainder, not an independent error-correction resource.
+
+---
+
+### 8.5 "The 120-qubit GHZ state demonstrates entanglement far beyond the claimed ceiling of 4-12 qubits."
+
+**The objection.** IBM researchers prepared a 120-qubit GHZ state (Javadi-Abhari et al., 2025) with certified fidelity above the genuine multipartite entanglement threshold. A GHZ state is an all-to-all correlated state — measuring any single qubit determines the state of all others. This directly falsifies a ceiling of 4-12 qubits.
+
+**CKW response.** The 120-qubit GHZ result requires examination of the specific numbers reported.
+
+The measured fidelity was 0.56 with a post-selection rate of 28%. This means 72% of experimental runs were discarded, and of the remaining 28%, the state was 56% the ideal GHZ state and 44% noise. The unconditional fidelity (without post-selection) is substantially below the 0.50 genuine-entanglement threshold.
+
+A GHZ state (|000...0⟩ + |111...1⟩)/√2 is a specific highly symmetric state prepared by a linear chain of CNOT gates. It is a 1D entanglement structure — each CNOT entangles nearest neighbors, and the correlation propagates along the chain. It is not all-to-all computational entanglement. It does not demonstrate that arbitrary pairs of qubits can interact with gate-operation fidelity. It demonstrates that a chain of nearest-neighbor CNOTs can propagate parity correlation across 120 qubits with 56% fidelity after discarding 72% of attempts.
+
+The paper's ceiling applies to all-to-all entanglement sufficient for computation — specifically, the entanglement structure required by the QFT in Shor's algorithm, where every qubit must have phase correlations with every other qubit. A GHZ state has parity correlations (measuring one qubit tells you all others are in the same basis state), not phase correlations (each pair has a specific relative phase encoding period information). These are different entanglement structures with different monogamy profiles.
+
+Furthermore, the protocol used temporary uncomputation, disentangling qubits during the circuit and re-entangling them later. The 120 qubits were not all simultaneously entangled. The peak simultaneous entanglement during the circuit was less than 120.
+
+The 120-qubit GHZ result demonstrates that parity correlation can propagate across a linear chain of 120 qubits at 56% fidelity with post-selection. This is consistent with the paper's analysis: nearest-neighbor chain entanglement (where each qubit is entangled with at most 2 neighbors) consumes at most 2E of remainder per qubit, well within the monogamy and remainder budgets. The ceiling applies to all-to-all entanglement, where each qubit must be entangled with N-1 partners simultaneously.
+
+**PCTRM response.** A GHZ state preparation circuit propagates entanglement along a 1D chain. Each qubit in the chain has at most 2 active entanglement channels at any time — one to its left neighbor and one to its right. The remainder cost per qubit is 2E, well within the budget of R_q = 1.0.
+
+The PCTRM ceiling of 4-12 qubits applies to the number of simultaneous entanglement channels from a single soliton. In a GHZ chain, no soliton has more than 2. The ceiling is not violated. The GHZ state is a low-channel-count state prepared through a linear topology that stays within the remainder budget at every qubit.
+
+An all-to-all entangled state of 120 qubits would require each qubit to maintain 119 channels simultaneously, costing 119E ≈ 19 units of remainder per tick. The quiver provides 1. Such a state cannot exist in the substrate. The GHZ state does not require this and therefore can exist — at low fidelity, with post-selection, and without computational utility.
+
+---
+
+### 8.6 "Google's Willow chip demonstrated below-threshold error correction scaling, contradicting the claim that adding qubits degrades performance."
+
+**The objection.** Google demonstrated that increasing the surface code distance from 3 to 5 to 7 reduced the logical error rate by a factor of 2.14 per step. This is below-threshold scaling — adding qubits improved performance. The paper claims adding qubits degrades performance.
+
+**CKW response.** The Willow result demonstrates error correction on a single logical qubit — a quantum memory, not a computation. The physical qubit counts involved are 17 (distance-3), 49 (distance-5), and 97 (distance-7). These are small systems where the per-qubit entanglement budget (each physical qubit is entangled with ~4 neighbors) is not binding: τ per pair ≈ 1/4 = 0.25, which is above the surface code threshold.
+
+The paper's claim is about multi-logical-qubit computation — specifically, the entanglement between logical qubits in a register performing Shor's algorithm. The Willow result does not address inter-logical-qubit entanglement. It addresses intra-logical-qubit error correction on a single encoded qubit.
+
+Furthermore, the Willow result found that at distance-29 (repetition code), logical performance was limited by rare correlated error events. This is consistent with the paper's argument: at small code distances (3, 5, 7), independent-error assumptions hold and error correction works. At larger code distances, correlated errors emerge and limit the improvement. The paper predicts this transition occurs because the monogamy constraint produces correlated errors as the entanglement network grows.
+
+The paper does not claim that adding physical qubits within a single small error-correction block degrades performance. It claims that scaling to thousands of logical qubits, each requiring error correction, with all logical qubits mutually entangled, produces correlated errors that defeat the threshold theorem's guarantees. The Willow result — one logical qubit at small code distance — does not test this claim.
+
+**PCTRM response.** At distance-7, each physical qubit has ~4 entanglement channels (to stabilizer neighbors), costing 4E ≈ 0.64 units of remainder per tick. This is within the budget of 1.0. Error correction works because the channel count per qubit is below the ceiling.
+
+Scaling to N logical qubits in a Shor's register requires inter-logical entanglement. Each logical qubit must maintain channels to other logical qubits for the QFT. These additional channels add to the intra-logical channels already consumed by error correction. At some logical qubit count, the total channel cost per physical qubit (intra-logical for error correction + inter-logical for computation) exceeds the remainder budget. Beyond that point, adding logical qubits degrades performance because the physical qubits cannot maintain both their error-correction channels and their computational channels.
+
+The Willow result operates entirely below this threshold because it involves one logical qubit with zero inter-logical channels.
+
+---
+
+### 8.7 "Infleqtion demonstrated 30 entangled logical qubits, exceeding the claimed ceiling."
+
+**The objection.** Infleqtion announced 30 entangled logical qubits on its neutral-atom Sqale platform using 80 physical qubits. This exceeds the paper's ceiling of 4-12 qubits.
+
+**CKW response.** The Infleqtion result requires examination of the specific claims.
+
+The encoding ratio is 80 physical qubits for 30 logical qubits — a ratio of 2.67:1. Standard surface code error correction requires approximately 1,000:1 at practical code distances. An 8:3 ratio indicates a minimal encoding — likely error detection codes, not error correction codes. This distinction is confirmed by independent reporting: Infleqtion's original 2026 target was error-corrected logical qubits; the achieved result uses error detection (Post Quantum, September 2026). Error detection identifies when an error has occurred and discards the run. Error correction identifies and repairs errors during the computation. These are fundamentally different capabilities.
+
+The entanglement verification uses a signal-to-noise metric (1000:1), not full state tomography or pairwise tangle measurement. The specific entanglement structure (all-to-all versus chain versus other topology) is not published. The fidelity of the logical entanglement relative to an ideal all-to-all entangled state is not reported.
+
+Without published fidelity data, entanglement structure, and a computational result verified against classical simulation, the claim cannot be evaluated against the paper's ceiling. The paper does not dispute that 30 logical qubits can be prepared in some entangled configuration. It claims that 4,099 logical qubits cannot be mutually entangled with sufficient tangle per pair for Shor's algorithm. The Infleqtion result does not approach this scale and does not publish sufficient data to determine whether the entanglement quality would extrapolate.
+
+The paper lists as falsification condition F-59-1: "A demonstration of N > 20 qubits in a genuinely all-to-all entangled state performing a computation whose result is verified correct against classical simulation." If the Infleqtion result meets this criterion with published data, it would require revision of the ceiling estimate. The current press materials do not establish this.
+
+**PCTRM response.** The PCTRM ceiling of 4-12 applies to genuine all-to-all entanglement sufficient for computation. The Infleqtion result uses 80 physical qubits, which is within the range where nearest-neighbor entanglement (2-4 channels per qubit) stays within the remainder budget. Whether the 30 logical qubits are all-to-all entangled or connected through a lower-connectivity topology determines whether the PCTRM ceiling is relevant. The 8:3 encoding ratio suggests a low-connectivity encoding that keeps per-qubit channel count well within the budget.
+
+If the 30 logical qubits are genuinely all-to-all entangled, each logical qubit requires 29 inter-logical channels plus its intra-logical channels. At E = 1/(2π), 29 channels cost approximately 4.6 units of remainder. The budget is 1.0. This would exceed the PCTRM ceiling, and genuine verification of this result at high fidelity would require revision of the entanglement cost parameter E.
+
+However, the absence of published fidelity data, entanglement structure, and computational verification prevents this evaluation. The paper awaits the technical publication.
+
+---
+
+### 8.8 "The PCTRM Born rule derivation is a heuristic narrative, not a rigorous proof."
+
+**The objection.** The PCTRM derivation says measurement is a round trip on a unit-adjacency graph, and the exponent 2 counts forward and return traversals. This is a plausibility argument, not a proof. A proof would derive P(α) = |⟨α|ψ⟩|² as a theorem from the five PCTRM primitives.
+
+**Response.** This objection is acknowledged. The Born rule derivation in PCTRM is at the stage of structural argument, not formal proof. The claim is that the unit-adjacency graph structure makes the round-trip product |⟨α|ψ⟩|² the only basis-independent positive-real probability measure consistent with the graph's topology. Formalizing this claim as a theorem within the PCTRM axiom system is ongoing work.
+
+However, this objection is irrelevant to the paper's central result. The CKW analysis in Section 3 uses only accepted standard physics and does not depend on PCTRM. Section 4 (the PCTRM derivation) provides additional physical mechanism for readers who accept the substrate model, but the paper's conclusion — that monogamy constrains quantum computational scale — stands on Section 3 alone. Readers who reject PCTRM may disregard Section 4 entirely and reach the same conclusion from the CKW inequality.
+
+---
+
+### 8.9 "The PCTRM resolution of Bell non-locality does not address measurement independence."
+
+**The objection.** Bell's theorem proves that quantum correlations cannot be reproduced by any theory where outcomes are determined by shared variables at the source, unless measurement independence (free choice of measurement settings) is abandoned. PCTRM claims graph-locality resolves non-locality but does not address whether measurement settings are independent of the channel state.
+
+**Response.** In PCTRM, measurement settings are determined by the experimenter's apparatus, which is itself a soliton with its own channel structure and direction-conditional adjacency. The apparatus's measurement basis is determined by its physical configuration — the orientation of a polarizer, the phase of a local oscillator, the magnetic field direction of a Stern-Gerlach device. This configuration is a property of the apparatus soliton's state, determined by its own history of channel interactions.
+
+The measurement basis is not determined by the entanglement channel between the two entangled particles. The apparatus and the entanglement channel are separate structures in the DAG. The apparatus's configuration is determined by channels in its own local region of the graph — the experimenter's hands, the laboratory equipment, the random number generator driving the basis choice. These are graph-local to the apparatus and graph-distant from the entanglement channel.
+
+Measurement independence holds in PCTRM because the apparatus's configuration and the entanglement channel's state are determined by different regions of the DAG. They share no channels (unless the experimenter's basis choice is physically coupled to the source, which careful experiments prevent by design).
+
+PCTRM is not superdeterministic. It does not claim that measurement choices are predetermined in a way that correlates with hidden variables. It claims that the graph has sufficient structure for the apparatus and the entanglement channel to be independent graph regions, producing measurement independence from graph locality.
+
+This argument is structural, not formal. Formalizing measurement independence within the PCTRM axiom system requires specifying the graph-theoretic conditions under which two subgraphs are independent. This is noted as ongoing work.
+
+---
+
+### 8.10 "Entanglement per pair in the QFT output state may be sufficient despite being small, because the QFT only needs to identify a period, not reconstruct the full state."
+
+**The objection.** The QFT output state does not need high per-pair entanglement to work. It only needs to produce a probability distribution peaked at multiples of 2^n/r. The peaks can be produced by coherent summation of many small phase contributions, even if each individual contribution is small. This is analogous to diffraction — many small wavelet contributions sum to produce a sharp peak.
+
+**CKW response.** This is the most sophisticated objection and deserves a quantitative response.
+
+The QFT output probability at measurement outcome m is:
+
+P(m) = |Σⱼ ω^(mj) aⱼ|² / N
+
+where ω = e^(2πi/N) and aⱼ are the input amplitudes. The peaks occur at m = k·(N/r) for integer k.
+
+The height of the peaks depends on the coherence of the phase contributions. If the phases are correct (the QFT is performed perfectly), the peak height is O(1/r), which is detectable. If the phases are degraded by noise, the peak height decreases.
+
+The question is: does the CKW-limited entanglement degrade the phases sufficiently to destroy the peaks?
+
+Each controlled-R_k gate contributes a phase of π/2^k to the output state. The fidelity of this phase contribution depends on the entanglement between the two qubits involved. At τ = 1/(N-1), the phase error per gate is of order √(1 - τ) ≈ 1 - 1/(2(N-1)). Over many gates, these phase errors accumulate.
+
+For the peak to be detectable, the coherent sum must dominate the incoherent noise. The coherent contribution scales as N (the number of terms in the sum). The incoherent contribution scales as √N (random walk of phase errors). The signal-to-noise ratio is therefore N/√N = √N, which improves with N — suggesting that more qubits help.
+
+However, this analysis assumes the phase errors are independent and random. Under the CKW constraint, the phase errors are correlated — they all arise from the same monogamy-limited entanglement budget. Correlated phase errors do not add as a random walk; they add coherently, producing systematic phase drift. The coherent noise contribution scales as N, the same as the signal, and the signal-to-noise ratio does not improve with N.
+
+Whether the phase errors from CKW-limited entanglement are independent or correlated is the quantitative question that determines whether this objection succeeds. The paper's position is that monogamy produces correlated errors (Section 8.4), which prevents the signal-to-noise ratio from improving with N. This is a quantitative claim that could be tested by numerical simulation of the QFT with monogamy-limited entanglement on small registers and extrapolation. The paper identifies this as a direction for future computational work.
+
+**PCTRM response.** In the substrate, every qubit's phase evolution is driven by its remainder accumulation per tick. When multiple channels compete for the same remainder budget, the phase contributed by each channel is not independent — they are coupled through the budget constraint. If channel A consumes more remainder in a given tick (due to fluctuation), channel B receives less. The phase errors across channels are anti-correlated: when one is ahead, the others are behind. This anti-correlation is systematic, not random.
+
+The QFT's coherent summation requires all phase contributions to be independent. The remainder budget couples them. The sum does not produce a sharp peak because the terms are not independent wavelets — they are coupled oscillators sharing a finite resource. The resulting "peak" is broadened by the coupling to a width that scales with the number of channels, rendering it undetectable above noise at large N.
+
+---
+
 ## References
 
 Aspect, A., Dalibard, J., and Roger, G. (1982). Experimental realization of Einstein-Podolsky-Rosen-Bohm Gedankenexperiment: a new violation of Bell's inequalities. *Physical Review Letters*, 49(2), 91-94.
