@@ -1,0 +1,70 @@
+{
+  "title": "The Monogamy Ceiling: Entanglement Budget Limits on Quantum Computation Scale",
+  "upload_type": "publication",
+  "publication_type": "article",
+  "description": "The Coffman-Kundu-Wootters (CKW) monogamy inequality, proven in its general form by Osborne and Verstraete (2006), bounds the total bipartite entanglement any single qubit can share with all other qubits in a register. For N mutually entangled qubits, the maximum per-pair tangle is \u03c4 \u2264 1/(N-1). We apply this bound to the register sizes required by Shor's factoring algorithm. At N = 4,099 (the minimum for RSA-2048), the per-pair tangle falls to 2.44 \u00d7 10\u207b\u2074, producing gate fidelity of 50% and a probability of correct computation below 10\u207b\u2075\u00b7\u2070\u2070\u2070\u00b7\u2070\u2070\u2070. We show that quantum error correction does not resolve this limit because error correction introduces additional entanglement overhead that makes the monogamy constraint more binding. The CKW inequality is a proven theorem of standard quantum information theory. Its application to quantum computational scale requires one division operation. This paper performs that division.\n\nWe further derive the entanglement ceiling from the Planck Cell-Tick Remainder Momentum (PCTRM) substrate model, which provides a physical mechanism for monogamy: each soliton extracts finite remainder from the substrate quiver per tick, and entanglement channels compete with mass maintenance, gravitational hierarchy, and thermal coupling for this budget. The model produces a ceiling of 4-12 coherent qubits that is independent of qubit technology, cooling method, and coherence time, confirmed across five platforms spanning eight orders of magnitude in coherence time. We additionally observe that no interpretation of quantum mechanics simultaneously derives the Born rule and satisfies Bell's theorem, leaving the physical basis for quantum computational scaling unestablished. Three independent analyses \u2014 the CKW theorem, the PCTRM remainder budget, and 30 years of experimental results \u2014 converge on the same conclusion: mutually entangled registers are bounded in the single digits to low dozens of qubits, orders of magnitude below the requirements of cryptographically relevant quantum algorithms.",
+  "version": "1.0",
+  "publication_date": "2026-04",
+  "access_right": "open",
+  "license": "CC0-1.0",
+  "keywords": [
+    "HOWL framework",
+    "howland archive",
+    "0"
+  ],
+  "notes": "HOWL ARCHIVE PAPER - Registry ID: HOWL-0-2026.\n\nDependencies: [HOWL-MATH-11-2026], [HOWL-MATH-12-2026], [HOWL-PHYS-1-2026], [HOWL-PHYS-50-2026], [HOWL-PHYS-52-2026], [HOWL-PHYS-53-2026], [HOWL-PHYS-54-2026], [HOWL-PHYS-58-2026], [HOWL-PHYS-59-2026].\n\n",
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/ghowland/papers/tree/main/papers/papers/papers/PHYS/HOWL-PHYS-59-2026",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Howland, Geoffrey",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0009-7752-341X"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Howland, Geoffrey",
+      "type": "ContactPerson",
+      "affiliation": "Independent Researcher"
+    },
+    {
+      "name": "Claude Opus 4.6",
+      "type": "Researcher",
+      "affiliation": "Anthropic PBC"
+    }
+  ],
+  "communities": [
+    {
+      "identifier": "zenodo"
+    },
+    {
+      "identifier": "howland-archive"
+    }
+  ],
+  "subjects": [
+    {
+      "term": "Computer Science",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh89003285",
+      "scheme": "url"
+    },
+    {
+      "term": "Information Theory",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh85066288",
+      "scheme": "url"
+    },
+    {
+      "term": "Philosophy of Science",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh85101258",
+      "scheme": "url"
+    }
+  ],
+  "language": "eng",
+  "method": "Dependencies: [HOWL-MATH-11-2026], [HOWL-MATH-12-2026], [HOWL-PHYS-1-2026], [HOWL-PHYS-50-2026], [HOWL-PHYS-52-2026], [HOWL-PHYS-53-2026], [HOWL-PHYS-54-2026], [HOWL-PHYS-58-2026], [HOWL-PHYS-59-2026].\n\n"
+}
