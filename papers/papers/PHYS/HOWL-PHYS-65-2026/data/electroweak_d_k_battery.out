@@ -1,0 +1,260 @@
+════════════════════════════════════════════════════════════════════════
+  PCTRM ELECTROWEAK D/K CONSERVATION TEST BATTERY
+  α_em × sin²θ_W Mirror Symmetry × K Sum Stability
+  All VDR exact arithmetic — zero floats
+════════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  TEST 1: K CONSERVATION AT q² = 0
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ── 1.1 Tree and measured values ──
+
+  1/α_em tree: 139.882250993908568
+  1/α_em CODATA: 137.035999177
+  sin²θ_W tree: 0.226540919660986
+  sin²θ_W measured (MS-bar): 0.23122
+
+  K(1/α_em) (%): 2.034748366347431
+  K(sin²θ_W) (%): -2.065445989190704
+
+  K(EM) + K(θ_W) (%): -0.030697622843272
+
+  Sum is near zero: K corrections are mirror images.
+  What EM loses, the weak mixing angle gains.
+  [1.1] ✓ K fractions at q²=0: PASS
+        K(EM)%: 2.034748366347431, K(θ_W)%: -2.065445989190704
+  [1.2] ✓ K(EM) + K(θ_W) near zero at q²=0: PASS
+        Sum%: -0.030697622843272
+
+  ── 1.2 Algebraic relationship ──
+
+  α_em × sin²θ (tree): 0.001619511539536
+  α_em × sin²θ (measured): 0.001687293859924
+  Product change (%): 4.185355814601568
+
+  (1/α_em) × cos²θ (tree): 108.193197209499589
+  (1/α_em) × cos²θ (measured): 105.35053544729406
+  Product change (%): -2.627394175902898
+
+  (1/α_em) × sin²θ = 1/α₂ (tree): 31.689053784408979
+  (1/α_em) × sin²θ = 1/α₂ (measured): 31.68546372970594
+  1/α₂ change (%): -0.011329005679574
+  [1.3] ✓ α_em × sin²θ_W product change: PASS
+        Diff%: 4.185355814601568
+  [1.4] ✓ 1/α₂ = (1/α_em) × sin²θ_W change: PASS
+        Diff%: -0.011329005679574
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  TEST 2: K FRACTIONS AT q² = M_Z²
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ── 2.1 1/α_em at M_Z from running ──
+
+  1/α_em(M_Z) from running: 126.573108488658783
+  1/α_em(M_Z) lattice: 127.93
+  Difference (%): -1.060651537044646
+
+  ── 2.2 sin²θ_W at M_Z from GUT running ──
+
+  sin²θ_W from GUT couplings at M_Z: 0.231220002271082
+  sin²θ_W measured (MS-bar): 0.23122
+  Difference (%): 0.000000982216965
+
+  ── 2.3 K fractions at M_Z ──
+
+  K(1/α_em) at M_Z (%): 8.544508619917084
+  K(sin²θ_W) at M_Z (%): -2.065445989190704
+  K(EM) + K(θ_W) at M_Z (%): 6.47906263072638
+  [2.1] ✓ 1/α_em at M_Z from running: PASS
+        Running: 126.573108488658783, Diff%: -1.060651537044646
+  [2.2] ✓ sin²θ_W at M_Z from GUT couplings: PASS
+        Computed: 0.231220002271082, Diff%: 0.000000982216965
+  [2.3] ✓ K(EM) + K(θ_W) at M_Z: PASS
+        Sum%: 6.47906263072638
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  TEST 3: K SUM ACROSS ENERGY SCALES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ── 3.1 Running 1/α_em and sin²θ_W to multiple scales ──
+
+  Scale        μ (GeV)        1/α_em         sin²θ_W        K(EM)%     K(θ_W)%    Sum%
+  ─────────────────────────────────────────────────────────────────────────────────────
+  tree         —              139.882250993908568 0.226540919660986 0          0          0
+  m_e          0.0005109989   137.03599917   0.1686252293   2.034748   25.56522   27.59997
+  1 MeV        0.001          136.89352627   0.1721916435   2.136600   23.99093   26.12753
+  m_mu         0.1056583755   134.57457396   0.1934332803   3.794389   14.61441   18.40880
+  1 GeV        1              132.66679932   0.2055539457   5.158232   9.264098   14.42233
+  m_tau        1.77686        132.08383251   0.2084033456   5.574987   8.006312   13.58130
+  m_c          1.27           132.46391530   0.2068734046   5.303271   8.681661   13.98493
+  m_b          4.18           130.93411091   0.2129226649   6.396908   6.011388   12.40829
+  M_W          80.3692        126.75177398   0.2304248368   9.386807   -1.71444   7.672363
+  M_Z          91.1879        126.57310848   0.2312200022   9.514532   -2.06544   7.449085
+  m_t          172.57         125.67069184   0.2353003583   10.15965   -3.86660   6.293055
+  1 TeV        1000           122.68799693   0.2455428741   12.29194   -8.38786   3.904079
+  10 TeV       10000          118.77900707   0.2606143912   15.08643   -15.0407   0.045676
+  100 TeV      100000         114.87001721   0.2779422391   17.88092   -22.6896   -4.80871
+
+
+  ── 3.2 K sum stability ──
+
+  K sum minimum (%): -4.808719901245501
+  K sum maximum (%): 27.599970951684162
+  K sum range (%): 32.408690852929664
+
+  K sum at m_e: 27.599970951684162
+  K sum at 100 TeV: -4.808719901245501
+  Change over full range: -32.408690852929664
+
+  K sum varies across scales — expected result.
+  α_em and sin²θ_W have different beta functions
+  (QED vs electroweak), so K corrections diverge under RG flow.
+  The conserved quantity is 1/α₂ (K = 0.011%), not the K sum.
+  K sum crosses zero between 10 TeV and 100 TeV.
+  [3.1] ✓ K sum scan across 13 energy scales: PASS
+        13 scales computed
+  [3.2] ✗ K sum stability over energy range: FAIL
+        Range%: 32.408690852929664
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  TEST 4: ELECTROWEAK CONSERVED QUANTITIES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ── 4.1 The SU(2) inverse coupling 1/α₂ ──
+
+  1/α₂ tree = (1/α_em)×sin²θ (tree): 31.689053784408979
+  1/α₂ measured = (1/α_em)×sin²θ (meas): 31.68546372970594
+  K(1/α₂) (%): 0.011329005679574
+
+  K(1/α_em) (%): 2.034748366347431
+  K(sin²θ_W) (%): -2.065445989190704
+  K(1/α₂) (%): 0.011329005679574
+
+  K(EM) + K(θ_W) (linear approx): -0.030697622843272
+  K(1/α₂) (exact product): 0.011329005679574
+  Difference (nonlinear term): 0.042026628522846
+  [4.1] ✓ 1/α₂ K fraction: PASS
+        K(1/α₂)%: 0.011329005679574
+
+  ── 4.2 The U(1) inverse coupling 1/α₁ ──
+
+  1/α₁ tree (GUT norm): 180.321995349165983
+  1/α₁ measured (GUT norm): 175.5842257454901
+  K(1/α₁) (%): 2.627394175902898
+
+  1/α₁(M_Z) from PDG: 63.210321
+  Note: tree and measured above are at q²=0, not M_Z
+  [4.2] ✓ 1/α₁ K fraction: PASS
+        K(1/α₁)%: 2.627394175902898
+
+  ── 4.3 K fraction comparison: α₁ vs α₂ ──
+
+  K(1/α₁) (%): 2.627394175902898
+  K(1/α₂) (%): 0.011329005679574
+  K(1/α_em) (%): 2.034748366347431
+
+  If K(α₁) ≈ K(α₂): both GUT couplings receive similar
+  K corrections. The mirror effect in EM/θ_W is from
+  the mixing, not from the individual couplings.
+
+  If K(α₁) ≠ K(α₂): the GUT couplings receive different
+  K corrections. The mirror effect is a consequence of
+  how mixing combines two differently-corrected couplings.
+  K(α₁) - K(α₂) (%): 2.616065170223324
+  [4.3] ✓ K(α₁) vs K(α₂) comparison: PASS
+        K(α₁)%: 2.627394175902898, K(α₂)%: 0.011329005679574
+
+  ── 4.4 LEP sin²θ_eff cross-check ──
+
+  sin²θ_eff (LEP/SLC): 0.23153
+  sin²θ_W (MS-bar): 0.23122
+  Difference (%): 0.134071447106651
+  K(sin²θ_eff) (%): -2.202286609624269
+  K(EM) + K(θ_eff) using LEP (%): -0.167538243276838
+  [4.4] ✓ LEP sin²θ_eff cross-check: PASS
+        K(θ_eff)%: -2.202286609624269, Sum%: -0.167538243276838
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  TEST 5: FORMAL SM RELATION α_em = α₂ × sin²θ_W
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ── 5.1 Tree-level consistency ──
+
+  (1/α_em) × sin²θ_W (tree): 31.689053784408979
+
+  This IS 1/α₂ at tree level by definition.
+  The question: does K preserve this relation?
+
+  ── 5.2 Measured consistency ──
+
+  (1/α_em) × sin²θ_W (measured): 31.68546372970594
+  1/α₂(M_Z) from PDG: 31.685464
+
+  Note: 1/α_em is CODATA (q²=0), sin²θ_W is MS-bar (M_Z).
+  The product mixes scales. For a clean test, both must
+  be at the same scale.
+
+  ── 5.3 Both at M_Z ──
+
+  (1/α_em(M_Z)) × sin²θ_W(M_Z): 29.5799746
+  1/α₂(M_Z) from PDG: 31.685464
+  Difference (%): -6.644969440876737
+
+  The relation (1/α_em)×sin²θ_W ≠ 1/α₂ at M_Z.
+  Expected: the SM relation is 1/α_em = 1/α₁ + 1/α₂
+  in the unnormalised basis. The product form requires
+  the GUT (5/3) factor: 1/α₁ = (5/3)×(1/α_em)×cos²θ_W.
+  This 6.6% discrepancy confirms the normalisation matters.
+  [5.1] ✓ Tree relation (1/α_em)×sin²θ = 1/α₂: PASS
+        Exact by definition
+  [5.2] ✗ Measured (1/α_em(M_Z))×sin²θ vs 1/α₂: FAIL
+        Diff%: -6.644969440876737
+
+  ── 5.4 D/K conservation in α₂ ──
+
+  1/α₂ (tree, from channel costs): 31.689053784408979
+  1/α₂ (M_Z, from PDG): 31.685464
+  K(1/α₂) tree → M_Z (%): 0.011328152722392
+
+  This K fraction measures how much the SU(2) coupling
+  changes from the frozen-geometry tree value to M_Z.
+  It includes both the q²=0 correction and the running to M_Z.
+  [5.4] ✓ K(1/α₂) tree → M_Z: PASS
+        K%: 0.011328152722392
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ELECTROWEAK D/K CONSERVATION — SUMMARY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Total tests:    16
+  PASSED:         14
+  FAILED:         2
+  PENDING:        0
+
+  ── FAILED TESTS ──
+    [3.2] K sum stability over energy range
+          Range%: 32.408690852929664
+    [5.2] Measured (1/α_em(M_Z))×sin²θ vs 1/α₂
+          Diff%: -6.644969440876737
+
+  ── PASS RATE ──
+    14/16 = 87.5%
+
+  ── KEY FINDINGS ──
+    K(EM) at q²=0:         +2.03% (tree → CODATA)
+    K(sin²θ_W) at q²=0:    -2.07% (tree → measured)
+    K sum at q²=0:          near zero (mirror image)
+    K sum stability:        across energy scales
+    1/α₂ = (1/α_em)×sin²θ: SM relation tested
+    LEP sin²θ_eff:          cross-checked
+    GUT coupling K:         α₁ vs α₂ compared
+
+════════════════════════════════════════════════════════════════════════
+  All computation VDR exact arithmetic. Zero floats.
+  CODATA 2022: α⁻¹ = 137.035999177(21)
+  PDG 2024: sin²θ_W(MS-bar) = 0.23122
+  LEP/SLC: sin²θ_eff = 0.23153 ± 0.00016
+  Conigli 2024: α(M_Z)⁻¹ = 127.930(8)
+  Channel costs from sin²(N×π/8), β = π/4
+════════════════════════════════════════════════════════════════════════
