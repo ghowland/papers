@@ -292,6 +292,7 @@
 | **[HOWL-PHYS-60-2026](papers/papers/PHYS/HOWL-PHYS-60-2026/manuscript.md)** | **The Channel Budget: Entanglement Limits from Discrete Quantum Exchange** | Bilateral Channel Maximums Across the Standard Model, the PCTRM Remainder-Budget Derivation, and Computational Proof via VDR Exact Arithmetic. |
 | **[HOWL-PHYS-61-2026](papers/papers/PHYS/HOWL-PHYS-61-2026/manuscript.md)** | **Planck Cell-Tick Remainder Model (PCTRM) Survives First Falsification Attempt** | Cross-Derivation Convergence on the Entanglement Channel Ceiling. |
 | **[HOWL-PHYS-62-2026](papers/papers/PHYS/HOWL-PHYS-62-2026/manuscript.md)** | **Superluminal Phenomena and Tunnelling Predictions from the Planck Cell-Tick Remainder Model** | Exact Computation via VDR Arithmetic, Experimental Verification, and Pre-Registered Predictions Across the Periodic Table. |
+| **[HOWL-PHYS-63-2026](papers/papers/PHYS/HOWL-PHYS-63-2026/manuscript.md)** | **Gauge Group Derivation from DAG Parent-Child Geometry in PCTRM** | Why SU(3) × SU(2) × U(1) and No Other Combination. |
 
 ---
 
