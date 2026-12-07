@@ -1,0 +1,151 @@
+{
+  "check_Surplus at outer_e=4_status": "PASS",
+  "check_Surplus at outer_e=4_computed": {
+    "v": 6577461950701987,
+    "d": 40000000000000000,
+    "r": 0
+  },
+  "check_Surplus at outer_e=4_expected": {
+    "v": 164436,
+    "d": 1000000,
+    "r": 0
+  },
+  "check_Surplus at outer_e=4_miss_pct": {
+    "v": 0,
+    "d": 1000,
+    "r": 0
+  },
+  "check_Surplus at outer_e=5_status": "PASS",
+  "check_Surplus at outer_e=5_computed": {
+    "v": 661967641512457,
+    "d": 50000000000000000,
+    "r": 0
+  },
+  "check_Surplus at outer_e=5_expected": {
+    "v": 13239,
+    "d": 1000000,
+    "r": 0
+  },
+  "check_Surplus at outer_e=5_miss_pct": {
+    "v": 2,
+    "d": 1000,
+    "r": 0
+  },
+  "check_k(donor 5, host 4)_status": "PASS",
+  "check_k(donor 5, host 4)_computed": {
+    "v": 2647870566049828,
+    "d": 32887309753509935,
+    "r": 0
+  },
+  "check_k(donor 5, host 4)_expected": {
+    "v": 80513,
+    "d": 1000000,
+    "r": 0
+  },
+  "check_k(donor 5, host 4)_miss_pct": {
+    "v": 0,
+    "d": 1000,
+    "r": 0
+  },
+  "check_k(acceptor 3, host 4)_status": "PASS",
+  "check_k(acceptor 3, host 4)_computed": {
+    "v": 37239429592214444,
+    "d": 19732385852105961,
+    "r": 0
+  },
+  "check_k(acceptor 3, host 4)_expected": {
+    "v": 1887223,
+    "d": 1000000,
+    "r": 0
+  },
+  "check_k(acceptor 3, host 4)_miss_pct": {
+    "v": 0,
+    "d": 1000,
+    "r": 0
+  },
+  "check_E_a P in Si (meV)_status": "PASS",
+  "check_E_a P in Si (meV)_computed": {
+    "v": 1305724446648257492332960934735901,
+    "d": 8221827438377483750000000000000,
+    "r": 0
+  },
+  "check_E_a P in Si (meV)_expected": {
+    "v": 1588,
+    "d": 10,
+    "r": 0
+  },
+  "check_E_a P in Si (meV)_miss_pct": {
+    "v": 7,
+    "d": 1000,
+    "r": 0
+  },
+  "check_E_a B in Si (meV)_status": "PASS",
+  "check_E_a B in Si (meV)_computed": {
+    "v": 251981910756681270450220531264823,
+    "d": 1644365487675496750000000000000,
+    "r": 0
+  },
+  "check_E_a B in Si (meV)_expected": {
+    "v": 1532,
+    "d": 10,
+    "r": 0
+  },
+  "check_E_a B in Si (meV)_miss_pct": {
+    "v": 25,
+    "d": 1000,
+    "r": 0
+  },
+  "check_Koide K leptons_status": "PASS",
+  "check_Koide K leptons_computed": {
+    "v": 750593007768044,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "check_Koide K leptons_expected": {
+    "v": 666660,
+    "d": 1000000,
+    "r": 0
+  },
+  "check_Koide K leptons_miss_pct": {
+    "v": 0,
+    "d": 1000,
+    "r": 0
+  },
+  "check_Bandgap pred outer_e=4 (meV)_status": "PASS",
+  "check_Bandgap pred outer_e=4 (meV)_computed": {
+    "v": 41142843535843410320883,
+    "d": 10000000000000000000,
+    "r": 0
+  },
+  "check_Bandgap pred outer_e=4 (meV)_expected": {
+    "v": 41142,
+    "d": 10,
+    "r": 0
+  },
+  "check_Bandgap pred outer_e=4 (meV)_miss_pct": {
+    "v": 2,
+    "d": 1000,
+    "r": 0
+  },
+  "check_1/\u03b1 \u00d7 48/49_status": "PASS",
+  "check_1/\u03b1 \u00d7 48/49_computed": {
+    "v": 1678587,
+    "d": 12250,
+    "r": 0
+  },
+  "check_1/\u03b1 \u00d7 48/49_expected": {
+    "v": 137027,
+    "d": 1000,
+    "r": 0
+  },
+  "check_1/\u03b1 \u00d7 48/49_miss_pct": {
+    "v": 0,
+    "d": 1000,
+    "r": 0
+  },
+  "total_checks": 9,
+  "pass_count": 9,
+  "fail_count": 0,
+  "skip_count": 0,
+  "all_passed": true
+}

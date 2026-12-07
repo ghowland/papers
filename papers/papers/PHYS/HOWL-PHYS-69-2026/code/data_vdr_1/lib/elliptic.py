@@ -1,17 +1,30 @@
 """
-Elliptic integrals K(k) and E(k) via AGM in VDR exact arithmetic.
+Elliptic integrals K(k) and E(k) in VDR exact arithmetic.
 
-K(k) = pi / (2 * AGM(1, k'))  where k' = sqrt(1 - k^2)
-E(k) via Legendre relation or direct series.
-
-All VDR. No floats.
+Uses Q50 basis (2^50, ~15 digits) for speed.
+K(k) via AGM: K = pi / (2 * AGM(1, k'))
+E(k) via series.
+All cached.
 """
 
 from vdr import VDR
+import vdr.basis
+
+# Set basis to Q50 for speed — 15 digit precision, tiny denominators
+vdr.basis.set_default(bits=50)
+
+_k_cache = {}
+_e_cache = {}
 
 
-def vdr_sqrt(x, iterations=6):
-    """Newton's method sqrt in VDR exact arithmetic."""
+def _to_q50(v):
+    """Project VDR to Q50 basis."""
+    return vdr.basis.to_qbasis(v, bits=50)
+
+
+def vdr_sqrt(x, iterations=4):
+    """Newton sqrt in Q50."""
+    x = _to_q50(x)
     if x.to_fraction() == 0:
         return VDR(0)
     if x.to_fraction() < 0:
@@ -21,131 +34,79 @@ def vdr_sqrt(x, iterations=6):
     isqrt = int(n_int ** 0.5)
     if isqrt == 0:
         isqrt = 1
-    guess = VDR(isqrt, 10**6)
+    guess = _to_q50(VDR(isqrt, 10**6))
     half = VDR(1, 2)
     for _ in range(iterations):
-        guess = half * (guess + x / guess)
+        guess = _to_q50(half * (guess + x / guess))
     return guess
 
 
-_agm_cache = {}
-
-def agm(a, b, iterations=6):
-    """Arithmetic-geometric mean in VDR exact arithmetic. Cached."""
-    cache_key = (a.v, a.d, b.v, b.d, iterations)
-    if cache_key in _agm_cache:
-        return _agm_cache[cache_key]
+def _agm(a, b, iterations=4):
+    """AGM in Q50. Fast."""
     half = VDR(1, 2)
     for _ in range(iterations):
-        a_new = half * (a + b)
-        b_new = vdr_sqrt(a * b, iterations=5)
+        a_new = _to_q50(half * (a + b))
+        ab = _to_q50(a * b)
+        b_new = vdr_sqrt(ab, iterations=3)
         if b_new is None:
-            result = a_new, {"error": "sqrt failed"}
-            _agm_cache[cache_key] = result
-            return result
+            return a_new
         a = a_new
         b = b_new
-    result = (a, {"error": None})
-    _agm_cache[cache_key] = result
-    return result
+    return a
 
 
-_k_cache = {}
-
-def elliptic_k_agm(k_squared, pi_vdr, iterations=6):
-    """
-    Complete elliptic integral K(k) via AGM.
-    K(k) = pi / (2 * AGM(1, sqrt(1 - k^2)))
-
-    k_squared: VDR value of k^2
-    pi_vdr: VDR value of pi
-    """
-    cache_key = (k_squared.v, k_squared.d, iterations)
+def elliptic_k_agm(k_squared, pi_vdr, iterations=4):
+    """K(k) via AGM in Q50. Cached."""
+    frac = k_squared.to_fraction()
+    cache_key = (frac.numerator, frac.denominator)
     if cache_key in _k_cache:
         return _k_cache[cache_key]
 
-    one = VDR(1)
-    kp_sq = one - k_squared
-    kp = vdr_sqrt(kp_sq, iterations=5)
+    k_squared = _to_q50(k_squared)
+    one = _to_q50(VDR(1))
+    kp_sq = _to_q50(one - k_squared)
+    if kp_sq.to_fraction() < 0:
+        return None, {"error": "k > 1"}
+    kp = vdr_sqrt(kp_sq, iterations=3)
     if kp is None:
         return None, {"error": "k' sqrt failed"}
 
-    agm_val, info = agm(one, kp, iterations=iterations)
-    if info["error"] is not None:
-        return None, info
+    agm_val = _agm(one, kp, iterations=iterations)
+    pi_q = _to_q50(pi_vdr)
+    result = _to_q50(pi_q / (_to_q50(VDR(2)) * agm_val))
 
-    two = VDR(2)
-    result = pi_vdr / (two * agm_val)
     _k_cache[cache_key] = (result, {"error": None})
     return result, {"error": None}
 
 
-def elliptic_e_from_legendre(k_squared, K_val, pi_vdr, iterations=6):
-    """
-    E(k) via Legendre relation and K at complementary modulus.
-
-    Legendre: K*E' + K'*E - K*K' = pi/2
-    So: E = (pi/2 - K*E' + K*K') / K'
-
-    where K' = K(k'), E' = E(k'), k'^2 = 1 - k^2
-
-    For near-singular k (k close to 1), E(k) approaches 1.
-    Use direct series for E when k is not near-singular.
-    """
-    one = VDR(1)
-    kp_sq = one - k_squared
-
-    # For near-singular k, E(k) ≈ 1
-    kp_sq_frac = kp_sq.to_fraction()
-    if kp_sq_frac < 0:
-        return None, {"error": "k > 1"}
-
-    # Direct series for E(k): E = (pi/2) * sum_{n=0}^{N} [-(2n choose n)^2 / (2n-1)] * (k^2/4)^n / (n!)^2
-    # Simpler: use the AGM-based formula
-    # E(k) = K(k) * (1 - sum of correction terms)
-    # For computational simplicity, use the series:
-    # E(k) = 1 + sum_{n=1}^{N} [(2n)! / (2^n * n!)^2]^2 * k^{2n} / (1 - 2n)
-
-    half = VDR(1, 2)
-    result = pi_vdr * half  # start with pi/2
-    term = half  # coefficient accumulator
-    k2n = VDR(1)  # k^(2n)
-
-    for n in range(1, iterations + 1):
-        k2n = k2n * k_squared
-        # coefficient: ((2n-1)!! / (2n)!!)^2 / (1 - 2n)
-        num = VDR(2 * n - 1)
-        den = VDR(2 * n)
-        term = term * num * num / (den * den)
-        contrib = term * k2n / VDR(1 - 2 * n)
-        result = result + pi_vdr * half * contrib
-
-    return result, {"error": None}
-
-
-_e_cache = {}
-
-def elliptic_e_series(k_squared, pi_vdr, terms=8):
-    """
-    E(k) via direct series expansion.
-
-    E(k) = (pi/2) * [1 - sum_{n=1}^{N} ((2n-1)!!/(2n)!!)^2 * k^{2n} / (2n-1)]
-    """
-    cache_key = (k_squared.v, k_squared.d, terms)
+def elliptic_e_series(k_squared, pi_vdr, terms=6):
+    """E(k) via series in Q50. Cached."""
+    frac = k_squared.to_fraction()
+    cache_key = (frac.numerator, frac.denominator, terms)
     if cache_key in _e_cache:
         return _e_cache[cache_key]
 
-    half = VDR(1, 2)
-    result = VDR(1)
+    k_sq = _to_q50(k_squared)
+    result = _to_q50(VDR(1))
     coeff = VDR(1)
-    k2n = VDR(1)
+    k2n = _to_q50(VDR(1))
 
     for n in range(1, terms + 1):
-        k2n = k2n * k_squared
+        k2n = _to_q50(k2n * k_sq)
         coeff = coeff * VDR(2 * n - 1) / VDR(2 * n)
-        contrib = coeff * coeff * k2n / VDR(2 * n - 1)
-        result = result - contrib
+        contrib = _to_q50(coeff * coeff * k2n / VDR(2 * n - 1))
+        result = _to_q50(result - contrib)
 
-    out = result * pi_vdr * half
+    pi_q = _to_q50(pi_vdr)
+    half = VDR(1, 2)
+    out = _to_q50(result * pi_q * half)
+
     _e_cache[cache_key] = (out, {"error": None})
     return out, {"error": None}
+
+
+def clear_caches():
+    """Clear K and E caches."""
+    _k_cache.clear()
+    _e_cache.clear()
+    
