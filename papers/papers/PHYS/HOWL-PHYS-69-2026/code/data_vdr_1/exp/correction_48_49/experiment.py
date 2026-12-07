@@ -71,14 +71,13 @@ class Correction4849Experiment(Experiment):
         results["target_K_inv_for_48_49"] = target_K_inv
 
         # Scan k values to find where K(k) = 49π/96
-        # 49π/96 ≈ 1.6035, slightly above π/2 ≈ 1.5708
-        # This corresponds to a small k
+        # Coarse scan: k from 0.05 to 0.45 step 0.05
         best_k = None
         best_miss = None
-        for k_int in range(1, 500):
-            k_test = VDR(k_int, 1000)  # k from 0.001 to 0.499
+        for k_int in range(1, 10):
+            k_test = VDR(k_int * 50, 1000)
             k_sq = k_test * k_test
-            K_test, info = elliptic_k_agm(k_sq, pi, iterations=12)
+            K_test, info = elliptic_k_agm(k_sq, pi)
             if K_test is None:
                 continue
             diff = K_test - target_K_inv
@@ -88,6 +87,24 @@ class Correction4849Experiment(Experiment):
             if best_miss is None or diff_frac < best_miss:
                 best_miss = diff_frac
                 best_k = k_test
+
+        # Fine scan around best
+        if best_k is not None:
+            center = int(best_k.to_fraction() * 1000)
+            for k_int in range(max(1, center - 50), min(500, center + 50)):
+                k_test = VDR(k_int, 1000)
+                k_sq = k_test * k_test
+                K_test, info = elliptic_k_agm(k_sq, pi)
+                if K_test is None:
+                    continue
+                diff = K_test - target_K_inv
+                if diff.to_fraction() < 0:
+                    diff = VDR(0) - diff
+                diff_frac = float(diff.to_fraction())
+                if best_miss is None or diff_frac < best_miss:
+                    best_miss = diff_frac
+                    best_k = k_test
+
 
         if best_k is not None:
             results["k_alpha_inv_best"] = best_k
@@ -100,16 +117,16 @@ class Correction4849Experiment(Experiment):
                 results["miss_from_48_49_pct"] = miss
 
         # Test: E(k)/K(k) = 48/49 — find k
+        # E/K is monotonically decreasing from 1 at k=0, so binary-style search
         best_k_ek = None
         best_miss_ek = None
-        for k_int in range(1, 999):
-            k_test = VDR(k_int, 1000)
+        # Coarse: step 0.05
+        for k_int in range(1, 20):
+            k_test = VDR(k_int * 50, 1000)
             k_sq = k_test * k_test
-            K_test, _ = elliptic_k_agm(k_sq, pi, iterations=12)
-            E_test, _ = elliptic_e_series(k_sq, pi, terms=15)
-            if K_test is None or E_test is None:
-                continue
-            if K_test.to_fraction() == 0:
+            K_test, _ = elliptic_k_agm(k_sq, pi)
+            E_test, _ = elliptic_e_series(k_sq, pi)
+            if K_test is None or E_test is None or K_test.to_fraction() == 0:
                 continue
             ek_ratio = E_test / K_test
             diff = ek_ratio - corr
@@ -119,6 +136,24 @@ class Correction4849Experiment(Experiment):
             if best_miss_ek is None or diff_frac < best_miss_ek:
                 best_miss_ek = diff_frac
                 best_k_ek = k_test
+        # Fine scan around best
+        if best_k_ek is not None:
+            center = int(best_k_ek.to_fraction() * 1000)
+            for k_int in range(max(1, center - 50), min(999, center + 50)):
+                k_test = VDR(k_int, 1000)
+                k_sq = k_test * k_test
+                K_test, _ = elliptic_k_agm(k_sq, pi)
+                E_test, _ = elliptic_e_series(k_sq, pi)
+                if K_test is None or E_test is None or K_test.to_fraction() == 0:
+                    continue
+                ek_ratio = E_test / K_test
+                diff = ek_ratio - corr
+                if diff.to_fraction() < 0:
+                    diff = VDR(0) - diff
+                diff_frac = float(diff.to_fraction())
+                if diff_frac < best_miss_ek:
+                    best_miss_ek = diff_frac
+                    best_k_ek = k_test
 
         if best_k_ek is not None:
             results["k_where_EK_is_48_49"] = best_k_ek
@@ -133,8 +168,8 @@ class Correction4849Experiment(Experiment):
         # Test: alpha gap against K/E expressions
         # gap = alpha_codata - alpha_tree ≈ -2.847
         # Test gap = -n × K(k₈₁)/π for small n
-        K81, _ = elliptic_k_agm(k81 * k81, pi, iterations=15)
-        K83, _ = elliptic_k_agm(k83 * k83, pi, iterations=15)
+        K81, _ = elliptic_k_agm(k81 * k81, pi)
+        K83, _ = elliptic_k_agm(k83 * k83, pi)
 
         if K81 is not None:
             K81_over_pi = K81 / pi
@@ -191,10 +226,26 @@ class Correction4849Experiment(Experiment):
         results["one_minus_k81"] = one_minus_k81
         results["one_minus_k83"] = one_minus_k83
 
-        # Scan β^a × sin²^b × ceiling^c / (ceiling+1)^d for a,b,c,d ∈ 0..4
-        # against 1-k₈₁ and 1-k₈₃
+        # Precompute powers of β, sin², ceiling, 7
         c_int = int(ceiling.to_fraction())
         c7_int = int(c7.to_fraction())
+        beta_float = float(beta.to_fraction())
+        sin2_float = float(sin2.to_fraction())
+        c_float = float(c_int)
+        c7_float = float(c7_int)
+
+        beta_pows = [1.0]
+        sin2_pows = [1.0]
+        c_pows = {0: 1.0}
+        c7_pows = {0: 1.0}
+        for i in range(1, 5):
+            beta_pows.append(beta_pows[-1] * beta_float)
+            sin2_pows.append(sin2_pows[-1] * sin2_float)
+        for i in range(1, 5):
+            c_pows[i] = c_pows[i-1] * c_float
+            c_pows[-i] = 1.0 / c_pows[i]
+            c7_pows[i] = c7_pows[i-1] * c7_float
+            c7_pows[-i] = 1.0 / c7_pows[i]
 
         for target_label, target_val in [("k81", one_minus_k81), ("k83", one_minus_k83)]:
             best_expr_miss = None
@@ -207,45 +258,18 @@ class Correction4849Experiment(Experiment):
                 for b in range(5):
                     for c in range(-4, 5):
                         for d in range(-4, 5):
-                            # Compute β^a × sin²^b × ceiling^c × (ceiling+1)^d
-                            val = VDR(1)
-                            name_parts = []
-                            if a > 0:
-                                for _ in range(a):
-                                    val = val * beta
-                                name_parts.append(f"β^{a}")
-                            if b > 0:
-                                for _ in range(b):
-                                    val = val * sin2
-                                name_parts.append(f"sin²^{b}")
-                            if c != 0:
-                                if c > 0:
-                                    for _ in range(c):
-                                        val = val * ceiling
-                                    name_parts.append(f"C^{c}")
-                                else:
-                                    for _ in range(-c):
-                                        val = val / ceiling
-                                    name_parts.append(f"C^{c}")
-                            if d != 0:
-                                if d > 0:
-                                    for _ in range(d):
-                                        val = val * c7
-                                    name_parts.append(f"7^{d}")
-                                else:
-                                    for _ in range(-d):
-                                        val = val / c7
-                                    name_parts.append(f"7^{d}")
-
-                            if not name_parts:
+                            if a == 0 and b == 0 and c == 0 and d == 0:
                                 continue
-
-                            val_float = float(val.to_fraction())
+                            val_float = beta_pows[a] * sin2_pows[b] * c_pows[c] * c7_pows[d]
                             if val_float == 0:
                                 continue
-
                             miss_frac = abs((val_float - target_float) / target_float)
-                            if miss_frac < 0.01:  # within 1%
+                            if miss_frac < 0.01:
+                                name_parts = []
+                                if a > 0: name_parts.append(f"β^{a}")
+                                if b > 0: name_parts.append(f"sin²^{b}")
+                                if c != 0: name_parts.append(f"C^{c}")
+                                if d != 0: name_parts.append(f"7^{d}")
                                 expr_name = " × ".join(name_parts)
                                 if best_expr_miss is None or miss_frac < best_expr_miss:
                                     best_expr_miss = miss_frac

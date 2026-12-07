@@ -62,7 +62,24 @@ class ModuliFromPctrmExperiment(Experiment):
             s = per_electron_surplus(n, ceiling_int, e_ch, r_bud)
             named_vals[f"s{n}"] = s
 
-        # Phase 1: β^a × sin²^b × C^c × 7^d scan
+        # Phase 1: β^a × sin²^b × C^c × 7^d scan (float precomputation)
+        beta_f = float(beta.to_fraction())
+        sin2_f = float(sin2.to_fraction())
+        ceil_f = float(ceiling.to_fraction())
+        c7_f = float(c7.to_fraction())
+
+        bp = [1.0]
+        sp = [1.0]
+        cp = {0: 1.0}
+        dp = {0: 1.0}
+        for i in range(1, 5):
+            bp.append(bp[-1] * beta_f)
+            sp.append(sp[-1] * sin2_f)
+            cp[i] = cp[i-1] * ceil_f
+            cp[-i] = 1.0 / cp[i]
+            dp[i] = dp[i-1] * c7_f
+            dp[-i] = 1.0 / dp[i]
+
         for target_label, target_float in [("k81", target_81), ("k83", target_83)]:
             if target_float == 0:
                 continue
@@ -74,38 +91,28 @@ class ModuliFromPctrmExperiment(Experiment):
                         for d in range(-4, 5):
                             if a == 0 and b == 0 and c == 0 and d == 0:
                                 continue
-                            val = VDR(1)
-                            parts = []
-                            for _ in range(a):
-                                val = val * beta
-                            if a > 0:
-                                parts.append(f"β^{a}")
-                            for _ in range(b):
-                                val = val * sin2
-                            if b > 0:
-                                parts.append(f"sin²^{b}")
-                            if c > 0:
-                                for _ in range(c):
-                                    val = val * ceiling
-                                parts.append(f"C^{c}")
-                            elif c < 0:
-                                for _ in range(-c):
-                                    val = val / ceiling
-                                parts.append(f"C^{c}")
-                            if d > 0:
-                                for _ in range(d):
-                                    val = val * c7
-                                parts.append(f"7^{d}")
-                            elif d < 0:
-                                for _ in range(-d):
-                                    val = val / c7
-                                parts.append(f"7^{d}")
-
-                            val_float = float(val.to_fraction())
+                            val_float = bp[a] * sp[b] * cp[c] * dp[d]
                             if val_float <= 0:
                                 continue
                             miss = abs((val_float - target_float) / target_float)
-                            if miss < 0.05:  # within 5%
+                            if miss < 0.05:
+                                parts = []
+                                if a > 0: parts.append(f"β^{a}")
+                                if b > 0: parts.append(f"sin²^{b}")
+                                if c != 0: parts.append(f"C^{c}")
+                                if d != 0: parts.append(f"7^{d}")
+                                # Only build VDR for matches
+                                val = VDR(1)
+                                for _ in range(a): val = val * beta
+                                for _ in range(b): val = val * sin2
+                                if c > 0:
+                                    for _ in range(c): val = val * ceiling
+                                elif c < 0:
+                                    for _ in range(-c): val = val / ceiling
+                                if d > 0:
+                                    for _ in range(d): val = val * c7
+                                elif d < 0:
+                                    for _ in range(-d): val = val / c7
                                 matches.append({
                                     "expr": " × ".join(parts),
                                     "miss_pct": miss * 100,
@@ -121,21 +128,19 @@ class ModuliFromPctrmExperiment(Experiment):
 
             results[f"scan1_{target_label}_total_matches"] = len(matches)
 
-        # Phase 2: ratios of named PCTRM quantities
-        # Test: 1-k = named_a / named_b for all pairs
+        # Phase 2: ratios of named PCTRM quantities (float comparison for speed)
         for target_label, target_float in [("k81", target_81), ("k83", target_83)]:
             if target_float == 0:
                 continue
             ratio_matches = []
             names = list(named_vals.keys())
-            for i, na in enumerate(names):
-                va = named_vals[na]
-                va_float = float(va.to_fraction())
+            float_vals = {n: float(named_vals[n].to_fraction()) for n in names}
+            for na in names:
+                va_float = float_vals[na]
                 if va_float <= 0:
                     continue
                 for nb in names:
-                    vb = named_vals[nb]
-                    vb_float = float(vb.to_fraction())
+                    vb_float = float_vals[nb]
                     if vb_float <= 0:
                         continue
                     ratio_float = va_float / vb_float

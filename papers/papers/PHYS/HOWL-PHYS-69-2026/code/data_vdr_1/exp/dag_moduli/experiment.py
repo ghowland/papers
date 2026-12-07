@@ -71,8 +71,8 @@ class DagModuliExperiment(Experiment):
         results["k_soliton_x_sibling"] = k_soliton * k_sibling
 
         # Compare to K₈₁/π and K₈₃/π
-        K81, _ = elliptic_k_agm(k81 * k81, pi, iterations=15)
-        K83, _ = elliptic_k_agm(k83 * k83, pi, iterations=15)
+        K81, _ = elliptic_k_agm(k81 * k81, pi)
+        K83, _ = elliptic_k_agm(k83 * k83, pi)
 
         if K81 is not None:
             K81_pi = K81 / pi

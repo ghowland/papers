@@ -129,13 +129,14 @@ class ToroidalActivationExperiment(Experiment):
             target_ratio = ea_meas_p / ea_sph_p  # E/K we need
             results["target_EK_ratio_si_P"] = target_ratio
 
+            # Coarse scan: k from 0.05 to 0.95 step 0.05
             best_k_host = None
             best_k_miss = None
-            for k_int in range(1, 999):
-                k_test = VDR(k_int, 1000)
+            for k_int in range(1, 20):
+                k_test = VDR(k_int * 50, 1000)  # 0.05, 0.10, ... 0.95
                 k_sq = k_test * k_test
-                K_t, _ = elliptic_k_agm(k_sq, pi, iterations=10)
-                E_t, _ = elliptic_e_series(k_sq, pi, terms=12)
+                K_t, _ = elliptic_k_agm(k_sq, pi)
+                E_t, _ = elliptic_e_series(k_sq, pi)
                 if K_t is None or E_t is None or K_t.to_fraction() == 0:
                     continue
                 ek = E_t / K_t
@@ -146,6 +147,25 @@ class ToroidalActivationExperiment(Experiment):
                 if best_k_miss is None or d_float < best_k_miss:
                     best_k_miss = d_float
                     best_k_host = k_test
+
+            # Fine scan around best coarse result
+            if best_k_host is not None:
+                center = int(best_k_host.to_fraction() * 1000)
+                for k_int in range(max(1, center - 50), min(999, center + 50)):
+                    k_test = VDR(k_int, 1000)
+                    k_sq = k_test * k_test
+                    K_t, _ = elliptic_k_agm(k_sq, pi)
+                    E_t, _ = elliptic_e_series(k_sq, pi)
+                    if K_t is None or E_t is None or K_t.to_fraction() == 0:
+                        continue
+                    ek = E_t / K_t
+                    diff = ek - target_ratio
+                    if diff.to_fraction() < 0:
+                        diff = VDR(0) - diff
+                    d_float = float(diff.to_fraction())
+                    if d_float < best_k_miss:
+                        best_k_miss = d_float
+                        best_k_host = k_test
 
             if best_k_host is not None:
                 results["k_host_si_from_P"] = best_k_host

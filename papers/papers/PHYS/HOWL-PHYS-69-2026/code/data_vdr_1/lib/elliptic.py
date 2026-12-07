@@ -10,7 +10,7 @@ All VDR. No floats.
 from vdr import VDR
 
 
-def vdr_sqrt(x, iterations=10):
+def vdr_sqrt(x, iterations=6):
     """Newton's method sqrt in VDR exact arithmetic."""
     if x.to_fraction() == 0:
         return VDR(0)
@@ -28,20 +28,31 @@ def vdr_sqrt(x, iterations=10):
     return guess
 
 
-def agm(a, b, iterations=15):
-    """Arithmetic-geometric mean in VDR exact arithmetic."""
+_agm_cache = {}
+
+def agm(a, b, iterations=6):
+    """Arithmetic-geometric mean in VDR exact arithmetic. Cached."""
+    cache_key = (a.v, a.d, b.v, b.d, iterations)
+    if cache_key in _agm_cache:
+        return _agm_cache[cache_key]
     half = VDR(1, 2)
     for _ in range(iterations):
         a_new = half * (a + b)
-        b_new = vdr_sqrt(a * b)
+        b_new = vdr_sqrt(a * b, iterations=5)
         if b_new is None:
-            return a_new, {"error": "sqrt failed"}
+            result = a_new, {"error": "sqrt failed"}
+            _agm_cache[cache_key] = result
+            return result
         a = a_new
         b = b_new
-    return a, {"error": None}
+    result = (a, {"error": None})
+    _agm_cache[cache_key] = result
+    return result
 
 
-def elliptic_k_agm(k_squared, pi_vdr, iterations=15):
+_k_cache = {}
+
+def elliptic_k_agm(k_squared, pi_vdr, iterations=6):
     """
     Complete elliptic integral K(k) via AGM.
     K(k) = pi / (2 * AGM(1, sqrt(1 - k^2)))
@@ -49,9 +60,13 @@ def elliptic_k_agm(k_squared, pi_vdr, iterations=15):
     k_squared: VDR value of k^2
     pi_vdr: VDR value of pi
     """
+    cache_key = (k_squared.v, k_squared.d, iterations)
+    if cache_key in _k_cache:
+        return _k_cache[cache_key]
+
     one = VDR(1)
     kp_sq = one - k_squared
-    kp = vdr_sqrt(kp_sq)
+    kp = vdr_sqrt(kp_sq, iterations=5)
     if kp is None:
         return None, {"error": "k' sqrt failed"}
 
@@ -61,10 +76,11 @@ def elliptic_k_agm(k_squared, pi_vdr, iterations=15):
 
     two = VDR(2)
     result = pi_vdr / (two * agm_val)
+    _k_cache[cache_key] = (result, {"error": None})
     return result, {"error": None}
 
 
-def elliptic_e_from_legendre(k_squared, K_val, pi_vdr, iterations=15):
+def elliptic_e_from_legendre(k_squared, K_val, pi_vdr, iterations=6):
     """
     E(k) via Legendre relation and K at complementary modulus.
 
@@ -107,12 +123,18 @@ def elliptic_e_from_legendre(k_squared, K_val, pi_vdr, iterations=15):
     return result, {"error": None}
 
 
-def elliptic_e_series(k_squared, pi_vdr, terms=20):
+_e_cache = {}
+
+def elliptic_e_series(k_squared, pi_vdr, terms=8):
     """
     E(k) via direct series expansion.
 
     E(k) = (pi/2) * [1 - sum_{n=1}^{N} ((2n-1)!!/(2n)!!)^2 * k^{2n} / (2n-1)]
     """
+    cache_key = (k_squared.v, k_squared.d, terms)
+    if cache_key in _e_cache:
+        return _e_cache[cache_key]
+
     half = VDR(1, 2)
     result = VDR(1)
     coeff = VDR(1)
@@ -124,5 +146,6 @@ def elliptic_e_series(k_squared, pi_vdr, terms=20):
         contrib = coeff * coeff * k2n / VDR(2 * n - 1)
         result = result - contrib
 
-    return result * pi_vdr * half, {"error": None}
-
+    out = result * pi_vdr * half
+    _e_cache[cache_key] = (out, {"error": None})
+    return out, {"error": None}

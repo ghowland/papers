@@ -29,7 +29,7 @@ class TopologyModuliExperiment(Experiment):
             results[f"one_minus_k{label}"] = VDR(1) - k_val
 
             # K(k) via AGM
-            K_val, info = elliptic_k_agm(k_sq, pi, iterations=15)
+            K_val, info = elliptic_k_agm(k_sq, pi)
             if K_val is not None:
                 results[f"K_k{label}"] = K_val
                 results[f"K_over_pi_k{label}"] = K_val / pi
@@ -56,7 +56,7 @@ class TopologyModuliExperiment(Experiment):
                         results[f"aspect_ratio_k{label}"] = K_val / Kp_val
 
                 # E(k')
-                Ep_val, _ = elliptic_e_series(kp_sq_val, pi, terms=20)
+                Ep_val, _ = elliptic_e_series(kp_sq_val, pi)
                 if Ep_val is not None:
                     results[f"Eprime_k{label}"] = Ep_val
 
@@ -78,8 +78,8 @@ class TopologyModuliExperiment(Experiment):
         # Find k where E(k)/K(k) = 2/3 by testing k = 0.7739
         k_23 = VDR(7739, 10000)
         k_23_sq = k_23 * k_23
-        K_23, _ = elliptic_k_agm(k_23_sq, pi, iterations=15)
-        E_23, _ = elliptic_e_series(k_23_sq, pi, terms=20)
+        K_23, _ = elliptic_k_agm(k_23_sq, pi)
+        E_23, _ = elliptic_e_series(k_23_sq, pi)
         if K_23 is not None and E_23 is not None:
             e_over_k_23 = E_23 / K_23
             results["k_where_EoverK_is_23"] = k_23

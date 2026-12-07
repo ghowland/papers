@@ -47,11 +47,11 @@ class A4ToroidalExperiment(Experiment):
             best_k = None
             best_miss = None
 
-            # Coarse scan: k from 0.900 to 0.999 step 0.001
-            for k_int in range(900, 1000):
-                k_test = VDR(k_int, 1000)
+            # Coarse scan: k from 0.90 to 0.99 step 0.01
+            for k_int in range(90, 100):
+                k_test = VDR(k_int * 10, 1000)  # 0.900, 0.910, ... 0.990
                 k_sq = k_test * k_test
-                K_v, _ = elliptic_k_agm(k_sq, pi, iterations=10)
+                K_v, _ = elliptic_k_agm(k_sq, pi)
                 if K_v is None:
                     continue
                 candidate = gauge_val * K_v / pi
@@ -64,12 +64,12 @@ class A4ToroidalExperiment(Experiment):
                     best_k = k_test
 
             if best_k is not None:
-                # Fine scan around best_k
+                # Fine scan: step 0.001 around best coarse
                 best_k_int = int(best_k.to_fraction() * 1000)
-                for k_fine in range(max(1, best_k_int * 10 - 50), min(10000, best_k_int * 10 + 50)):
-                    k_test = VDR(k_fine, 10000)
+                for k_fine in range(max(900, best_k_int - 10), min(999, best_k_int + 10)):
+                    k_test = VDR(k_fine, 1000)
                     k_sq = k_test * k_test
-                    K_v, _ = elliptic_k_agm(k_sq, pi, iterations=12)
+                    K_v, _ = elliptic_k_agm(k_sq, pi)
                     if K_v is None:
                         continue
                     candidate = gauge_val * K_v / pi
@@ -83,7 +83,7 @@ class A4ToroidalExperiment(Experiment):
 
                 # Compute final result at best_k
                 k_sq = best_k * best_k
-                K_final, _ = elliptic_k_agm(k_sq, pi, iterations=15)
+                K_final, _ = elliptic_k_agm(k_sq, pi)
                 if K_final is not None:
                     a4_pred = gauge_val * K_final / pi
                     miss_pct = (a4_pred - a4) / a4 * VDR(100)
@@ -95,7 +95,7 @@ class A4ToroidalExperiment(Experiment):
         # Test at the extracted topology moduli directly
         for label, k_val in [("k81", k81), ("k83", k83)]:
             k_sq = k_val * k_val
-            K_v, _ = elliptic_k_agm(k_sq, pi, iterations=15)
+            K_v, _ = elliptic_k_agm(k_sq, pi)
             if K_v is not None:
                 for gauge_name, gauge_val in GAUGE_CANDIDATES[:3]:
                     candidate = gauge_val * K_v / pi

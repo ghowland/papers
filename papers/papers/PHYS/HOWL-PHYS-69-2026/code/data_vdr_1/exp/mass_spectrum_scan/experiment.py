@@ -30,8 +30,8 @@ class MassSpectrumScanExperiment(Experiment):
         results = {}
 
         # Compute K/π at both moduli
-        K81, _ = elliptic_k_agm(k81 * k81, pi, iterations=15)
-        K83, _ = elliptic_k_agm(k83 * k83, pi, iterations=15)
+        K81, _ = elliptic_k_agm(k81 * k81, pi)
+        K83, _ = elliptic_k_agm(k83 * k83, pi)
 
         if K81 is None or K83 is None:
             results["error"] = "Failed to compute K at extracted moduli"
