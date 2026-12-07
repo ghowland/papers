@@ -1,0 +1,222 @@
+════════════════════════════════════════════════════════════════════════
+  PCTRM SUPERLUMINAL PHENOMENA
+  Mechanical Explanations via VDR Exact Arithmetic
+════════════════════════════════════════════════════════════════════════
+
+────────────────────────────────────────────────────────────────────────
+  1. EPR/BELL ENTANGLEMENT CORRELATIONS
+  Mechanism: Graph-Euclidean asymmetry
+────────────────────────────────────────────────────────────────────────
+  Euclidean separation (cells): 1300000
+  DAG path length (edges): 1
+  Setup cost (ticks at c): 1300000
+  Measurement propagation (ticks): 0
+  Apparent signal speed: undefined (no signal propagates)
+  Substrate speed at every step: 1 cell/tick (c)
+  Information from measurement event: 0
+  Information from setup (pre-loaded): 1
+  Geneva lower bound if signal existed (× c): 10000
+  PCTRM: no signal exists. Bound is vacuous.
+
+
+────────────────────────────────────────────────────────────────────────
+  2. SUPERLUMINAL GROUP VELOCITY (ANOMALOUS DISPERSION)
+  Mechanism: Pre-loaded state displacement
+────────────────────────────────────────────────────────────────────────
+  Atoms in chain: 1000
+  Normal hold time per atom (ticks): 50
+  Phase advance per atom (ticks): 55
+  Effective hold per atom (ticks): -5
+  Inter-atom gap (cells): 60
+  Inter-atom transit (ticks): 60
+  Total peak transit (ticks): 55000
+  Vacuum transit (ticks): 60000
+  Group velocity / c: 1.090909090909
+  Signal (front) velocity / c: 1
+  Each photon between atoms (cells/tick): 1
+  No soliton exceeded 1 cell/tick.
+
+
+────────────────────────────────────────────────────────────────────────
+  3. QUANTUM TUNNELLING (HARTMAN EFFECT)
+  Mechanism: Graph-Euclidean asymmetry
+────────────────────────────────────────────────────────────────────────
+  Thin barrier:
+      Euclidean width (cells): 100
+      DAG path (edges): 3
+      Traversal time (ticks): 3
+      Apparent Euclidean speed (cells/tick): 33.333333333333
+      Apparent speed / c: 33.333333333333
+  Thick barrier (Hartman):
+      Euclidean width (cells): 10000
+      DAG path (edges): 3
+      Traversal time (ticks): 3
+      Apparent Euclidean speed (cells/tick): 3333.333333333333
+      Apparent speed / c: 3333.333333333333
+  Very thick barrier:
+      Euclidean width (cells): 1000000
+      DAG path (edges): 3
+      Traversal time (ticks): 3
+      Apparent speed / c: 333333.333333333333
+
+  Hartman effect: DAG path saturates at 3 edges.
+  Euclidean width increases 100x → 10000x.
+  Traversal time unchanged. Apparent speed grows without bound.
+  Substrate speed at each edge: 1 cell/tick (c).
+
+
+────────────────────────────────────────────────────────────────────────
+  4. SUPERLUMINAL PHASE VELOCITY
+  Mechanism: Coordinate label motion
+────────────────────────────────────────────────────────────────────────
+  Angular frequency ω (per tick): 100
+  Wavenumber k (per cell): 80
+  Phase velocity v_ph = ω/k (cells/tick): 1.25
+  Phase velocity / c: 1.25
+  Remainder consumed by phase motion: 0
+  DAG edges traversed by phase motion: 0
+  Higgs tick-cost of phase surface: 0
+
+  Phase surface is not a substrate object.
+  Zero remainder. Zero edges. Zero Higgs cost.
+  It is a coordinate label defined by the observer.
+  Labels are not constrained by substrate computation rate.
+  Superluminal phase velocity is not superluminal motion.
+
+
+────────────────────────────────────────────────────────────────────────
+  5. SLOW LIGHT AND STOPPED LIGHT (HAU ET AL.)
+  Mechanism: Pre-loaded state displacement (absorption-reemission chain)
+────────────────────────────────────────────────────────────────────────
+  Atoms in BEC chain: 500
+  Medium length (cells): 100000
+  Hold time per atom (ticks): 50000
+  Inter-atom gap (cells): 200
+  Inter-atom transit (ticks): 200
+  Total transit through BEC (ticks): 25100000
+  Vacuum transit (ticks): 100000
+  Group velocity (cells/tick): 0.003984063745
+  Group velocity / c: 0.003984063745
+  v_group / c: 0.003984063745
+  Each photon speed (cells/tick): 1
+
+  Stopped light: hold_ticks → ∞ (pattern stored in atom)
+  No photon exists during storage.
+  Re-emission creates new photon at 1 cell/tick.
+  Substrate speed unchanged at every step.
+
+
+────────────────────────────────────────────────────────────────────────
+  6. CHERENKOV RADIATION
+  Mechanism: Pre-loaded state displacement (particle outruns medium chain)
+────────────────────────────────────────────────────────────────────────
+  Refractive index n: 1.33
+  Light speed in medium (cells/tick): 0.751879699248
+  Particle speed (cells/tick): 0.99
+  Particle speed / c: 0.99
+  v_particle / v_light_medium: 1.3167
+  Cherenkov condition met: True
+  cos(θ_Cherenkov): 0.759474443684
+  Particle substrate speed (cells/tick): 0.99
+  Particle < c? True
+  Each photon between atoms (cells/tick): 1
+  No substrate speed exceeded.
+  Particle outruns the medium chain, not the substrate.
+
+
+────────────────────────────────────────────────────────────────────────
+  7. COSMIC EXPANSION (RECESSION > c)
+  Mechanism: Substrate growth
+────────────────────────────────────────────────────────────────────────
+  Galaxy separation (cells): 1000000
+  Expansion rate (new cells / cell / tick): 0.0001
+  Recession velocity (cells/tick): 100
+  Recession velocity / c: 100
+  Recession exceeds c: True
+  Each galaxy local speed (cells/tick): 0.001
+  Galaxy speed / c: 0.001
+  New cells created per tick: 100
+  Photon advance (cells/tick): 1
+  New cells per tick in gap: 100
+  Net closing rate (cells/tick): -99
+  Beyond cosmic horizon: True
+  Photon cannot reach distant galaxy.
+  Graph growth exceeds photon advance rate.
+
+  No galaxy moves through the DAG at > c.
+  The DAG itself grows between them.
+  Recession velocity measures graph growth, not soliton motion.
+
+
+────────────────────────────────────────────────────────────────────────
+  8. LOADED CHAIN DISPLACEMENT (ENTANGLED MEDIUM)
+  Mechanism: Pre-loaded state displacement
+────────────────────────────────────────────────────────────────────────
+  Chain length (solitons): 100
+  Remainder budget per soliton (R): 1
+  Channel cost per channel (E = 1/2π): 0.159154943091
+  Channels per soliton (chain): 2
+  Total channel cost per soliton: 0.318309886183
+  Remaining budget after channels: 0.681690113816
+  Displacement time (ticks): 0
+  Information propagation time (ticks): 99
+  Info from incoming photon in emission: 0
+  Info from setup in emission: 1
+  Apparent displacement speed: undefined (simultaneous)
+  Information speed (channels/tick): 1
+  Information transit (ticks): 99
+  Soliton spacing (Euclidean cells): 100
+  Channel length (DAG edges): 1
+  Graph-Euclidean asymmetry: 1 edge spans many cells.
+  Information speed is 1 edge/tick, not spacing/tick.
+
+  Displacement carries pre-loaded state, not incoming info.
+  Information propagates at ≤ c through the chain.
+  No-signalling theorem: mechanical consequence of
+  symmetric channel structure + pre-loaded states.
+
+
+════════════════════════════════════════════════════════════════════════
+  SUMMARY: FOUR MECHANISMS, ONE INVARIANT
+════════════════════════════════════════════════════════════════════════
+
+  Graph-Euclidean asymmetry
+    DAG path shorter than Euclidean distance
+      • 1. EPR/Bell correlations
+      • 3. Quantum tunnelling (Hartman)
+
+  Pre-loaded state displacement
+    Medium's pre-established channels reshape/displace signals
+      • 2. Anomalous dispersion (group velocity > c)
+      • 5. Slow/stopped light (group velocity << c)
+      • 6. Cherenkov radiation (particle > c/n)
+      • 8. Loaded chain (correlation without information)
+
+  Coordinate label motion
+    Mathematical surface sweeps across substrate objects
+      • 4. Phase velocity > c
+
+  Substrate growth
+    DAG creates new cells between solitons
+      • 7. Cosmic expansion (recession > c)
+
+  The invariant across all eight phenomena:
+      Substrate speed (cells/tick): 1
+      Maximum soliton speed (cells/tick): 1
+      Channel propagation (edges/tick): 1
+
+  The DAG computes one cell per tick.
+  The next cell does not exist until computed.
+  Nothing within the DAG exceeds the DAG's computation rate.
+
+  Connection to entanglement ceiling:
+      Max bilateral channels per qubit: 6
+      RSA-2048 requires: 4098
+      Gap: 683
+    The same substrate that prevents superluminal signalling
+    prevents large-scale entanglement.
+    Both limits arise from the DAG's finite per-tick budget.
+
+════════════════════════════════════════════════════════════════════════
+  All computation VDR exact arithmetic. Zero floats.
+════════════════════════════════════════════════════════════════════════

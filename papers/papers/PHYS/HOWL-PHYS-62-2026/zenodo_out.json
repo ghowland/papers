@@ -1,0 +1,130 @@
+{
+  "created": "2026-12-07T04:31:52.274396+00:00",
+  "modified": "2026-12-07T04:31:52.338340+00:00",
+  "id": 24915235,
+  "conceptrecid": "24915234",
+  "metadata": {
+    "title": "Superluminal Phenomena and Tunnelling Predictions from the Planck Cell-Tick Remainder Model",
+    "publication_date": "2026-04",
+    "description": "Paternal Operationalism: A Philosophy Born from Necessity\n\nThe Five Pillars and Their Distinction from Established Frameworks\n\nPaternal Operationalism emerged from forty-three years of operational practice under a singular constraint: the immediate responsibility to provide for dependent children. Unlike most philosophical frameworks that begin with abstract principles and derive applications to reality, this philosophy inverts the traditional approach\u2014it starts with concrete necessity and extracts principles from what actually works.\n\nThe foundational axiom is deceptively simple: \"I am a man with children to feed.\" This statement establishes a unique philosophical position between two extremes. Kings, who control everything and have others provide for them, can afford the luxury of detachment from outcomes. Slaves, who control nothing and cannot change their circumstances, must accept powerlessness. A man with children occupies the middle ground\u2014he controls some things but not everything, cannot afford detachment because his children's hunger is physically real, and cannot accept powerlessness because he possesses the capability to provide. This is the position where philosophy must demonstrate practical efficacy rather than theoretical elegance.\n\nPackage Contents:\n* `manuscript.md`: Paper\n* `README.md`: Overview\n\n**Status:** Architectural Blueprint for Independent Implementation",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Howland, Geoffrey",
+        "affiliation": "Independent Researcher",
+        "orcid": "0009-0009-7752-341X"
+      }
+    ],
+    "contributors": [
+      {
+        "name": "Howland, Geoffrey",
+        "affiliation": "Independent Researcher",
+        "type": "ContactPerson"
+      },
+      {
+        "name": "Claude Opus 4.6",
+        "affiliation": "Anthropic PBC",
+        "type": "Researcher"
+      }
+    ],
+    "keywords": [
+      "HOWL framework",
+      "howland archive",
+      "0"
+    ],
+    "subjects": [
+      {
+        "term": "Computer Science",
+        "identifier": "https://id.loc.gov/authorities/subjects/sh89003285",
+        "scheme": "url"
+      },
+      {
+        "term": "Information Theory",
+        "identifier": "https://id.loc.gov/authorities/subjects/sh85066288",
+        "scheme": "url"
+      },
+      {
+        "term": "Philosophy of Science",
+        "identifier": "https://id.loc.gov/authorities/subjects/sh85101258",
+        "scheme": "url"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/ghowland/papers/tree/main/papers/papers/papers/PHYS/HOWL-PHYS-62-2026",
+        "relation": "isSupplementedBy",
+        "resource_type": "software",
+        "scheme": "url"
+      }
+    ],
+    "version": "1.0",
+    "language": "eng",
+    "license": "cc-zero",
+    "imprint_publisher": "Zenodo",
+    "communities": [
+      {
+        "identifier": "howland-archive"
+      },
+      {
+        "identifier": "zenodo"
+      }
+    ],
+    "notes": "HOWL ARCHIVE PAPER - Registry ID: HOWL-0-2026.\n\nDependencies: HOWL Foundation Only.",
+    "method": "Dependencies: HOWL Foundation Only.",
+    "upload_type": "publication",
+    "publication_type": "article",
+    "prereserve_doi": {
+      "doi": "10.5281/zenodo.24915235",
+      "recid": 24915235
+    }
+  },
+  "title": "Superluminal Phenomena and Tunnelling Predictions from the Planck Cell-Tick Remainder Model",
+  "links": {
+    "self": "https://zenodo.org/api/deposit/depositions/24915235",
+    "html": "https://zenodo.org/deposit/24915235",
+    "badge": "https://zenodo.org/badge/doi/.svg",
+    "files": "https://zenodo.org/api/deposit/depositions/24915235/files",
+    "bucket": "https://zenodo.org/api/files/c00dafdb-6bbd-4d54-881a-a1ab3762b336",
+    "thumb250": "https://zenodo.org/record/24915235/thumb250",
+    "thumbs": {
+      "10": "https://zenodo.org/record/24915235/thumb10",
+      "50": "https://zenodo.org/record/24915235/thumb50",
+      "100": "https://zenodo.org/record/24915235/thumb100",
+      "250": "https://zenodo.org/record/24915235/thumb250",
+      "750": "https://zenodo.org/record/24915235/thumb750",
+      "1200": "https://zenodo.org/record/24915235/thumb1200"
+    },
+    "latest_draft": "https://zenodo.org/api/deposit/depositions/24915235",
+    "latest_draft_html": "https://zenodo.org/deposit/24915235",
+    "publish": "https://zenodo.org/api/deposit/depositions/24915235/actions/publish",
+    "edit": "https://zenodo.org/api/deposit/depositions/24915235/actions/edit",
+    "discard": "https://zenodo.org/api/deposit/depositions/24915235/actions/discard",
+    "newversion": "https://zenodo.org/api/deposit/depositions/24915235/actions/newversion"
+  },
+  "record_id": 24915235,
+  "owner": 1539729,
+  "files": [
+    {
+      "id": "45ba2497-4ed2-4202-9273-27ca3a1f797d",
+      "filename": "HOWL-PHYS-62-2026.zip",
+      "filesize": 233820,
+      "checksum": "c1f96d93ccf58d37e26ca4622a57a355",
+      "links": {
+        "self": "https://zenodo.org/api/deposit/depositions/24915235/files/45ba2497-4ed2-4202-9273-27ca3a1f797d",
+        "download": "https://zenodo.org/api/records/24915235/draft/files/HOWL-PHYS-62-2026.zip/content"
+      }
+    },
+    {
+      "id": "300d0fc5-38c3-4d03-a91c-0b9d9a9beb32",
+      "filename": "!manuscript.pdf",
+      "filesize": 114419,
+      "checksum": "90f52df0771c51d9a44247640cb9303e",
+      "links": {
+        "self": "https://zenodo.org/api/deposit/depositions/24915235/files/300d0fc5-38c3-4d03-a91c-0b9d9a9beb32",
+        "download": "https://zenodo.org/api/records/24915235/draft/files/!manuscript.pdf/content"
+      }
+    }
+  ],
+  "state": "unsubmitted",
+  "submitted": false
+}

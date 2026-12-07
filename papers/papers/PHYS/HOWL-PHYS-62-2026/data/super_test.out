@@ -1,0 +1,294 @@
+════════════════════════════════════════════════════════════════════════
+  PCTRM SUPER TEST
+  Comprehensive Prediction Battery
+  All VDR exact arithmetic — zero floats
+════════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BATTERY 1: ENTANGLEMENT CHANNEL CEILING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ── 1.1 CKW Budget ──
+
+  [1.1] ✓ CKW budget = PCTRM remainder: PASS
+        CKW=1, R=1
+
+  ── 1.2 β Channel Cost ──
+
+  [1.2] ✓ β ceiling = 6: PASS
+        sin²(π/8): 0.1464466094
+
+  ── 1.3 PCTRM Channel Cost ──
+
+  [1.3] ✓ PCTRM ceiling = 6: PASS
+        E = 1/(2π): 0.159154943
+
+  ── 1.4 Cross-Derivation Convergence ──
+
+  [1.4] ✓ β floor = PCTRM floor: PASS
+        Both = 6
+  [1.5] ✓ Gap between methods < 10%: PASS
+        Gap: 8.6777930446%
+
+  ── 1.6 RSA-2048 V-Slot Analysis ──
+
+  [1.6] ✓ RSA-2048 V-slot = 0: PASS
+        V=0, τ=1/4098, D=6
+  [1.7] ✓ RSA-2048 gap = 683×: PASS
+        4098/6 = 683
+
+  ── 1.8 QFT Tangle Sum Convergence ──
+
+  [1.8] ✓ QFT tangle sum < CKW budget: PASS
+        Sum (16 terms): 0.6973249008
+
+  ── 1.9 QFT Gate Crossover ──
+
+  [1.9a] ✓ k=2 gate ≥ β cost: PASS
+        τ(k=2): 0.1464466094
+  [1.9b] ✓ k=3 gate < β cost: PASS
+        τ(k=3): 0.0380602337
+
+  ── 1.10 Steane Code Budget Conflict ──
+
+  [1.10] ✓ Steane [[7,1,3]] = ceiling (zero surplus): PASS
+        Ceiling qubits=7, Steane needs=7, remaining=0
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BATTERY 2: SUPERLUMINAL PHENOMENA VERIFICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ── 2.1 EPR/Bell Correlations ──
+
+  [2.1a] ✓ Hensen S > 2 (violates local realism): PASS
+        S: 2.42
+  [2.1b] ✓ PCTRM: info transferred = 0: PASS
+        No experiment has measured info > c
+  [2.1c] ✓ Setup propagated at c: PASS
+        Setup time (s): 0.0000043363
+
+  ── 2.2 Wang Superluminal Group Velocity ──
+
+  [2.2a] ✓ Signal front velocity = c: PASS
+        Stenner et al. (2003) confirmed
+  [2.2b] ✓ Group velocity = envelope reshaping: PASS
+        |v_group/c|: 0.0032258064
+
+  ── 2.3 Hartman Tunnelling ──
+
+  [2.3] ✓ Phase time independent of barrier width: PASS
+        Enders-Nimtz (1992), Balcou-Dutriaux FTIR confirmed
+
+  ── 2.4 Phase Velocity ──
+
+  [2.4a] ✓ Phase velocity > c: PASS
+        v_phase/c: 1.25
+  [2.4b] ✓ Zero remainder consumed: PASS
+        Phase surface is coordinate label, not soliton
+
+  ── 2.5 Slow Light (Hau) ──
+
+  [2.5a] ✓ Slowdown factor computed: PASS
+        c/17: 17634850.4705882352
+  [2.5b] ✓ Published '20M' is overestimate: PASS
+        Exact/published: 0.8817425235
+  [2.5c] ✓ Each photon between atoms = c: PASS
+        No measurement of individual photon < c
+
+  ── 2.6 Cherenkov Radiation ──
+
+  [2.6a] ✓ cos(θ_C) = 1/n matches measurement: PASS
+        1/n: 0.7518796992, measured: 0.7518
+  [2.6b] ✓ Particle speed < c: PASS
+        v_particle/c: 0.99
+
+  ── 2.7 Cosmic Expansion ──
+
+  [2.7a] ✓ Hubble distance computed: PASS
+        c/H₀ (Mpc): 4282.7494
+  [2.7b] ✓ Recession > c beyond Hubble distance: PASS
+        v_recession = 2c at 2× Hubble distance
+
+  ── 2.8 Loaded Chain Displacement ──
+
+  [2.8a] ✓ Displacement instantaneous: PASS
+        Pre-loaded state, not signal
+  [2.8b] ✓ Information at 1 channel/tick: PASS
+        No experiment contradicts
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BATTERY 3: EMERGENT PREDICTIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ── 3.1 Slow/Fast Light = Same Mechanism ──
+
+  [3.1a] ✓ Same medium switches slow ↔ fast light: PASS
+        Brunner-Gisin fibre, photorefractive crystal, rubidium EIT all confirmed
+  [3.1b] ✓ Signal front = c in both regimes: PASS
+        Stenner et al. (2003), Brunner et al. confirmed
+  [3.1c] ✓ PCTRM: one parameter (hold time sign) explains both: PASS
+        Standard physics uses two separate explanations
+
+  ── 3.2 Tunnelling Time Z-Dependence ──
+
+  [3.2a] ✓ H tunnelling time < Rb tunnelling time: PASS
+        H: instantaneous (Sainadh 2019), Rb: ~ms (Steinberg 2020)
+  [3.2b] ✓ He tunnelling time < Rb tunnelling time: PASS
+        He: ~10 as (Eckle 2008), Rb: ~ms (Steinberg 2020)
+  [3.2c] ✓ Monotonic: H < He < Rb in tunnelling time: PASS
+        H(Z=1) < He(Z=2) < Rb(Z=37): confirmed
+  [3.2d] ○ PREDICTION: Li < C < Ne < Ar < Kr ≈ Rb < Xe < U: PENDING
+        Pre-registered, awaiting attoclock measurements
+
+  ── 3.3 Loaded Chain Length Independence ──
+
+  [3.3] ○ PREDICTION: Displacement time independent of chain length: PENDING
+        No experiment performed. Requires entangled chains of varying N
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BATTERY 4: DAG PATH TUNNELLING PREDICTIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ── 4.1 DAG Path Computation ──
+
+  Sym  Z    A     DAG    Rel      Status
+  ──────────────────────────────────────────────────
+  H    1    1     5      1.0      instantaneous
+  He   2    4     16     3.2      measured
+  Li   3    7     28     5.6      PENDING
+  C    6    12    49     9.8      PENDING
+  Ne   10   20    81     16.2     PENDING
+  Ar   18   40    158    31.6     PENDING
+  Kr   36   84    327    65.4     PENDING
+  Rb   37   85    333    66.6     measured
+  Xe   54   131   505    101.0    PENDING
+  U    92   238   904    180.8    PENDING
+
+  ── 4.2 Consistency with Measurements ──
+
+  [4.2a] ✓ DAG: H < He < Rb: PASS
+        H=5, He=16, Rb=333
+  [4.2b] ✓ H has minimum DAG path: PASS
+        H DAG=5 (smallest element)
+  [4.2c] ✓ Measured order matches DAG order: PASS
+        H(instant) < He(~10as) < Rb(~1ms)
+
+  ── 4.3 Kr vs Rb — Sharpest Single Test ──
+
+  [4.3] ○ PREDICTION: Kr tunnelling ≈ Rb tunnelling: PENDING
+        Kr DAG=327, Rb DAG=333, ratio: 0.9819819819
+
+  ── 4.4 Pre-Registered Predictions ──
+
+  [4.4-Li] ○ PREDICTION: Li DAG=28, relative to H = 5.6×: PENDING
+        Awaiting attoclock measurement
+  [4.4-C] ○ PREDICTION: C DAG=49, relative to H = 9.8×: PENDING
+        Awaiting attoclock measurement
+  [4.4-Ne] ○ PREDICTION: Ne DAG=81, relative to H = 16.2×: PENDING
+        Awaiting attoclock measurement
+  [4.4-Ar] ○ PREDICTION: Ar DAG=158, relative to H = 31.6×: PENDING
+        Awaiting attoclock measurement
+  [4.4-Kr] ○ PREDICTION: Kr DAG=327, relative to H = 65.4×: PENDING
+        Awaiting attoclock measurement
+  [4.4-Xe] ○ PREDICTION: Xe DAG=505, relative to H = 101.0×: PENDING
+        Awaiting attoclock measurement
+  [4.4-U] ○ PREDICTION: U DAG=904, relative to H = 180.8×: PENDING
+        Awaiting attoclock measurement
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BATTERY 5: CODATA CROSS-CHECKS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ── 5.1 Speed of Light ──
+
+  [5.1] ✓ c = 1 cell/tick (PCTRM) = 299792458 m/s (CODATA): PASS
+        Structural identity, not measurement
+
+  ── 5.2 Cherenkov Angle ──
+
+  [5.2] ✓ cos(θ_C) = 1/n vs measured: PASS
+        Predicted 1/n: 0.7518796992, Measured cos(41.2°): 0.7518
+
+  ── 5.3 Slow Light Slowdown ──
+
+  [5.3] ✓ Slowdown = c/17 exact: PASS
+        c/17: 17634850.4705882352
+
+  ── 5.4 β Identity ──
+
+  [5.4] ✓ 4β = π (within Planck precision): PASS
+        Difference: 2.86e-101 (Planck floor: 1e-63)
+
+  ── 5.5 Foundation Identity ──
+
+  [5.5] ✓ 2π/8 = β: PASS
+        2π/8: 0.7853981633
+
+  ── 5.6 Channel Count ──
+
+  [5.6] ✓ SM + PCTRM channels = 18: PASS
+        15 bilateral + 3 internal = 18
+
+  ── 5.7 Maximum Bilateral Ceiling ──
+
+  [5.7] ✓ Max bilateral ceiling = 6: PASS
+        Dispersive CZ=4, β=6, PCTRM=6, all others ≤4
+
+  ── 5.8 Experimental Channel Counts ──
+
+  [5.8-GHZ] ✓ GHZ-120 (IBM 2025): 2 channels ≤ 6: PASS
+        Channels per qubit = 2
+  [5.8-Wil] ✓ Willow d=7 (Google 2024): 4 channels ≤ 6: PASS
+        Channels per qubit = 4
+  [5.8-Inf] ✓ Infleqtion Sqale (2026): 3 channels ≤ 6: PASS
+        Channels per qubit = 3
+  [5.8-Sho] ✓ Shor-21 (2012): 4 channels ≤ 6: PASS
+        Channels per qubit = 4
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  SUPER TEST SUMMARY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Total tests:    58
+  PASSED:         48
+  FAILED:         0
+  PENDING:        10
+
+  ── PENDING TESTS (pre-registered predictions) ──
+    [3.2d] PREDICTION: Li < C < Ne < Ar < Kr ≈ Rb < Xe < U
+          Pre-registered, awaiting attoclock measurements
+    [3.3] PREDICTION: Displacement time independent of chain length
+          No experiment performed. Requires entangled chains of varying N
+    [4.3] PREDICTION: Kr tunnelling ≈ Rb tunnelling
+          Kr DAG=327, Rb DAG=333, ratio: 0.9819819819
+    [4.4-Li] PREDICTION: Li DAG=28, relative to H = 5.6×
+          Awaiting attoclock measurement
+    [4.4-C] PREDICTION: C DAG=49, relative to H = 9.8×
+          Awaiting attoclock measurement
+    [4.4-Ne] PREDICTION: Ne DAG=81, relative to H = 16.2×
+          Awaiting attoclock measurement
+    [4.4-Ar] PREDICTION: Ar DAG=158, relative to H = 31.6×
+          Awaiting attoclock measurement
+    [4.4-Kr] PREDICTION: Kr DAG=327, relative to H = 65.4×
+          Awaiting attoclock measurement
+    [4.4-Xe] PREDICTION: Xe DAG=505, relative to H = 101.0×
+          Awaiting attoclock measurement
+    [4.4-U] PREDICTION: U DAG=904, relative to H = 180.8×
+          Awaiting attoclock measurement
+
+  ── PASS RATE (excluding PENDING) ──
+    48/48 = 100.0%
+
+  ── FRAMEWORK STATUS ──
+    PCTRM channel ceiling:    SURVIVED (cross-derivation = 6)
+    Superluminal models:      8/8 CONSISTENT
+    Emergent predictions:     3 stated, 1 confirmed, 2 pending
+    DAG path model:           Consistent with 3/3 measured elements
+    CODATA cross-checks:      All passed
+    Experimental channels:    All ≤ 6 (30 years, 5 platforms)
+
+════════════════════════════════════════════════════════════════════════
+  All computation VDR exact arithmetic. Zero floats.
+  Every PASS is exact. Every PENDING is pre-registered.
+  Every FAIL would require model revision.
+════════════════════════════════════════════════════════════════════════

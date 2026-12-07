@@ -1,0 +1,60 @@
+════════════════════════════════════════════════════════════════════════
+  PCTRM DAG PATH PREDICTIONS FOR TUNNELLING TIME
+  Pre-registered predictions for attoclock experiments
+  All VDR exact arithmetic
+════════════════════════════════════════════════════════════════════════
+
+  Elem Z    A     Inner e⁻   Shells   DAG path   Relative   Measured
+  ────────────────────────────────────────────────────────────────────────────────
+  H    1    1     0          1        5          1          instantaneous
+  He   2    4     1          1        16         3.2        ~10 as upper bound
+  Li   3    7     2          2        28         5.6        NOT MEASURED
+  C    6    12    5          2        49         9.8        NOT MEASURED
+  Ne   10   20    9          2        81         16.2       NOT MEASURED
+  Ar   18   40    17         3        158        31.6       NOT MEASURED
+  Kr   36   84    35         4        327        65.4       NOT MEASURED
+  Rb   37   85    36         5        333        66.6       ~1 ms
+  Xe   54   131   53         5        505        101        NOT MEASURED
+  U    92   238   91         7        904        180.8      NOT MEASURED
+
+  DAG path model: A×3 + (Z-1)×2 + shells×1 + 1
+  Nucleon cost = 3 (three confined quarks)
+  Inner electron cost = 2 (bilateral channel + screening)
+  Shell boundary cost = 1 (hierarchy transition)
+  Electron self = 1 (constant)
+
+  ── PRE-REGISTERED PREDICTIONS ──
+
+  If tunnelling time scales with DAG path:
+
+  Anchor: H  DAG=5, measured=instantaneous
+  Anchor: Rb DAG=333, measured=~1 ms
+
+    Rb/H DAG ratio: 66.6
+
+  Predictions (testable by attoclock on each element):
+
+    Li: DAG path = 28, relative to H = 5.6×
+    C: DAG path = 49, relative to H = 9.8×
+    Ne: DAG path = 81, relative to H = 16.2×
+    Ar: DAG path = 158, relative to H = 31.6×
+    Kr: DAG path = 327, relative to H = 65.4×
+    Xe: DAG path = 505, relative to H = 101.0×
+    U: DAG path = 904, relative to H = 180.8×
+
+  Falsification:
+    If tunnelling time does NOT scale with Z
+    (measured equal for Li, C, Ar, Kr, Xe, U)
+    then the DAG path model is wrong.
+
+    If tunnelling time scales with Z but NOT
+    proportional to 3A + 2(Z-1) + shells + 1
+    then the cost coefficients need revision.
+
+    The prediction is: tunnelling time is a
+    monotonically increasing function of Z.
+    This is the minimum falsifiable claim.
+
+════════════════════════════════════════════════════════════════════════
+  All computation VDR exact arithmetic. Zero floats.
+════════════════════════════════════════════════════════════════════════
