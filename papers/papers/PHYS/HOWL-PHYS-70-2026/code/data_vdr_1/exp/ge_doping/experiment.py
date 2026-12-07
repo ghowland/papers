@@ -20,9 +20,10 @@ class GeDopingExperiment(Experiment):
         beta_sq = ctx["beta_squared"]
         pi_vdr = ctx["pi_num"]
         ceiling = 6
-        r_budget = VDR(1)
+        r_budget = ctx["r_budget"]
+        e_ch = ctx["e_channel"]
 
-        host_surplus = per_electron_surplus(host_oe, ceiling, VDR(1, ceiling), r_budget)
+        host_surplus = per_electron_surplus(host_oe, ceiling, e_ch, r_budget)
 
         dopants = [
             {"name": "P",  "outer_e": 5, "type": "donor",    "ea_meas": ctx["ea_p"]},
@@ -39,7 +40,7 @@ class GeDopingExperiment(Experiment):
 
         # Compute spherical E_a for each dopant
         for d in dopants:
-            dop_surplus = per_electron_surplus(d["outer_e"], ceiling, VDR(1, ceiling), r_budget)
+            dop_surplus = per_electron_surplus(d["outer_e"], ceiling, e_ch, r_budget)
             if dop_surplus.to_fraction() < 0 or host_surplus.to_fraction() < 0:
                 results[d["name"] + "_class"] = "THERMAL"
                 continue

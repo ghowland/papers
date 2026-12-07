@@ -14,6 +14,21 @@
     "d": 1125899906842624,
     "r": 0
   },
+  "Ge_lattice": {
+    "v": 5658,
+    "d": 1000,
+    "r": 0
+  },
+  "Ge_k_host": {
+    "v": 999,
+    "d": 1000,
+    "r": 0
+  },
+  "Ge_ek": {
+    "v": 260653231612134,
+    "d": 1125899906842624,
+    "r": 0
+  },
   "GaAs_lattice": {
     "v": 5653,
     "d": 1000,
@@ -44,18 +59,33 @@
     "d": 1125899906842624,
     "r": 0
   },
+  "SiC_lattice": {
+    "v": 3073,
+    "d": 1000,
+    "r": 0
+  },
+  "SiC_k_host": {
+    "v": 999,
+    "d": 1000,
+    "r": 0
+  },
+  "SiC_ek": {
+    "v": 260653231612134,
+    "d": 1125899906842624,
+    "r": 0
+  },
   "Diamond_lattice": {
     "v": 3567,
     "d": 1000,
     "r": 0
   },
   "Diamond_k_host": {
-    "v": 999,
+    "v": 998,
     "d": 1000,
     "r": 0
   },
   "Diamond_ek": {
-    "v": 260653231612134,
+    "v": 282742835184292,
     "d": 1125899906842624,
     "r": 0
   },
@@ -75,14 +105,14 @@
     "r": 0
   },
   "host_count": {
-    "v": 5,
+    "v": 7,
     "d": 1,
     "r": 0
   },
   "correlation": "NON_MONOTONE",
-  "sorted_0_name": "GaN",
+  "sorted_0_name": "SiC",
   "sorted_0_lattice": {
-    "v": 3189,
+    "v": 3073,
     "d": 1000,
     "r": 0
   },
@@ -91,9 +121,9 @@
     "d": 1000,
     "r": 0
   },
-  "sorted_1_name": "Diamond",
+  "sorted_1_name": "GaN",
   "sorted_1_lattice": {
-    "v": 3567,
+    "v": 3189,
     "d": 1000,
     "r": 0
   },
@@ -102,37 +132,69 @@
     "d": 1000,
     "r": 0
   },
-  "sorted_2_name": "Si",
+  "sorted_2_name": "Diamond",
   "sorted_2_lattice": {
-    "v": 5431,
+    "v": 3567,
     "d": 1000,
     "r": 0
   },
   "sorted_2_k_host": {
-    "v": 995,
+    "v": 998,
     "d": 1000,
     "r": 0
   },
-  "sorted_3_name": "GaAs",
+  "sorted_3_name": "Si",
   "sorted_3_lattice": {
-    "v": 5653,
+    "v": 5431,
     "d": 1000,
     "r": 0
   },
   "sorted_3_k_host": {
-    "v": 999,
+    "v": 995,
     "d": 1000,
     "r": 0
   },
-  "sorted_4_name": "InP",
+  "sorted_4_name": "GaAs",
   "sorted_4_lattice": {
-    "v": 5869,
+    "v": 5653,
     "d": 1000,
     "r": 0
   },
   "sorted_4_k_host": {
     "v": 999,
     "d": 1000,
+    "r": 0
+  },
+  "sorted_5_name": "Ge",
+  "sorted_5_lattice": {
+    "v": 5658,
+    "d": 1000,
+    "r": 0
+  },
+  "sorted_5_k_host": {
+    "v": 999,
+    "d": 1000,
+    "r": 0
+  },
+  "sorted_6_name": "InP",
+  "sorted_6_lattice": {
+    "v": 5869,
+    "d": 1000,
+    "r": 0
+  },
+  "sorted_6_k_host": {
+    "v": 999,
+    "d": 1000,
+    "r": 0
+  },
+  "Ge_k_ratio_to_si": {
+    "v": 1004020,
+    "d": 1000000,
+    "r": 0
+  },
+  "Ge_lat_ratio_to_si": {
+    "v": 1041797,
+    "d": 1000000,
     "r": 0
   },
   "GaAs_k_ratio_to_si": {
@@ -155,8 +217,18 @@
     "d": 1000000,
     "r": 0
   },
-  "Diamond_k_ratio_to_si": {
+  "SiC_k_ratio_to_si": {
     "v": 1004020,
+    "d": 1000000,
+    "r": 0
+  },
+  "SiC_lat_ratio_to_si": {
+    "v": 565825,
+    "d": 1000000,
+    "r": 0
+  },
+  "Diamond_k_ratio_to_si": {
+    "v": 1003015,
     "d": 1000000,
     "r": 0
   },

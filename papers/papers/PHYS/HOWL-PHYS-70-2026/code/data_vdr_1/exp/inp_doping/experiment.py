@@ -39,8 +39,8 @@ class InPDopingExperiment(Experiment):
         beta_sq = ctx["beta_squared"]
         pi_vdr = ctx["pi_num"]
         ceiling = 6
-        r_budget = VDR(1)
-        e_ch = VDR(1, ceiling)
+        r_budget = ctx["r_budget"]
+        e_ch = ctx["e_channel"]
 
         site_a_oe = 3  # In
         site_b_oe = 5  # P

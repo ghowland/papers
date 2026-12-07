@@ -16,8 +16,8 @@ class DepthThresholdExperiment(Experiment):
 
     def run(self, ctx):
         ceiling = 6
-        r_budget = VDR(1)
-        e_ch = VDR(1, ceiling)
+        r_budget = ctx["r_budget"]
+        e_ch = ctx["e_channel"]
 
         host_oe = 4
         host_surplus = per_electron_surplus(host_oe, ceiling, e_ch, r_budget)

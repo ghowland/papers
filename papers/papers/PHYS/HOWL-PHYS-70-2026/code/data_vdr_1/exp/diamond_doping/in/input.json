@@ -10,6 +10,8 @@
     "beta_squared": {"exp": "codata", "type": "in", "name": "beta_squared"},
     "ceiling": {"exp": "codata", "type": "in", "name": "ceiling"},
     "pi_num": {"exp": "codata", "type": "in", "name": "pi_num"},
+    "e_channel": {"exp": "codata", "type": "in", "name": "e_channel_num"},
+    "r_budget": {"exp": "codata", "type": "in", "name": "r_budget"},
     "k81_extracted": {"exp": "codata", "type": "in", "name": "k81_extracted"},
     "k83_extracted": {"exp": "codata", "type": "in", "name": "k83_extracted"}
   }

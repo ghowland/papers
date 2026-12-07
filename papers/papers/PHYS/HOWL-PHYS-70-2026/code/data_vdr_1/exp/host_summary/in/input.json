@@ -6,6 +6,8 @@
     "beta_squared": {"exp": "codata", "type": "in", "name": "beta_squared"},
     "ceiling": {"exp": "codata", "type": "in", "name": "ceiling"},
     "pi_num": {"exp": "codata", "type": "in", "name": "pi_num"},
+    "e_channel": {"exp": "codata", "type": "in", "name": "e_channel_num"},
+    "r_budget": {"exp": "codata", "type": "in", "name": "r_budget"},
     "bandgap_si": {"exp": "codata", "type": "in", "name": "bandgap_si"},
     "bandgap_ge": {"exp": "codata", "type": "in", "name": "bandgap_ge"},
     "bandgap_gaas": {"exp": "codata", "type": "in", "name": "bandgap_gaas"},

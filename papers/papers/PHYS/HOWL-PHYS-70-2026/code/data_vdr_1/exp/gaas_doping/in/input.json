@@ -12,6 +12,8 @@
   "import": {
     "beta_squared": {"exp": "codata", "type": "in", "name": "beta_squared"},
     "ceiling": {"exp": "codata", "type": "in", "name": "ceiling"},
-    "pi_num": {"exp": "codata", "type": "in", "name": "pi_num"}
+    "pi_num": {"exp": "codata", "type": "in", "name": "pi_num"},
+    "e_channel": {"exp": "codata", "type": "in", "name": "e_channel_num"},
+    "r_budget": {"exp": "codata", "type": "in", "name": "r_budget"}
   }
 }

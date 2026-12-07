@@ -1,22 +1,22 @@
 {
   "host_surplus": {
-    "v": 1,
-    "d": 8,
+    "v": 6577461950701987,
+    "d": 40000000000000000,
     "r": 0
   },
   "threshold_old": {
-    "v": 1,
-    "d": 16,
+    "v": 6577461950701987,
+    "d": 80000000000000000,
     "r": 0
   },
   "threshold_new": {
-    "v": 1,
-    "d": 8,
+    "v": 6577461950701987,
+    "d": 40000000000000000,
     "r": 0
   },
   "dop_0_k": {
-    "v": 8,
-    "d": 1,
+    "v": 40000000000000000,
+    "d": 6577461950701987,
     "r": 0
   },
   "dop_0_surplus": {
@@ -27,65 +27,80 @@
   "dop_0_class_old": "DEEP",
   "dop_0_class_new": "DEEP",
   "dop_0_depth_metric": {
-    "v": 875000,
+    "v": 835563,
     "d": 1000000,
     "r": 0
   },
   "dop_1_k": {
-    "v": 4,
-    "d": 1,
+    "v": 20901406828972564,
+    "d": 6577461950701987,
     "r": 0
   },
   "dop_1_surplus": {
-    "v": 1,
-    "d": 2,
+    "v": 5225351707243141,
+    "d": 10000000000000000,
     "r": 0
   },
   "dop_1_class_old": "DEEP",
   "dop_1_class_new": "DEEP",
   "dop_1_depth_metric": {
-    "v": 375000,
+    "v": 358098,
     "d": 1000000,
     "r": 0
   },
   "dop_2_k": {
-    "v": 10,
-    "d": 3,
+    "v": 17718307967134658,
+    "d": 6577461950701987,
     "r": 0
   },
   "dop_2_surplus": {
-    "v": 5,
-    "d": 12,
+    "v": 8859153983567329,
+    "d": 20000000000000000,
     "r": 0
   },
   "dop_2_class_old": "DEEP",
   "dop_2_class_new": "DEEP",
   "dop_2_depth_metric": {
-    "v": 291666,
+    "v": 278521,
     "d": 1000000,
     "r": 0
   },
   "dop_3_k": {
-    "v": 20,
-    "d": 9,
+    "v": 37239429592214444,
+    "d": 19732385852105961,
     "r": 0
   },
   "dop_3_surplus": {
-    "v": 5,
-    "d": 18,
+    "v": 9309857398053611,
+    "d": 30000000000000000,
     "r": 0
   },
   "dop_3_class_old": "DEEP",
-  "dop_3_class_new": "DEEP",
+  "dop_3_class_new": "ACCEPTOR",
   "dop_3_depth_metric": {
-    "v": 152777,
+    "v": 145892,
     "d": 1000000,
     "r": 0
   },
   "dop_4_class_old": "NEUTRAL",
   "dop_4_class_new": "NEUTRAL",
+  "dop_5_k": {
+    "v": 2647870566049828,
+    "d": 32887309753509935,
+    "r": 0
+  },
+  "dop_5_surplus": {
+    "v": 661967641512457,
+    "d": 50000000000000000,
+    "r": 0
+  },
   "dop_5_class_old": "DEEP",
-  "dop_5_class_new": "DEEP",
+  "dop_5_class_new": "DONOR",
+  "dop_5_depth_metric": {
+    "v": 151197,
+    "d": 1000000,
+    "r": 0
+  },
   "dop_6_class_old": "DEEP",
   "dop_6_class_new": "DEEP",
   "dop_7_class_old": "DEEP",
@@ -93,7 +108,17 @@
   "dop_8_class_old": "DEEP",
   "dop_8_class_new": "DEEP",
   "changed_count": {
-    "v": 0,
+    "v": 2,
+    "d": 1,
+    "r": 0
+  },
+  "changed_0": {
+    "v": 3,
+    "d": 1,
+    "r": 0
+  },
+  "changed_1": {
+    "v": 5,
     "d": 1,
     "r": 0
   }
