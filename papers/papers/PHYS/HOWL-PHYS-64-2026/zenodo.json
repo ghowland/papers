@@ -1,0 +1,70 @@
+{
+  "title": "Gauge Group Derivation from DAG Parent-Child Geometry in PCTRM",
+  "upload_type": "publication",
+  "publication_type": "article",
+  "description": "The Standard Model postulates the gauge group SU(3) \u00d7 SU(2) \u00d7 U(1) with fundamental representation dimensions 3, 2, 1. These numbers are inputs to the theory. The SM does not explain why these three groups, why these dimensions, or why no fourth group exists.\n\nThis paper derives the gauge indices 3, 2, 1 from the Planck Cell-Tick Remainder Model (PCTRM) parent-child hierarchy, given the observed input of three spatial dimensions. The derivation proceeds through four independent paths: DAG attachment geometry at three scales, quantum tunnelling coefficients, Cabibbo Doublet quantum numbers, and channel ceiling saturation. All four paths produce the same triple (3, 2, 1). The gauge index sum 3 + 2 + 1 = 6 equals the entanglement channel ceiling derived independently from quantum error correction (PHYS-53/54), explaining why no fourth gauge group exists.\n\nFrom the derived gauge indices, the paper computes the Weinberg angle (2.0% from measured), the W/Z mass ratio (0.43% from measured), and the gauge boson count (12, exact). The derived structure predicts infinite proton lifetime (consistent with Super-K), zero magnetic monopoles (consistent with all searches), and no additional gauge groups (consistent with observation). The tree-level fine structure constant 3/sin\u2074(\u03c0/8) = 139.88 is 2.08% above CODATA. Full FSC derivation is deferred.\n\nSupporting VDR exact-arithmetic test batteries achieve 92.7% pass rate (gauge structure, 38/41) and 91.7% pass rate (FSC running, 22/24), with all failures in exploratory or known-structural tests.",
+  "version": "1.0",
+  "publication_date": "2026-04",
+  "access_right": "open",
+  "license": "CC0-1.0",
+  "keywords": [
+    "HOWL framework",
+    "howland archive",
+    "0"
+  ],
+  "notes": "HOWL ARCHIVE PAPER - Registry ID: HOWL-0-2026.\n\nDependencies: HOWL Foundation Only.\n\n",
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/ghowland/papers/tree/main/papers/papers/papers/PHYS/HOWL-PHYS-63-2026",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Howland, Geoffrey",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0009-7752-341X"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Howland, Geoffrey",
+      "type": "ContactPerson",
+      "affiliation": "Independent Researcher"
+    },
+    {
+      "name": "Claude Opus 4.6",
+      "type": "Researcher",
+      "affiliation": "Anthropic PBC"
+    }
+  ],
+  "communities": [
+    {
+      "identifier": "zenodo"
+    },
+    {
+      "identifier": "howland-archive"
+    }
+  ],
+  "subjects": [
+    {
+      "term": "Computer Science",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh89003285",
+      "scheme": "url"
+    },
+    {
+      "term": "Information Theory",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh85066288",
+      "scheme": "url"
+    },
+    {
+      "term": "Philosophy of Science",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh85101258",
+      "scheme": "url"
+    }
+  ],
+  "language": "eng",
+  "method": "Dependencies: HOWL Foundation Only.\n\n"
+}
