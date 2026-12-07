@@ -290,6 +290,7 @@
 | **[HOWL-PHYS-58-2026](papers/papers/PHYS/HOWL-PHYS-58-2026/manuscript.md)** | **Channel Geometric Mismatch and the Domain Impedance Z** | The Velocity-Dependent L1/L2 Framework Applied to PCTRM Channel Mechanics. |
 | **[HOWL-PHYS-59-2026](papers/papers/PHYS/HOWL-PHYS-59-2026/manuscript.md)** | **The Monogamy Ceiling: Entanglement Budget Limits on Quantum Computation Scale** | Coffman-Kundu-Wootters Applied to Shor's Algorithm, the Foundational Gap in Quantum Mechanics, and PCTRM Remainder-Budget Derivation of the Entanglement Ceiling. |
 | **[HOWL-PHYS-60-2026](papers/papers/PHYS/HOWL-PHYS-60-2026/manuscript.md)** | **The Channel Budget: Entanglement Limits from Discrete Quantum Exchange** | Bilateral Channel Maximums Across the Standard Model, the PCTRM Remainder-Budget Derivation, and Computational Proof via VDR Exact Arithmetic. |
+| **[HOWL-PHYS-61-2026](papers/papers/PHYS/HOWL-PHYS-61-2026/manuscript.md)** | **Planck Cell-Tick Remainder Model (PCTRM) Survives First Falsification Attempt** | Cross-Derivation Convergence on the Entanglement Channel Ceiling. |
 
 ---
 

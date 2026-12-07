@@ -1,12 +1,12 @@
 {
   "created": "2026-12-07T02:06:50.681817+00:00",
-  "modified": "2026-12-07T02:06:50.761099+00:00",
+  "modified": "2026-12-07T02:20:48.995399+00:00",
   "id": 24912278,
   "conceptrecid": "24912277",
   "metadata": {
-    "title": "PCTRM Survives First Falsification Attempt",
-    "publication_date": "2026-04",
-    "description": "Paternal Operationalism: A Philosophy Born from Necessity\n\nThe Five Pillars and Their Distinction from Established Frameworks\n\nPaternal Operationalism emerged from forty-three years of operational practice under a singular constraint: the immediate responsibility to provide for dependent children. Unlike most philosophical frameworks that begin with abstract principles and derive applications to reality, this philosophy inverts the traditional approach\u2014it starts with concrete necessity and extracts principles from what actually works.\n\nThe foundational axiom is deceptively simple: \"I am a man with children to feed.\" This statement establishes a unique philosophical position between two extremes. Kings, who control everything and have others provide for them, can afford the luxury of detachment from outcomes. Slaves, who control nothing and cannot change their circumstances, must accept powerlessness. A man with children occupies the middle ground\u2014he controls some things but not everything, cannot afford detachment because his children's hunger is physically real, and cannot accept powerlessness because he possesses the capability to provide. This is the position where philosophy must demonstrate practical efficacy rather than theoretical elegance.\n\nPackage Contents:\n* `manuscript.md`: Paper\n* `README.md`: Overview\n\n**Status:** Architectural Blueprint for Independent Implementation",
+    "title": "PCTRM Survives First Falsification Attempt: Cross-Derivation Convergence on the Entanglement Channel Ceiling",
+    "publication_date": "2026-12",
+    "description": "<div>\n<div>This paper reports the outcome of the first quantitative falsification attempt against the Pulsed Cellular Topological Remainder Model (PCTRM), a substrate theory that derives quantum mechanics from solitons on a unit-adjacency graph. PCTRM predicts that each qubit can sustain at most floor(2&pi;) = 6 bilateral entanglement channels simultaneously, from a per-channel cost E = 1/(2&pi;) against a normalised remainder budget R = 1. An independent derivation using accepted mathematics and physics &mdash; the CKW monogamy inequality, the geometric minimum rotation &beta; = &pi;/4 on the Bloch sphere S&sup2;, and discrete quantum exchange &mdash; produces the same ceiling: floor(1/sin&sup2;(&pi;/8)) = floor(1/0.14645) = floor(6.828) = 6. The two derivations share no assumptions and use no common inputs. Five independently derived components from four papers across four domains converge on this integer. The computational verification uses VDR exact rational arithmetic (Q335 basis, 100-digit precision), applied to physics for the first time. The model survived. Twenty-five falsification targets are enumerated, five resolved, twenty remaining. PCTRM is the first sub-Standard-Model theory to survive a falsification attempt at the level of a specific integer confirmed by independent mathematics.</div>\n</div>",
     "access_right": "open",
     "creators": [
       {
@@ -51,7 +51,7 @@
     ],
     "related_identifiers": [
       {
-        "identifier": "https://github.com/ghowland/papers/tree/main/papers/papers/papers/PHYS/HOWL-PHYS-61-2026",
+        "identifier": "https://github.com/ghowland/papers/blob/main/papers/papers/PHYS/HOWL-PHYS-61-2026/manuscript.md",
         "relation": "isSupplementedBy",
         "resource_type": "software",
         "scheme": "url"
@@ -63,10 +63,10 @@
     "imprint_publisher": "Zenodo",
     "communities": [
       {
-        "identifier": "howland-archive"
+        "identifier": "zenodo"
       },
       {
-        "identifier": "zenodo"
+        "identifier": "howland-archive"
       }
     ],
     "notes": "HOWL ARCHIVE PAPER - Registry ID: HOWL-0-2026.\n\nDependencies: [HOWL-MATH-1-2026], [HOWL-MATH-11-2026], [HOWL-MATH-12-2026], [HOWL-MATH-8-2026], [HOWL-PHYS-50-2026], [HOWL-PHYS-52-2026], [HOWL-PHYS-53-2026], [HOWL-PHYS-54-2026], [HOWL-PHYS-58-2026], [HOWL-PHYS-59-2026], [HOWL-PHYS-60-2026], [HOWL-PHYS-61-2026].",
@@ -78,7 +78,7 @@
       "recid": 24912278
     }
   },
-  "title": "PCTRM Survives First Falsification Attempt",
+  "title": "PCTRM Survives First Falsification Attempt: Cross-Derivation Convergence on the Entanglement Channel Ceiling",
   "links": {
     "self": "https://zenodo.org/api/deposit/depositions/24912278",
     "html": "https://zenodo.org/deposit/24912278",
@@ -105,22 +105,22 @@
   "owner": 1539729,
   "files": [
     {
-      "id": "1a4e9e3b-81d2-4314-a9c3-ebe8cf1b2516",
+      "id": "533567f7-ed1e-4d52-a517-26616822bd85",
       "filename": "HOWL-PHYS-61-2026.zip",
-      "filesize": 2210809,
-      "checksum": "fb1984c4f71c9ff7adccfdc96de29ba6",
+      "filesize": 2214875,
+      "checksum": "3d090e3166ad9328cabe8307575ce8aa",
       "links": {
-        "self": "https://zenodo.org/api/deposit/depositions/24912278/files/1a4e9e3b-81d2-4314-a9c3-ebe8cf1b2516",
+        "self": "https://zenodo.org/api/deposit/depositions/24912278/files/533567f7-ed1e-4d52-a517-26616822bd85",
         "download": "https://zenodo.org/api/records/24912278/draft/files/HOWL-PHYS-61-2026.zip/content"
       }
     },
     {
-      "id": "c2b52341-96ff-492c-9d93-9d1ed5d44573",
+      "id": "8d700cbd-e63a-4700-9672-7958c0fbd11d",
       "filename": "!manuscript.pdf",
-      "filesize": 73430,
-      "checksum": "f7d17bbe7b8de983474368509bc77803",
+      "filesize": 77422,
+      "checksum": "ea6633e61f64e11b8372f7d70b8c24ff",
       "links": {
-        "self": "https://zenodo.org/api/deposit/depositions/24912278/files/c2b52341-96ff-492c-9d93-9d1ed5d44573",
+        "self": "https://zenodo.org/api/deposit/depositions/24912278/files/8d700cbd-e63a-4700-9672-7958c0fbd11d",
         "download": "https://zenodo.org/api/records/24912278/draft/files/!manuscript.pdf/content"
       }
     }

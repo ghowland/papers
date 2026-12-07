@@ -18,7 +18,7 @@ This publication is part of the **Howland Archive**, a collection of research sp
 
 ### Series Position
 
-**Prerequisites:** [HOWL-MATH-11-2026], [HOWL-MATH-12-2026], [HOWL-PHYS-1-2026], [HOWL-PHYS-50-2026], [HOWL-PHYS-52-2026], [HOWL-PHYS-53-2026], [HOWL-PHYS-54-2026], [HOWL-PHYS-58-2026], [HOWL-PHYS-59-2026]
+**Prerequisites:** None (foundation paper)
 
 ---
 
@@ -55,7 +55,7 @@ If you use this work in a pedagogical or research context, please cite:
   year={2026},
   doi = {10.5281/zenodo.24888960},
   url = {https://zenodo.org/record/24888960},
-  note={Howland Archive: HOWL-0-2026. Prerequisites: [HOWL-MATH-11-2026], [HOWL-MATH-12-2026], [HOWL-PHYS-1-2026], [HOWL-PHYS-50-2026], [HOWL-PHYS-52-2026], [HOWL-PHYS-53-2026], [HOWL-PHYS-54-2026], [HOWL-PHYS-58-2026], [HOWL-PHYS-59-2026] }
+  note={Howland Archive: HOWL-0-2026. Prerequisites: None (foundation paper) }
 }
 ```
 ---

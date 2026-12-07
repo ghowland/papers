@@ -1,9 +1,9 @@
-# PCTRM Survives First Falsification Attempt
+# Planck Cell-Tick Remainder Model (PCTRM) Survives First Falsification Attempt
 ## Cross-Derivation Convergence on the Entanglement Channel Ceiling
 
 **Registry:** HOWL-PHYS-61-2026
 
-**Series Path:**  [HOWL-MATH-1-2026] → [HOWL-MATH-11-2026] → [HOWL-MATH-12-2026] → [HOWL-PHYS-50-2026] → [HOWL-PHYS-52-2026] → [HOWL-PHYS-53-2026] → [HOWL-PHYS-54-2026] → [HOWL-PHYS-58-2026] → [HOWL-PHYS-59-2026] → [HOWL-PHYS-60-2026] → [HOWL-PHYS-61-2026]
+**Series Path:**  [@HOWL-MATH-1-2026] → [@HOWL-MATH-11-2026] → [@HOWL-MATH-12-2026] → [@HOWL-PHYS-50-2026] → [@HOWL-PHYS-52-2026] → [@HOWL-PHYS-53-2026] → [@HOWL-PHYS-54-2026] → [@HOWL-PHYS-58-2026] → [@HOWL-PHYS-59-2026] → [@HOWL-PHYS-60-2026] → [@HOWL-PHYS-61-2026]
 
 **Date:** December, 2026
 
@@ -17,7 +17,7 @@
 
 ### Abstract
 
-This paper reports the outcome of the first quantitative falsification attempt against the Pulsed Cellular Topological Remainder Model (PCTRM), a substrate theory that derives quantum mechanics from solitons on a unit-adjacency graph. PCTRM predicts that each qubit can sustain at most floor(2π) = 6 bilateral entanglement channels simultaneously, from a per-channel cost E = 1/(2π) against a normalised remainder budget R = 1. An independent derivation using accepted mathematics and physics — the CKW monogamy inequality, the geometric minimum rotation β = π/4 on the Bloch sphere S², and discrete quantum exchange — produces the same ceiling: floor(1/sin²(π/8)) = floor(1/0.14645) = floor(6.828) = 6. The two derivations share no assumptions and use no common inputs. Five independently derived components from four papers across four domains converge on this integer. The computational verification uses VDR exact rational arithmetic (Q335 basis, 100-digit precision), applied to physics for the first time. The model survived. Twenty-five falsification targets are enumerated, five resolved, twenty remaining. PCTRM is the first sub-Standard-Model theory to survive a falsification attempt at the level of a specific integer confirmed by independent mathematics.
+This paper reports the outcome of the first quantitative falsification attempt against the Planck Cell-Tick Remainder Model (PCTRM), a substrate theory that derives quantum mechanics from solitons on a unit-adjacency graph. PCTRM predicts that each qubit can sustain at most floor(2π) = 6 bilateral entanglement channels simultaneously, from a per-channel cost E = 1/(2π) against a normalised remainder budget R = 1. An independent derivation using accepted mathematics and physics — the CKW monogamy inequality, the geometric minimum rotation β = π/4 on the Bloch sphere S², and discrete quantum exchange — produces the same ceiling: floor(1/sin²(π/8)) = floor(1/0.14645) = floor(6.828) = 6. The two derivations share no assumptions and use no common inputs. Five independently derived components from four papers across four domains converge on this integer. The computational verification uses VDR exact rational arithmetic (Q335 basis, 100-digit precision), applied to physics for the first time. The model survived. Twenty-five falsification targets are enumerated, five resolved, twenty remaining. PCTRM is the first sub-Standard-Model theory to survive a falsification attempt at the level of a specific integer confirmed by independent mathematics.
 
 ---
 
@@ -25,7 +25,7 @@ This paper reports the outcome of the first quantitative falsification attempt a
 
 **Sub-Standard-Model theory (sub-SM).** A theoretical framework that derives the Standard Model's structures (fields, particles, coupling constants, spacetime) from a deeper substrate, rather than extending the Standard Model by adding content (particles, symmetries, dimensions). Distinguished from Beyond-the-Standard-Model (BSM) theories, which accept the SM's ontology and build on top of it.
 
-**PCTRM.** Pulsed Cellular Topological Remainder Model. A sub-SM theory postulating solitons on a unit-adjacency graph as the substrate of physics [PCTRM-1-MASTER-2026].
+**PCTRM.** Planck Cell-Tick Remainder Model. A sub-SM theory postulating solitons on a unit-adjacency graph as the substrate of physics [PCTRM-1-MASTER-2026].
 
 **Remainder (R).** The normalised per-tick extraction available to each soliton. R = 1.
 
@@ -37,11 +37,11 @@ This paper reports the outcome of the first quantitative falsification attempt a
 
 **Tangle (τ).** The measure of bipartite entanglement between two qubits. τ = C² where C is the concurrence [Coffman, Kundu, Wootters, 2000]. For the special case of a pure-state rotation by angle θ on the Bloch sphere, τ = sin²(θ/2) (used in Section 4).
 
-**β.** The L1/L2 metric conversion ratio, equal to π/4. Proven by direct integration of the unit circle circumference [HOWL-MATH-11-2026].
+**β.** The L1/L2 metric conversion ratio, equal to π/4. Proven by direct integration of the unit circle circumference [@HOWL-MATH-11-2026].
 
 **Bilateral channel.** A channel that creates entanglement between two separate qubits. Distinguished from internal channels (Higgs, neutrino oscillation, channel-sharing merger) that rotate a single qubit's state.
 
-**VDR.** Value, Denominator, Remainder. An exact rational arithmetic library using the Q335 basis (D = 2^335, ~100-digit precision) [HOWL-MATH-8-2026].
+**VDR.** Value, Denominator, Remainder. An exact rational arithmetic library using the Q335 basis (D = 2^335, ~100-digit precision) [@HOWL-MATH-8-2026].
 
 **V-slot.** The physically realisable integer quanta in a VDR triple [V, D, R]. V = floor(τ × D). V = 0 means zero whole quanta are available for the operation.
 
@@ -73,7 +73,7 @@ None of these has achieved the validation bar defined here: a specific value der
 
 ### Section 2 — What Is PCTRM?
 
-The Pulsed Cellular Topological Remainder Model [PCTRM-1-MASTER-2026] postulates that the physical world is composed of solitons on a unit-adjacency graph. Each soliton occupies a cell. Each cell extracts a normalised remainder R = 1 per discrete tick. Interactions between solitons are mediated by channels — adjacency edges that consume remainder. Each channel costs E per tick to maintain.
+The Planck Cell-Tick Remainder Model [PCTRM-1-MASTER-2026] postulates that the physical world is composed of solitons on a unit-adjacency graph. Each soliton occupies a cell. Each cell extracts a normalised remainder R = 1 per discrete tick. Interactions between solitons are mediated by channels — adjacency edges that consume remainder. Each channel costs E per tick to maintain.
 
 The substrate's direction-conditional adjacency produces state directions on the two-sphere S². This is the origin of the Bloch sphere in standard quantum mechanics — the substrate's graph structure forces qubit states onto S² as an emergent geometry, not a postulated one.
 
@@ -87,7 +87,7 @@ The channel ceiling — the maximum number of simultaneous bilateral entanglemen
 
     ceiling = floor(R/E) = floor(1 / (1/(2π))) = floor(2π) = floor(6.2832) = 6
 
-Matter is organised in nested soliton levels (the soliton hierarchy) from vacuum scaffold through quarks, nucleons, atoms, molecules, organisms, ecosystems, and upward to galactic and cosmic structure. Each level applies remainder overhead, but this overhead is negligible compared to E at all experimentally accessible scales [HOWL-PHYS-60-2026, Appendix E, Table E.4].
+Matter is organised in nested soliton levels (the soliton hierarchy) from vacuum scaffold through quarks, nucleons, atoms, molecules, organisms, ecosystems, and upward to galactic and cosmic structure. Each level applies remainder overhead, but this overhead is negligible compared to E at all experimentally accessible scales [@HOWL-PHYS-60-2026, Appendix E, Table E.4].
 
 PCTRM's full claim set is enumerated in Section 11.
 
@@ -122,7 +122,7 @@ None of these occurred.
 This derivation uses accepted mathematics and accepted physics. It contains no PCTRM inputs.
 
 **Step 1: β = π/4.**
-The ratio between the L1 (rectilinear) and L2 (circular) metrics on the unit circle is β = π/4. This is proven by direct integration of the unit circle circumference: for the unit circle (r = 1), C = 2πr = 2π; the perimeter of its bounding square is P = 4 × 2r = 8; the ratio is C/P = 2π/8 = π/4 [HOWL-MATH-11-2026]. The ratio is validated at sub-parts-per-million precision against QED anomalous magnetic moment measurements, where β² counts angular integrations in four-loop Feynman diagrams [HOWL-PHYS-53-2026, HOWL-PHYS-54-2026].
+The ratio between the L1 (rectilinear) and L2 (circular) metrics on the unit circle is β = π/4. This is proven by direct integration of the unit circle circumference: for the unit circle (r = 1), C = 2πr = 2π; the perimeter of its bounding square is P = 4 × 2r = 8; the ratio is C/P = 2π/8 = π/4 [@HOWL-MATH-11-2026]. The ratio is validated at sub-parts-per-million precision against QED anomalous magnetic moment measurements, where β² counts angular integrations in four-loop Feynman diagrams [@HOWL-PHYS-53-2026, HOWL-PHYS-54-2026].
 
 **Step 2: One β rotation on S².**
 The qubit state space is the Bloch sphere S² (standard quantum mechanics). β = π/4 is the minimum distinguishable angular displacement — one L1/L2 conversion. A rotation by angle θ = β = π/4 produces a state whose tangle with the original state is computed at the half-angle:
@@ -183,7 +183,7 @@ The convergence is not two paths agreeing on a single number. Five independently
 
 **Note on Factor 3.** The round-trip exponent is not an independent convergence in the same sense as the other four factors. The Born rule P = |⟨α|ψ⟩|² has exponent = 2 as an empirical fact of quantum mechanics. The PCTRM round-trip derivation claims to explain why it equals 2. The agreement is between PCTRM's explanation and the observed fact, not between two independent derivations. This factor is weaker than the other four convergences. The other four stand on independent derivations. This one stands on PCTRM providing a consistent explanation for a known fact.
 
-**The gate crossover.** An independent structural check comes from the QFT gate algebra [HOWL-PHYS-60-2026, Section 5]. In Shor's algorithm for RSA-2048, qubit 1 interacts with qubits 3 through 4,098 via controlled-R_k gates with k ≥ 3. The tangle produced by each gate is sin²(π/2^(k+1)). At k = 3, this is sin²(π/16) = 0.00961. At k = 12, it is sin²(π/8192) = 1.47 × 10⁻⁷. All 4,096 of these gates request tangle below sin²(π/8) — below the minimum channel cost from β geometry. All produce V = 0 in the VDR physical D-frame. The ceiling appears not only as a budget constraint but also as a computational boundary in the gate algebra: the gates that Shor's algorithm requires at scale cannot open physical channels.
+**The gate crossover.** An independent structural check comes from the QFT gate algebra [@HOWL-PHYS-60-2026, Section 5]. In Shor's algorithm for RSA-2048, qubit 1 interacts with qubits 3 through 4,098 via controlled-R_k gates with k ≥ 3. The tangle produced by each gate is sin²(π/2^(k+1)). At k = 3, this is sin²(π/16) = 0.00961. At k = 12, it is sin²(π/8192) = 1.47 × 10⁻⁷. All 4,096 of these gates request tangle below sin²(π/8) — below the minimum channel cost from β geometry. All produce V = 0 in the VDR physical D-frame. The ceiling appears not only as a budget constraint but also as a computational boundary in the gate algebra: the gates that Shor's algorithm requires at scale cannot open physical channels.
 
 **ESD as independent support.** Entanglement sudden death [Yu and Eberly, 2004, 2009] is an experimentally observed phenomenon in which entanglement between qubits under decoherence vanishes completely at a finite time — it does not decay asymptotically to zero. ESD confirms that entanglement has a hard floor: below a threshold ε_min, the entanglement is exactly zero, not approximately zero. This is independent experimental evidence for the discrete channel structure. A continuous model of entanglement (where any nonzero tangle counts as entanglement) predicts asymptotic decay. ESD falsifies the continuous model and supports the discrete channel model.
 
@@ -191,11 +191,11 @@ The convergence is not two paths agreeing on a single number. Five independently
 
 ### Section 7 — The Role of VDR
 
-VDR (Value, Denominator, Remainder) is an exact rational arithmetic library using the Q335 basis: denominator D = 2^335, providing ~100-digit precision through exact Fraction objects [HOWL-MATH-8-2026]. VDR was invented to solve this specific class of problem — determining whether a physical quantity crosses an integer boundary when the quantities involved are transcendental.
+VDR (Value, Denominator, Remainder) is an exact rational arithmetic library using the Q335 basis: denominator D = 2^335, providing ~100-digit precision through exact Fraction objects [@HOWL-MATH-8-2026]. VDR was invented to solve this specific class of problem — determining whether a physical quantity crosses an integer boundary when the quantities involved are transcendental.
 
 Standard 64-bit floating-point arithmetic carries ~15 digits of precision. The floor operations in the ceiling computation require exact integer division. VDR provides 100 digits — 37 digits beyond the Planck precision ceiling (10⁻⁶³) — with zero rounding error on integer operations.
 
-The critical VDR contribution is the V-slot distinction. The triple [V, D, R] separates physically realisable quanta (V = floor(τ × D)) from mathematical remainder. A tangle of 10⁻⁸ is nonzero in floating-point arithmetic. In VDR with physical D-frame, it maps to V = 0 — zero whole quanta. The distinction operationalises the difference between "mathematically nonzero" and "physically realisable." At RSA-2048 scale, V = 0 on every QFT gate beyond k = 2, computed exactly [HOWL-PHYS-60-2026].
+The critical VDR contribution is the V-slot distinction. The triple [V, D, R] separates physically realisable quanta (V = floor(τ × D)) from mathematical remainder. A tangle of 10⁻⁸ is nonzero in floating-point arithmetic. In VDR with physical D-frame, it maps to V = 0 — zero whole quanta. The distinction operationalises the difference between "mathematically nonzero" and "physically realisable." At RSA-2048 scale, V = 0 on every QFT gate beyond k = 2, computed exactly [@HOWL-PHYS-60-2026].
 
 This is VDR's first application in physics. Full VDR program source and outputs are in Appendices A-D.
 
@@ -240,7 +240,7 @@ All five tests passed. No failure mode was triggered.
 
 ### Section 10 — What the Survival Means for PCTRM
 
-**Before PHYS-60:** PCTRM was a speculative substrate model with internally consistent predictions and a parametric ceiling range (4-12 qubits) [HOWL-PHYS-59-2026]. The range meant E could be wrong. The model could produce correct ranges by accident while being wrong in its mechanism. Any sub-SM theory can be internally consistent. Internal consistency is necessary but not sufficient.
+**Before PHYS-60:** PCTRM was a speculative substrate model with internally consistent predictions and a parametric ceiling range (4-12 qubits) [@HOWL-PHYS-59-2026]. The range meant E could be wrong. The model could produce correct ranges by accident while being wrong in its mechanism. Any sub-SM theory can be internally consistent. Internal consistency is necessary but not sufficient.
 
 **After PHYS-60/61:** PCTRM's primary quantitative prediction — ceiling = 6 — is confirmed by an independent derivation from accepted mathematics and physics. The confirmation uses five components from four domains. The computational verification uses exact integer arithmetic purpose-built for the problem. The parametric range (4-12) is replaced by a specific integer (6) that both methods produce.
 
@@ -248,7 +248,7 @@ This moves PCTRM from "speculative model that produces predictions" to "model wh
 
 - PCTRM is the first sub-SM theory to clear the cross-derivation convergence bar on a specific integer.
 - The convergence connects the model's substrate arithmetic to the geometry of quantum state space (S²) and a proven theorem (CKW).
-- The geometric constant (β = π/4) that mediates the convergence is independently validated at sub-ppm precision against QED experimental data [HOWL-PHYS-53-2026, HOWL-PHYS-54-2026].
+- The geometric constant (β = π/4) that mediates the convergence is independently validated at sub-ppm precision against QED experimental data [@HOWL-PHYS-53-2026, HOWL-PHYS-54-2026].
 
 The model's remaining predictions earn credibility proportional to their structural proximity to the confirmed prediction. The channel ceiling sits at the intersection of the remainder budget, the channel concept, and the round-trip structure. Predictions that depend on these same mechanisms are more credible after the ceiling's survival. Predictions that depend on unrelated mechanisms (mass derivation, cosmological partition) remain at their prior status.
 
@@ -344,7 +344,7 @@ The falsification program continues.
 
 [8] HOWL-PHYS-60-2026. Howland, G. "The Channel Budget: Entanglement Limits from Discrete Quantum Exchange." HOWL Physics Paper Series.
 
-[9] PCTRM-1-MASTER-2026. Howland, G. "Pulsed Cellular Topological Remainder Model: Master Specification." PCTRM Series.
+[9] PCTRM-1-MASTER-2026. Howland, G. "Planck Cell-Tick Remainder Model: Master Specification." PCTRM Series.
 
 [10] Coffman, V., Kundu, J., Wootters, W. K. (2000). "Distributed entanglement." Physical Review A, 61(5), 052306.
 

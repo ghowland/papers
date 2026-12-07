@@ -3,7 +3,7 @@
 
 **Registry:** HOWL-PHYS-60-2026
 
-**Series Path:**  [HOWL-MATH-1-2026] → [HOWL-MATH-11-2026] → [HOWL-MATH-12-2026] → [HOWL-PHYS-50-2026] → [HOWL-PHYS-52-2026] → [HOWL-PHYS-53-2026] → [HOWL-PHYS-54-2026] → [HOWL-PHYS-58-2026] → [HOWL-PHYS-59-2026] → [HOWL-PHYS-60-2026]
+**Series Path:**  [@HOWL-MATH-1-2026] → [@HOWL-MATH-11-2026] → [@HOWL-MATH-12-2026] → [@HOWL-PHYS-50-2026] → [@HOWL-PHYS-52-2026] → [@HOWL-PHYS-53-2026] → [@HOWL-PHYS-54-2026] → [@HOWL-PHYS-58-2026] → [@HOWL-PHYS-59-2026] → [@HOWL-PHYS-60-2026]
 
 **Date:** December, 2026
 
@@ -43,7 +43,7 @@ Every term is defined on first use in the text. This section collects all defini
 
 **Internal channel.** A channel that modifies a single qubit's state without creating entanglement with a separate system. Examples: Higgs coupling (adds mass/tick-cost to a particle), neutrino oscillation (rotates flavour state of a single neutrino), channel-sharing merger (pattern-global measurement resolution). Internal channels are excluded from the entanglement ceiling because they do not create bilateral entanglement.
 
-**β = π/4.** The geometric ratio between circular (Euclidean, L2) and rectilinear (taxicab, L1) measurement of the same curve. Proven by direct integration: the L1 circumference of the unit circle is exactly 8, the L2 circumference is 2π, and their ratio is π/4. Established as the unique L1/L2 metric conversion factor on circular geometry in [HOWL-MATH-11-2026]. Appears in every computation where a circular quantity is evaluated in rectangular coordinates.
+**β = π/4.** The geometric ratio between circular (Euclidean, L2) and rectilinear (taxicab, L1) measurement of the same curve. Proven by direct integration: the L1 circumference of the unit circle is exactly 8, the L2 circumference is 2π, and their ratio is π/4. Established as the unique L1/L2 metric conversion factor on circular geometry in [@HOWL-MATH-11-2026]. Appears in every computation where a circular quantity is evaluated in rectangular coordinates.
 
 **S².** The unit sphere — the surface of a ball of radius 1. All quantum state directions live on S² because the direction degrees of freedom at each node of the substrate graph form a unit sphere. This is a structural consequence of unit-adjacency: every neighbour is at exactly unit distance, so direction states are unit vectors on S².
 
@@ -61,9 +61,9 @@ Every term is defined on first use in the text. This section collects all defini
 
 **ESD (Entanglement Sudden Death).** An experimentally observed phenomenon (Yu and Eberly, 2004, 2006, 2009; Almeida et al., 2007) where entanglement between two qubits vanishes completely in finite time — not asymptotically approaching zero, but reaching exactly zero at a specific time. The transition is discontinuous. ESD occurs when environmental coupling reduces entanglement below a threshold ε_min. Below ε_min, the channel does not carry weak correlation. It ceases to exist.
 
-**VDR (Value, Denominator, Remainder).** An exact arithmetic system where every number is an ordered triple [V, D, R]. V is the settled integer numerator in the denominator frame D. R is the exact unresolved structure that D cannot absorb. No floating point. No truncation. No accumulated rounding error. Specified in [HOWL-MATH-8-2026] and implemented as the vdr-math Python library.
+**VDR (Value, Denominator, Remainder).** An exact arithmetic system where every number is an ordered triple [V, D, R]. V is the settled integer numerator in the denominator frame D. R is the exact unresolved structure that D cannot absorb. No floating point. No truncation. No accumulated rounding error. Specified in [@HOWL-MATH-8-2026] and implemented as the vdr-math Python library.
 
-**Q335.** A VDR configuration where D = 2^335, providing 100-digit exact rational precision. The Planck measurement ceiling is approximately 63 digits. Q335 exceeds this by 37 orders of magnitude. All transcendental constants (π, ζ(3), ln(2), K(k), E(k)) are stored as exact Fractions at this precision. Specified in [HOWL-MATH-8-2026].
+**Q335.** A VDR configuration where D = 2^335, providing 100-digit exact rational precision. The Planck measurement ceiling is approximately 63 digits. Q335 exceeds this by 37 orders of magnitude. All transcendental constants (π, ζ(3), ln(2), K(k), E(k)) are stored as exact Fractions at this precision. Specified in [@HOWL-MATH-8-2026].
 
 **V-slot.** In VDR, the settled integer value V in the physical denominator frame D. When a continuous-formalism tangle value is expressed in the D-frame of a physical carrier (where D equals the maximum quanta the carrier supports), V is the number of whole quanta delivered. V = 0 means zero quanta delivered. The channel does not physically exist. The remainder R may be nonzero — the mathematical value exists — but the physical system cannot access it.
 
@@ -79,11 +79,11 @@ Shor's factoring algorithm on RSA-2048 requires 4,098 simultaneous entanglement 
 
 The paper has two prongs.
 
-**Prong 1: How to calculate channel maximums.** Each entanglement channel is a rotation on the Bloch sphere S². The rotation is mediated by one or more quanta of a specific carrier type (photon, phonon, exchange coupling). One quantum produces a minimum rotation angle θ_min. The tangle from this rotation is τ = sin²(θ_min/2). The CKW budget is 1. The maximum channels is floor(1/τ). We compute this for all 18 channels in the Standard Model call graph [HOWL-PHYS-54-2026] and the PCTRM channel catalog [PCTRM-1-MASTER-2026], using the geometric ratio β = π/4 from [HOWL-MATH-11-2026] to establish the minimum angular displacement on S².
+**Prong 1: How to calculate channel maximums.** Each entanglement channel is a rotation on the Bloch sphere S². The rotation is mediated by one or more quanta of a specific carrier type (photon, phonon, exchange coupling). One quantum produces a minimum rotation angle θ_min. The tangle from this rotation is τ = sin²(θ_min/2). The CKW budget is 1. The maximum channels is floor(1/τ). We compute this for all 18 channels in the Standard Model call graph [@HOWL-PHYS-54-2026] and the PCTRM channel catalog [PCTRM-1-MASTER-2026], using the geometric ratio β = π/4 from [@HOWL-MATH-11-2026] to establish the minimum angular displacement on S².
 
 **Prong 2: What the ceiling means for quantum computation.** At the maximum feasible ceiling of 6 bilateral channels, Shor's algorithm can factor 2-bit numbers. The only composite in this range is 4 = 2×2. The [[7,1,3]] Steane error-correcting code consumes all 7 qubits (the ceiling) for 1 logical qubit with single-error correction, leaving zero qubits for computation. No RSA key size — from RSA-512 to RSA-8192 — is feasible at any tier from demonstrated to extreme hypothetical.
 
-We perform all computation using VDR exact arithmetic [HOWL-MATH-8-2026]. Every intermediate value is an integer triple [V, D, R]. No floating-point number appears anywhere in the computation chain. The Taylor series for sin² is computed to 80 terms in VDR, converging to 100+ correct digits. The floor operations use integer division on exact Fractions. The V-slot analysis uses explicit integer divmod to separate physically realisable quanta (V) from mathematically exact but physically inaccessible remainder (R).
+We perform all computation using VDR exact arithmetic [@HOWL-MATH-8-2026]. Every intermediate value is an integer triple [V, D, R]. No floating-point number appears anywhere in the computation chain. The Taylor series for sin² is computed to 80 terms in VDR, converging to 100+ correct digits. The floor operations use integer division on exact Fractions. The V-slot analysis uses explicit integer divmod to separate physically realisable quanta (V) from mathematically exact but physically inaccessible remainder (R).
 
 The paper does not claim that quantum effects are unreal at small scale. Entanglement, superposition, and interference are experimentally confirmed. The claim is specific: the number of simultaneous bilateral entanglement channels one qubit can maintain is bounded by a small integer, and this integer is orders of magnitude below the requirements of cryptographically relevant quantum algorithms.
 
@@ -178,13 +178,13 @@ The value of τ_min depends on the carrier. The next section derives it from the
 
 ### 4.1 The foundation identity
 
-The geometric ratio β = π/4 is the unique conversion factor between L1 (rectilinear, taxicab) and L2 (circular, Euclidean) distance measurement on circular geometry. This is proven by direct integration in [HOWL-MATH-11-2026].
+The geometric ratio β = π/4 is the unique conversion factor between L1 (rectilinear, taxicab) and L2 (circular, Euclidean) distance measurement on circular geometry. This is proven by direct integration in [@HOWL-MATH-11-2026].
 
 The proof: parameterise the unit circle as (cos θ, sin θ) for θ ∈ [0, 2π]. The L1 arclength element is ds₁ = |sin θ| dθ + |cos θ| dθ. The L1 circumference is:
 
 C₁ = ∫₀²π (|sin θ| + |cos θ|) dθ = 8
 
-Each quadrant contributes exactly 2 (shown by explicit antiderivative evaluation in [HOWL-MATH-11-2026], Table A.1). The L2 circumference is C₂ = 2π. The ratio:
+Each quadrant contributes exactly 2 (shown by explicit antiderivative evaluation in [@HOWL-MATH-11-2026], Table A.1). The L2 circumference is C₂ = 2π. The ratio:
 
 β = C₂/C₁ = 2π/8 = π/4
 
@@ -194,7 +194,7 @@ This ratio is independent of the circle's radius. It depends only on the geometr
 
 Every quantum gate is a rotation on the Bloch sphere S². Every rotation on S² is a circular operation: the qubit's state traces an arc on the unit sphere. Every measurement of the gate's output is a projection onto a computational basis — a rectilinear operation: the qubit's state is projected onto one of two orthogonal axes.
 
-The conversion between the circular gate operation and the rectilinear measurement is β. This is the same conversion that appears in nine domains of applied physics ([HOWL-MATH-1-2026]): pipe flow, drag, orifice flow, capacitance, electromagnetic flux, antenna aperture, beam optics, thermal radiation, and now quantum entanglement. In every domain, a circular quantity evaluated in rectangular coordinates carries the factor β.
+The conversion between the circular gate operation and the rectilinear measurement is β. This is the same conversion that appears in nine domains of applied physics ([@HOWL-MATH-1-2026]): pipe flow, drag, orifice flow, capacitance, electromagnetic flux, antenna aperture, beam optics, thermal radiation, and now quantum entanglement. In every domain, a circular quantity evaluated in rectangular coordinates carries the factor β.
 
 ### 4.3 The minimum angular displacement on S²
 
@@ -224,7 +224,7 @@ The two estimates — geometric minimum from β and PCTRM remainder cost — agr
 
 ### 4.5 The full angular integration cost
 
-For completeness, the cost of one complete angular integration on S² is β² = π²/16 ≈ 0.6169 (the exponent-counting rule from [HOWL-MATH-11-2026]: β² counts one angular integration, β⁴ counts two). At this cost:
+For completeness, the cost of one complete angular integration on S² is β² = π²/16 ≈ 0.6169 (the exponent-counting rule from [@HOWL-MATH-11-2026]: β² counts one angular integration, β⁴ counts two). At this cost:
 
 floor(1/0.6169) = 1
 
@@ -249,7 +249,7 @@ The ceiling ranges from 1 (maximum tangle per channel) to 6 (minimum tangle per 
 
 ### 5.1 The channel registry
 
-We enumerate every channel type in the Standard Model and the PCTRM substrate model. The Standard Model channels are derived from the Standard Model call graph ([HOWL-PHYS-54-2026], which maps the SM as a hierarchical function-call structure). The PCTRM channels are from Table M1 of [PCTRM-1-MASTER-2026].
+We enumerate every channel type in the Standard Model and the PCTRM substrate model. The Standard Model channels are derived from the Standard Model call graph ([@HOWL-PHYS-54-2026], which maps the SM as a hierarchical function-call structure). The PCTRM channels are from Table M1 of [PCTRM-1-MASTER-2026].
 
 For each channel, we identify: the carrier type, the minimum rotation angle θ_min for one quantum of exchange, the tangle per channel τ = sin²(θ_min/2) (computed via VDR Taylor series), and the maximum channel count floor(1/τ).
 
@@ -291,7 +291,7 @@ Each channel is classified as bilateral (creates entanglement between two separa
 
 **Thermal (environmental).** Carrier: thermal photon/phonon bath. Activation: always active. Minimum rotation: θ = π (one thermal quantum = one complete exchange). Tangle per channel: τ = 1. Maximum channels: 1. Bilateral. Omnidirectional, temperature-dependent throughput. Competes with entanglement channels for the remainder budget.
 
-**Entanglement (β rotation minimum).** Carrier: any carrier (channel-type dependent). Activation: conditional (specific interaction events). Minimum rotation: θ = β = π/4. Tangle per channel: τ = sin²(π/8) ≈ 0.146. Maximum channels: 6. Bilateral. The geometric minimum from [HOWL-MATH-11-2026] — one L1/L2 conversion on S².
+**Entanglement (β rotation minimum).** Carrier: any carrier (channel-type dependent). Activation: conditional (specific interaction events). Minimum rotation: θ = β = π/4. Tangle per channel: τ = sin²(π/8) ≈ 0.146. Maximum channels: 6. Bilateral. The geometric minimum from [@HOWL-MATH-11-2026] — one L1/L2 conversion on S².
 
 **Entanglement (PCTRM remainder cost E = 1/2π).** Carrier: remainder budget per tick. Activation: conditional. Minimum rotation: one full rotation cycle (2π). Tangle per channel: τ = 1/(2π) ≈ 0.159. Maximum channels: 6. Bilateral. The substrate-level cost of maintaining one entanglement channel for one tick.
 
@@ -678,7 +678,7 @@ Each criterion is specific, measurable, and testable with current or near-term e
 
 ## 12. Conclusion
 
-The entanglement budget per qubit is 1 (CKW inequality, proven theorem). Each bilateral entanglement channel costs at least sin²(π/8) = 0.146 (geometry of S², β = π/4 from [HOWL-MATH-11-2026]). The maximum bilateral channels per qubit is 6. This ceiling is computed across all 18 channel types in the Standard Model and the PCTRM substrate model, using VDR exact arithmetic with zero floating-point operations.
+The entanglement budget per qubit is 1 (CKW inequality, proven theorem). Each bilateral entanglement channel costs at least sin²(π/8) = 0.146 (geometry of S², β = π/4 from [@HOWL-MATH-11-2026]). The maximum bilateral channels per qubit is 6. This ceiling is computed across all 18 channel types in the Standard Model and the PCTRM substrate model, using VDR exact arithmetic with zero floating-point operations.
 
 RSA-2048 factoring via Shor's algorithm requires 4,098 simultaneous bilateral channels per qubit. The gap is 683×. The V-slot analysis produces V = 0 (zero physically realisable quanta) on every channel at the RSA-2048 per-pair tangle. No channel can form.
 
@@ -770,7 +770,7 @@ All three program outputs reproduced verbatim. Every intermediate value is a VDR
 
 ### Table E.1 — The β Family: L1/L2 Conversion from Circle to Torus
 
-The geometric ratio β = π/4 is the k = 0 member of a continuous family parametrised by the elliptic modulus k [HOWL-MATH-12-2026]. At k = 0, the manifold is a circle and the conversion factor is β. At k > 0, the manifold is a torus cross-section and the conversion factor is K(k)/π. The entanglement channel cost is determined by the k = 0 case because qubit state space is S² (a sphere, not a torus).
+The geometric ratio β = π/4 is the k = 0 member of a continuous family parametrised by the elliptic modulus k [@HOWL-MATH-12-2026]. At k = 0, the manifold is a circle and the conversion factor is β. At k > 0, the manifold is a torus cross-section and the conversion factor is K(k)/π. The entanglement channel cost is determined by the k = 0 case because qubit state space is S² (a sphere, not a torus).
 
 | Modulus k | Manifold | Period K(k) | K(k)/π | β_T = K/(2π) | QED presence | Entanglement relevance |
 |---|---|---|---|---|---|---|
@@ -782,13 +782,13 @@ The geometric ratio β = π/4 is the k = 0 member of a continuous family paramet
 | 0.999994 | Laporta topology 81 | ~6.498 | ~2.068 | ~1.034 | Loop 4 | — |
 | 1.000 | Pinched (degenerate) | ∞ | ∞ | ∞ | — | — |
 
-The channel cost E derives from k = 0 because the Bloch sphere is S², not T². The toroidal extension (k > 0) is relevant to QED loop integrals at four loops and above [HOWL-MATH-12-2026] but does not change the entanglement ceiling.
+The channel cost E derives from k = 0 because the Bloch sphere is S², not T². The toroidal extension (k > 0) is relevant to QED loop integrals at four loops and above [@HOWL-MATH-12-2026] but does not change the entanglement ceiling.
 
 ---
 
 ### Table E.2 — The Nine Domains of β
 
-β = π/4 appears independently in nine domains of applied physics [HOWL-MATH-1-2026]. Each domain computes a quantity Q = F · β · d² · Z where β · d² is the circular cross-section expressed as a ratio of the rectilinear bounding area. Quantum entanglement is a tenth domain with the same structure.
+β = π/4 appears independently in nine domains of applied physics [@HOWL-MATH-1-2026]. Each domain computes a quantity Q = F · β · d² · Z where β · d² is the circular cross-section expressed as a ratio of the rectilinear bounding area. Quantum entanglement is a tenth domain with the same structure.
 
 | # | Domain | Q | F | Z | Institution's name for β · d² |
 |---|---|---|---|---|---|
@@ -809,7 +809,7 @@ The entanglement domain fits the same skeleton. The circular quantity is the rot
 
 ### Table E.3 — Quantum Constants in β Notation
 
-The reduced Planck constant and related quantities decompose into β factors [HOWL-MATH-11-2026, Section V]. Each β counts one L1/L2 conversion between circular phase space and rectilinear coordinates.
+The reduced Planck constant and related quantities decompose into β factors [@HOWL-MATH-11-2026, Section V]. Each β counts one L1/L2 conversion between circular phase space and rectilinear coordinates.
 
 | Constant | Standard form | β notation | β count | Physical interpretation |
 |---|---|---|---|---|
@@ -940,7 +940,7 @@ Larger codes (surface code at d = 3: 17 physical qubits, 4 channels per qubit) r
 
 ### Table E.9 — Technology Independence of the Ceiling
 
-The ceiling computed across five qubit platforms spanning eight orders of magnitude in coherence time, using the PCTRM remainder budget model [HOWL-PHYS-59-2026, Section 4.6]. The thermal cost T varies by four orders of magnitude. The ceiling is unchanged.
+The ceiling computed across five qubit platforms spanning eight orders of magnitude in coherence time, using the PCTRM remainder budget model [@HOWL-PHYS-59-2026, Section 4.6]. The thermal cost T varies by four orders of magnitude. The ceiling is unchanged.
 
 | Platform | Qubit frequency | Coherence T₂ | Thermal cost T | E (conservative) | R_available | Ceiling |
 |---|---|---|---|---|---|---|
@@ -952,7 +952,7 @@ The ceiling computed across five qubit platforms spanning eight orders of magnit
 
 The ceiling is 7 at the PCTRM conservative estimate (E = 1/(2π), one full rotation cycle per channel per tick) for every platform. The thermal cost T is negligible relative to E in every case. Improving cooling extends coherence time but does not change the ceiling.
 
-The vacuum ceiling — a cell in intergalactic void with no hierarchy overhead — is also 7, because the ceiling is determined by R/E, both of which are substrate-level properties independent of hierarchy context [HOWL-PHYS-59-2026, Section 4.8].
+The vacuum ceiling — a cell in intergalactic void with no hierarchy overhead — is also 7, because the ceiling is determined by R/E, both of which are substrate-level properties independent of hierarchy context [@HOWL-PHYS-59-2026, Section 4.8].
 
 ---
 
@@ -974,7 +974,7 @@ The scaling claim (row 4) is an extrapolation from rows 1-3. Rows 1-3 are correc
 
 ### Table E.11 — The Interpretive Landscape and the Channel Budget
 
-Six interpretations of quantum mechanics and their relationship to the entanglement channel budget. None provides a mechanism that permits scaling beyond the ceiling [HOWL-PHYS-59-2026, Section 2].
+Six interpretations of quantum mechanics and their relationship to the entanglement channel budget. None provides a mechanism that permits scaling beyond the ceiling [@HOWL-PHYS-59-2026, Section 2].
 
 | Interpretation | Born rule status | Bell resolution | Channel budget mechanism | Permits scaling? |
 |---|---|---|---|---|
@@ -1011,7 +1011,7 @@ For comparison, 64-bit floating-point arithmetic carries ~15-digit precision. Th
 
 ### Table E.13 — The Q335 Transcendental Basis Used in This Paper
 
-Constants from the VDR Q335 basis [HOWL-MATH-8-2026] used in the channel budget computation. Each is stored as an exact Fraction with ~100-digit numerator and denominator.
+Constants from the VDR Q335 basis [@HOWL-MATH-8-2026] used in the channel budget computation. Each is stored as an exact Fraction with ~100-digit numerator and denominator.
 
 | Constant | Pool key | Role in this paper | Digits stored |
 |---|---|---|---|
@@ -1025,9 +1025,9 @@ Three constants suffice for the entire computation. The sin² function is comput
 
 ### Table E.14 — Falsification Cross-Reference
 
-Mapping between this paper's falsification conditions and those of [HOWL-PHYS-59-2026].
+Mapping between this paper's falsification conditions and those of [@HOWL-PHYS-59-2026].
 
-| This paper (F-60) | [HOWL-PHYS-59-2026] (F-59) | Relationship |
+| This paper (F-60) | [@HOWL-PHYS-59-2026] (F-59) | Relationship |
 |---|---|---|
 | F-60-1: N > 7 all-to-all entangled computation | F-59-1: N > 20 all-to-all entangled computation | F-60-1 is stricter (lower N threshold) |
 | F-60-2: bilateral τ < sin²(π/8) sustained | (no direct equivalent) | New condition from β analysis |
@@ -1037,7 +1037,7 @@ Mapping between this paper's falsification conditions and those of [HOWL-PHYS-59
 | — | F-59-2: Born rule derived without postulation | Addressed by PCTRM (Section 9.5) |
 | — | F-59-5: alternative mechanism for monogamy | Addressed by PCTRM (Section 9.3) |
 
-This paper's falsification conditions are uniformly stricter than [HOWL-PHYS-59-2026] because the channel budget analysis produces a lower ceiling (6 vs 4-12) through the specific β derivation rather than the parametric PCTRM range.
+This paper's falsification conditions are uniformly stricter than [@HOWL-PHYS-59-2026] because the channel budget analysis produces a lower ceiling (6 vs 4-12) through the specific β derivation rather than the parametric PCTRM range.
 
 ---
 
@@ -1064,7 +1064,7 @@ The π/64 extreme hypothetical — below every measured ESD threshold, never sus
 
 ### Table E.16 — The Directional Pattern of β in Entanglement
 
-β mediates rectilinear-to-circular conversion. 1/β mediates circular-to-rectilinear conversion [HOWL-MATH-1-2026, Section IX]. The entanglement computation follows this pattern.
+β mediates rectilinear-to-circular conversion. 1/β mediates circular-to-rectilinear conversion [@HOWL-MATH-1-2026, Section IX]. The entanglement computation follows this pattern.
 
 | Operation | Factor | Direction | Description |
 |---|---|---|---|
@@ -1074,7 +1074,7 @@ The π/64 extreme hypothetical — below every measured ESD threshold, never sus
 | Channel cost from rotation | sin²(β/2) | One β conversion | Minimum circular displacement in rectilinear frame |
 | CKW budget normalisation | 1 (no β) | — | Budget is dimensionless, already normalised |
 
-The pattern is consistent with all nine domains in [HOWL-MATH-1-2026]: β appears when converting from rectilinear (control, coordinates, measurement basis) to circular (rotation, state space, Bloch sphere). The entanglement channel cost is one such conversion.
+The pattern is consistent with all nine domains in [@HOWL-MATH-1-2026]: β appears when converting from rectilinear (control, coordinates, measurement basis) to circular (rotation, state space, Bloch sphere). The entanglement channel cost is one such conversion.
 
 ---
 
