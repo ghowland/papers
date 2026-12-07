@@ -1,0 +1,732 @@
+{
+  "Si_surplus": {
+    "v": 1,
+    "d": 8,
+    "r": 0
+  },
+  "Si_bandgap": {
+    "v": 1120,
+    "d": 1,
+    "r": 0
+  },
+  "Si_outer_e": {
+    "v": 4,
+    "d": 1,
+    "r": 0
+  },
+  "Si_k_host": {
+    "v": 995,
+    "d": 1000,
+    "r": 0
+  },
+  "Si_ek_host": {
+    "v": 318886778193936,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "Si_dop0_k": {
+    "v": 8,
+    "d": 1,
+    "r": 0
+  },
+  "Si_dop0_class": "ACCEPTOR",
+  "Si_dop0_ea_sph": {
+    "v": 302256634783361601,
+    "d": 125000000000000,
+    "r": 0
+  },
+  "Si_dop0_ea_corr": {
+    "v": 771085155630458813,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "Si_dop1_k": {
+    "v": 4,
+    "d": 1,
+    "r": 0
+  },
+  "Si_dop1_class": "ACCEPTOR",
+  "Si_dop1_ea_sph": {
+    "v": 129538557764297829,
+    "d": 125000000000000,
+    "r": 0
+  },
+  "Si_dop1_ea_corr": {
+    "v": 330465066698768062,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "Si_dop2_k": {
+    "v": 10,
+    "d": 3,
+    "r": 0
+  },
+  "Si_dop2_class": "ACCEPTOR",
+  "Si_dop2_ea_sph": {
+    "v": 100752211594453867,
+    "d": 125000000000000,
+    "r": 0
+  },
+  "Si_dop2_ea_corr": {
+    "v": 257028385210152937,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "Si_dop3_k": {
+    "v": 20,
+    "d": 9,
+    "r": 0
+  },
+  "Si_dop3_class": "ACCEPTOR",
+  "Si_dop3_ea_sph": {
+    "v": 158324903934141791,
+    "d": 375000000000000,
+    "r": 0
+  },
+  "Si_dop3_ea_corr": {
+    "v": 134633916062461062,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "Si_dop4_k": {
+    "v": 1,
+    "d": 1,
+    "r": 0
+  },
+  "Si_dop4_class": "NEUTRAL",
+  "Si_dop5_class": "DEEP",
+  "Si_dop6_class": "DEEP",
+  "Si_dop7_class": "DEEP",
+  "Si_dop8_class": "DEEP",
+  "Ge_surplus": {
+    "v": 1,
+    "d": 8,
+    "r": 0
+  },
+  "Ge_bandgap": {
+    "v": 660,
+    "d": 1,
+    "r": 0
+  },
+  "Ge_outer_e": {
+    "v": 4,
+    "d": 1,
+    "r": 0
+  },
+  "Ge_dop0_k": {
+    "v": 8,
+    "d": 1,
+    "r": 0
+  },
+  "Ge_dop0_class": "ACCEPTOR",
+  "Ge_dop0_ea_sph": {
+    "v": 1424924135407276119,
+    "d": 1000000000000000,
+    "r": 0
+  },
+  "Ge_dop1_k": {
+    "v": 4,
+    "d": 1,
+    "r": 0
+  },
+  "Ge_dop1_class": "ACCEPTOR",
+  "Ge_dop1_ea_sph": {
+    "v": 610681772317404051,
+    "d": 1000000000000000,
+    "r": 0
+  },
+  "Ge_dop2_k": {
+    "v": 10,
+    "d": 3,
+    "r": 0
+  },
+  "Ge_dop2_class": "ACCEPTOR",
+  "Ge_dop2_ea_sph": {
+    "v": 474974711802425373,
+    "d": 1000000000000000,
+    "r": 0
+  },
+  "Ge_dop3_k": {
+    "v": 20,
+    "d": 9,
+    "r": 0
+  },
+  "Ge_dop3_class": "ACCEPTOR",
+  "Ge_dop3_ea_sph": {
+    "v": 248796277610794243,
+    "d": 1000000000000000,
+    "r": 0
+  },
+  "Ge_dop4_k": {
+    "v": 1,
+    "d": 1,
+    "r": 0
+  },
+  "Ge_dop4_class": "NEUTRAL",
+  "Ge_dop5_class": "DEEP",
+  "Ge_dop6_class": "DEEP",
+  "Ge_dop7_class": "DEEP",
+  "Ge_dop8_class": "DEEP",
+  "GaAs_Ga_surplus": {
+    "v": 5,
+    "d": 18,
+    "r": 0
+  },
+  "GaAs_Ga_bandgap": {
+    "v": 1424,
+    "d": 1,
+    "r": 0
+  },
+  "GaAs_Ga_outer_e": {
+    "v": 3,
+    "d": 1,
+    "r": 0
+  },
+  "GaAs_Ga_k_host": {
+    "v": 999,
+    "d": 1000,
+    "r": 0
+  },
+  "GaAs_Ga_ek_host": {
+    "v": 260653231612134,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "GaAs_Ga_dop0_k": {
+    "v": 18,
+    "d": 5,
+    "r": 0
+  },
+  "GaAs_Ga_dop0_class": "ACCEPTOR",
+  "GaAs_Ga_dop0_ea_sph": {
+    "v": 7136957682537742293,
+    "d": 6250000000000000,
+    "r": 0
+  },
+  "GaAs_Ga_dop0_ea_corr": {
+    "v": 297643373413201481,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "GaAs_Ga_dop1_k": {
+    "v": 9,
+    "d": 5,
+    "r": 0
+  },
+  "GaAs_Ga_dop1_class": "ACCEPTOR",
+  "GaAs_Ga_dop1_ea_sph": {
+    "v": 548996744810595561,
+    "d": 1562500000000000,
+    "r": 0
+  },
+  "GaAs_Ga_dop1_ea_corr": {
+    "v": 91582576434831225,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "GaAs_Ga_dop2_k": {
+    "v": 3,
+    "d": 2,
+    "r": 0
+  },
+  "GaAs_Ga_dop2_class": "ACCEPTOR",
+  "GaAs_Ga_dop2_ea_sph": {
+    "v": 548996744810595561,
+    "d": 2500000000000000,
+    "r": 0
+  },
+  "GaAs_Ga_dop2_ea_corr": {
+    "v": 57239110271769515,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "GaAs_Ga_dop3_k": {
+    "v": 1,
+    "d": 1,
+    "r": 0
+  },
+  "GaAs_Ga_dop3_class": "NEUTRAL",
+  "GaAs_Ga_dop4_k": {
+    "v": 9,
+    "d": 20,
+    "r": 0
+  },
+  "GaAs_Ga_dop4_class": "DONOR",
+  "GaAs_Ga_dop4_ea_sph": {
+    "v": 6038964192916551171,
+    "d": 25000000000000000,
+    "r": 0
+  },
+  "GaAs_Ga_dop4_ea_corr": {
+    "v": 62963021298946467,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "GaAs_Ga_dop5_class": "DEEP",
+  "GaAs_Ga_dop6_class": "DEEP",
+  "GaAs_Ga_dop7_class": "DEEP",
+  "GaAs_Ga_dop8_class": "DEEP",
+  "GaAs_As_surplus": {
+    "v": -1,
+    "d": 30,
+    "r": 0
+  },
+  "GaAs_As_bandgap": {
+    "v": 1424,
+    "d": 1,
+    "r": 0
+  },
+  "GaAs_As_outer_e": {
+    "v": 5,
+    "d": 1,
+    "r": 0
+  },
+  "GaAs_As_dop0_class": "DEEP",
+  "GaAs_As_dop1_class": "DEEP",
+  "GaAs_As_dop2_class": "DEEP",
+  "GaAs_As_dop3_class": "DEEP",
+  "GaAs_As_dop4_class": "DEEP",
+  "GaAs_As_dop5_class": "DEEP",
+  "GaAs_As_dop6_class": "DEEP",
+  "GaAs_As_dop7_class": "DEEP",
+  "GaAs_As_dop8_class": "DEEP",
+  "GaN_Ga_surplus": {
+    "v": 5,
+    "d": 18,
+    "r": 0
+  },
+  "GaN_Ga_bandgap": {
+    "v": 3400,
+    "d": 1,
+    "r": 0
+  },
+  "GaN_Ga_outer_e": {
+    "v": 3,
+    "d": 1,
+    "r": 0
+  },
+  "GaN_Ga_k_host": {
+    "v": 999,
+    "d": 1000,
+    "r": 0
+  },
+  "GaN_Ga_ek_host": {
+    "v": 260653231612134,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "GaN_Ga_dop0_k": {
+    "v": 18,
+    "d": 5,
+    "r": 0
+  },
+  "GaN_Ga_dop0_class": "ACCEPTOR",
+  "GaN_Ga_dop0_ea_sph": {
+    "v": 1363239107900467629,
+    "d": 500000000000000,
+    "r": 0
+  },
+  "GaN_Ga_dop0_ea_corr": {
+    "v": 710665357868599044,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "GaN_Ga_dop1_k": {
+    "v": 9,
+    "d": 5,
+    "r": 0
+  },
+  "GaN_Ga_dop1_class": "ACCEPTOR",
+  "GaN_Ga_dop1_ea_sph": {
+    "v": 104864546761574433,
+    "d": 125000000000000,
+    "r": 0
+  },
+  "GaN_Ga_dop1_ea_corr": {
+    "v": 218666263959568936,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "GaN_Ga_dop2_k": {
+    "v": 3,
+    "d": 2,
+    "r": 0
+  },
+  "GaN_Ga_dop2_class": "ACCEPTOR",
+  "GaN_Ga_dop2_ea_sph": {
+    "v": 104864546761574433,
+    "d": 200000000000000,
+    "r": 0
+  },
+  "GaN_Ga_dop2_ea_corr": {
+    "v": 136666414974730585,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "GaN_Ga_dop3_k": {
+    "v": 1,
+    "d": 1,
+    "r": 0
+  },
+  "GaN_Ga_dop3_class": "NEUTRAL",
+  "GaN_Ga_dop4_k": {
+    "v": 9,
+    "d": 20,
+    "r": 0
+  },
+  "GaN_Ga_dop4_class": "DONOR",
+  "GaN_Ga_dop4_ea_sph": {
+    "v": 1153510014377318763,
+    "d": 2000000000000000,
+    "r": 0
+  },
+  "GaN_Ga_dop4_ea_corr": {
+    "v": 150333056472203643,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "GaN_Ga_dop5_class": "DEEP",
+  "GaN_Ga_dop6_class": "DEEP",
+  "GaN_Ga_dop7_class": "DEEP",
+  "GaN_Ga_dop8_class": "DEEP",
+  "GaN_N_surplus": {
+    "v": -1,
+    "d": 30,
+    "r": 0
+  },
+  "GaN_N_bandgap": {
+    "v": 3400,
+    "d": 1,
+    "r": 0
+  },
+  "GaN_N_outer_e": {
+    "v": 5,
+    "d": 1,
+    "r": 0
+  },
+  "GaN_N_dop0_class": "DEEP",
+  "GaN_N_dop1_class": "DEEP",
+  "GaN_N_dop2_class": "DEEP",
+  "GaN_N_dop3_class": "DEEP",
+  "GaN_N_dop4_class": "DEEP",
+  "GaN_N_dop5_class": "DEEP",
+  "GaN_N_dop6_class": "DEEP",
+  "GaN_N_dop7_class": "DEEP",
+  "GaN_N_dop8_class": "DEEP",
+  "SiC_surplus": {
+    "v": 1,
+    "d": 8,
+    "r": 0
+  },
+  "SiC_bandgap": {
+    "v": 3260,
+    "d": 1,
+    "r": 0
+  },
+  "SiC_outer_e": {
+    "v": 4,
+    "d": 1,
+    "r": 0
+  },
+  "SiC_dop0_k": {
+    "v": 8,
+    "d": 1,
+    "r": 0
+  },
+  "SiC_dop0_class": "ACCEPTOR",
+  "SiC_dop0_ea_sph": {
+    "v": 7038261638526848709,
+    "d": 1000000000000000,
+    "r": 0
+  },
+  "SiC_dop1_k": {
+    "v": 4,
+    "d": 1,
+    "r": 0
+  },
+  "SiC_dop1_class": "ACCEPTOR",
+  "SiC_dop1_ea_sph": {
+    "v": 3016397845082935161,
+    "d": 1000000000000000,
+    "r": 0
+  },
+  "SiC_dop2_k": {
+    "v": 10,
+    "d": 3,
+    "r": 0
+  },
+  "SiC_dop2_class": "ACCEPTOR",
+  "SiC_dop2_ea_sph": {
+    "v": 2346087212842282903,
+    "d": 1000000000000000,
+    "r": 0
+  },
+  "SiC_dop3_k": {
+    "v": 20,
+    "d": 9,
+    "r": 0
+  },
+  "SiC_dop3_class": "ACCEPTOR",
+  "SiC_dop3_ea_sph": {
+    "v": 3686708477323587419,
+    "d": 3000000000000000,
+    "r": 0
+  },
+  "SiC_dop4_k": {
+    "v": 1,
+    "d": 1,
+    "r": 0
+  },
+  "SiC_dop4_class": "NEUTRAL",
+  "SiC_dop5_class": "DEEP",
+  "SiC_dop6_class": "DEEP",
+  "SiC_dop7_class": "DEEP",
+  "SiC_dop8_class": "DEEP",
+  "Diamond_surplus": {
+    "v": 1,
+    "d": 8,
+    "r": 0
+  },
+  "Diamond_bandgap": {
+    "v": 5470,
+    "d": 1,
+    "r": 0
+  },
+  "Diamond_outer_e": {
+    "v": 4,
+    "d": 1,
+    "r": 0
+  },
+  "Diamond_k_host": {
+    "v": 999,
+    "d": 1000,
+    "r": 0
+  },
+  "Diamond_ek_host": {
+    "v": 260653231612134,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "Diamond_dop0_k": {
+    "v": 8,
+    "d": 1,
+    "r": 0
+  },
+  "Diamond_dop0_class": "ACCEPTOR",
+  "Diamond_dop0_ea_sph": {
+    "v": 23619197032356970821,
+    "d": 2000000000000000,
+    "r": 0
+  },
+  "Diamond_dop0_ea_corr": {
+    "v": 3078210017283784773,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "Diamond_dop1_k": {
+    "v": 4,
+    "d": 1,
+    "r": 0
+  },
+  "Diamond_dop1_class": "ACCEPTOR",
+  "Diamond_dop1_ea_sph": {
+    "v": 10122513013867273209,
+    "d": 2000000000000000,
+    "r": 0
+  },
+  "Diamond_dop1_ea_corr": {
+    "v": 1319232864550193474,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "Diamond_dop2_k": {
+    "v": 10,
+    "d": 3,
+    "r": 0
+  },
+  "Diamond_dop2_class": "ACCEPTOR",
+  "Diamond_dop2_ea_sph": {
+    "v": 7873065677452323607,
+    "d": 2000000000000000,
+    "r": 0
+  },
+  "Diamond_dop2_ea_corr": {
+    "v": 1026070005761261591,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "Diamond_dop3_k": {
+    "v": 20,
+    "d": 9,
+    "r": 0
+  },
+  "Diamond_dop3_class": "ACCEPTOR",
+  "Diamond_dop3_ea_sph": {
+    "v": 12371960350282222811,
+    "d": 6000000000000000,
+    "r": 0
+  },
+  "Diamond_dop3_ea_corr": {
+    "v": 537465241113041785,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "Diamond_dop4_k": {
+    "v": 1,
+    "d": 1,
+    "r": 0
+  },
+  "Diamond_dop4_class": "NEUTRAL",
+  "Diamond_dop5_class": "DEEP",
+  "Diamond_dop6_class": "DEEP",
+  "Diamond_dop7_class": "DEEP",
+  "Diamond_dop8_class": "DEEP",
+  "InP_In_surplus": {
+    "v": 5,
+    "d": 18,
+    "r": 0
+  },
+  "InP_In_bandgap": {
+    "v": 1344,
+    "d": 1,
+    "r": 0
+  },
+  "InP_In_outer_e": {
+    "v": 3,
+    "d": 1,
+    "r": 0
+  },
+  "InP_In_k_host": {
+    "v": 999,
+    "d": 1000,
+    "r": 0
+  },
+  "InP_In_ek_host": {
+    "v": 260653231612134,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "InP_In_dop0_k": {
+    "v": 18,
+    "d": 5,
+    "r": 0
+  },
+  "InP_In_dop0_class": "ACCEPTOR",
+  "InP_In_dop0_ea_sph": {
+    "v": 1684001250935871777,
+    "d": 1562500000000000,
+    "r": 0
+  },
+  "InP_In_dop0_ea_corr": {
+    "v": 280921835580999151,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "InP_In_dop1_k": {
+    "v": 9,
+    "d": 5,
+    "r": 0
+  },
+  "InP_In_dop1_class": "ACCEPTOR",
+  "InP_In_dop1_ea_sph": {
+    "v": 129538557764297829,
+    "d": 390625000000000,
+    "r": 0
+  },
+  "InP_In_dop1_ea_corr": {
+    "v": 86437487871076661,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "InP_In_dop2_k": {
+    "v": 3,
+    "d": 2,
+    "r": 0
+  },
+  "InP_In_dop2_class": "ACCEPTOR",
+  "InP_In_dop2_ea_sph": {
+    "v": 129538557764297829,
+    "d": 625000000000000,
+    "r": 0
+  },
+  "InP_In_dop2_ea_corr": {
+    "v": 54023429919422913,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "InP_In_dop3_k": {
+    "v": 1,
+    "d": 1,
+    "r": 0
+  },
+  "InP_In_dop3_class": "NEUTRAL",
+  "InP_In_dop4_k": {
+    "v": 9,
+    "d": 20,
+    "r": 0
+  },
+  "InP_In_dop4_class": "DONOR",
+  "InP_In_dop4_ea_sph": {
+    "v": 1424924135407276119,
+    "d": 6250000000000000,
+    "r": 0
+  },
+  "InP_In_dop4_ea_corr": {
+    "v": 59425772911365205,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "InP_In_dop5_class": "DEEP",
+  "InP_In_dop6_class": "DEEP",
+  "InP_In_dop7_class": "DEEP",
+  "InP_In_dop8_class": "DEEP",
+  "InP_P_surplus": {
+    "v": -1,
+    "d": 30,
+    "r": 0
+  },
+  "InP_P_bandgap": {
+    "v": 1344,
+    "d": 1,
+    "r": 0
+  },
+  "InP_P_outer_e": {
+    "v": 5,
+    "d": 1,
+    "r": 0
+  },
+  "InP_P_dop0_class": "DEEP",
+  "InP_P_dop1_class": "DEEP",
+  "InP_P_dop2_class": "DEEP",
+  "InP_P_dop3_class": "DEEP",
+  "InP_P_dop4_class": "DEEP",
+  "InP_P_dop5_class": "DEEP",
+  "InP_P_dop6_class": "DEEP",
+  "InP_P_dop7_class": "DEEP",
+  "InP_P_dop8_class": "DEEP",
+  "total_pairs": {
+    "v": 90,
+    "d": 1,
+    "r": 0
+  },
+  "count_donor": {
+    "v": 3,
+    "d": 1,
+    "r": 0
+  },
+  "count_acceptor": {
+    "v": 25,
+    "d": 1,
+    "r": 0
+  },
+  "count_neutral": {
+    "v": 7,
+    "d": 1,
+    "r": 0
+  },
+  "count_deep": {
+    "v": 55,
+    "d": 1,
+    "r": 0
+  }
+}

@@ -47,20 +47,35 @@ class KHostCorrelationExperiment(Experiment):
 
         # Import k_host from other experiments if available
         # These come from the output of prior experiments via import resolution
+        # Load k_host values directly from result files (optional)
+        import json as _json
+        exp_root = os.path.join(os.path.dirname(__file__), "..")
         imported_hosts = [
-            ("Ge",      "lattice_ge",      "k_host_ge"),
-            ("GaAs",    "lattice_gaas",    "k_host_gaas"),
-            ("GaN",     "lattice_gan",     "k_host_gan"),
-            ("SiC",     "lattice_sic",     "k_host_sic"),
-            ("Diamond", "lattice_diamond", "k_host_diamond"),
-            ("InP",     "lattice_inp",     "k_host_inp"),
+            ("Ge",      "lattice_ge",      "ge_doping",      "k_host"),
+            ("GaAs",    "lattice_gaas",    "gaas_doping",    "k_host_ga"),
+            ("GaN",     "lattice_gan",     "gan_doping",     "k_host_ga"),
+            ("SiC",     "lattice_sic",     "sic_doping",     "k_host"),
+            ("Diamond", "lattice_diamond", "diamond_doping", "k_host"),
+            ("InP",     "lattice_inp",     "inp_doping",     "k_host_in"),
         ]
 
-        for name, lat_key, kh_key in imported_hosts:
+        for name, lat_key, exp_name, result_key in imported_hosts:
             lat = ctx.get(lat_key)
-            kh = ctx.get(kh_key)
-            if lat is not None and kh is not None:
-                hosts.append({"name": name, "lattice": lat, "k_host": kh})
+            if lat is None:
+                continue
+            result_path = os.path.join(exp_root, exp_name, "out", "results.json")
+            if not os.path.exists(result_path):
+                continue
+            with open(result_path) as _f:
+                rdata = _json.load(_f)
+            raw = rdata.get(result_key)
+            if raw is None:
+                continue
+            if isinstance(raw, dict):
+                kh = VDR(raw["v"], raw["d"], raw.get("r", 0))
+            else:
+                continue
+            hosts.append({"name": name, "lattice": lat, "k_host": kh})
 
         # Store all host data
         for h in hosts:

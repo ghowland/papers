@@ -1,0 +1,100 @@
+{
+  "host_surplus": {
+    "v": 1,
+    "d": 8,
+    "r": 0
+  },
+  "threshold_old": {
+    "v": 1,
+    "d": 16,
+    "r": 0
+  },
+  "threshold_new": {
+    "v": 1,
+    "d": 8,
+    "r": 0
+  },
+  "dop_0_k": {
+    "v": 8,
+    "d": 1,
+    "r": 0
+  },
+  "dop_0_surplus": {
+    "v": 1,
+    "d": 1,
+    "r": 0
+  },
+  "dop_0_class_old": "DEEP",
+  "dop_0_class_new": "DEEP",
+  "dop_0_depth_metric": {
+    "v": 875000,
+    "d": 1000000,
+    "r": 0
+  },
+  "dop_1_k": {
+    "v": 4,
+    "d": 1,
+    "r": 0
+  },
+  "dop_1_surplus": {
+    "v": 1,
+    "d": 2,
+    "r": 0
+  },
+  "dop_1_class_old": "DEEP",
+  "dop_1_class_new": "DEEP",
+  "dop_1_depth_metric": {
+    "v": 375000,
+    "d": 1000000,
+    "r": 0
+  },
+  "dop_2_k": {
+    "v": 10,
+    "d": 3,
+    "r": 0
+  },
+  "dop_2_surplus": {
+    "v": 5,
+    "d": 12,
+    "r": 0
+  },
+  "dop_2_class_old": "DEEP",
+  "dop_2_class_new": "DEEP",
+  "dop_2_depth_metric": {
+    "v": 291666,
+    "d": 1000000,
+    "r": 0
+  },
+  "dop_3_k": {
+    "v": 20,
+    "d": 9,
+    "r": 0
+  },
+  "dop_3_surplus": {
+    "v": 5,
+    "d": 18,
+    "r": 0
+  },
+  "dop_3_class_old": "DEEP",
+  "dop_3_class_new": "DEEP",
+  "dop_3_depth_metric": {
+    "v": 152777,
+    "d": 1000000,
+    "r": 0
+  },
+  "dop_4_class_old": "NEUTRAL",
+  "dop_4_class_new": "NEUTRAL",
+  "dop_5_class_old": "DEEP",
+  "dop_5_class_new": "DEEP",
+  "dop_6_class_old": "DEEP",
+  "dop_6_class_new": "DEEP",
+  "dop_7_class_old": "DEEP",
+  "dop_7_class_new": "DEEP",
+  "dop_8_class_old": "DEEP",
+  "dop_8_class_new": "DEEP",
+  "changed_count": {
+    "v": 0,
+    "d": 1,
+    "r": 0
+  }
+}

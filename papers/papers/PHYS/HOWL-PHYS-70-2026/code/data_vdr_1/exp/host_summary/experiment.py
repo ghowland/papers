@@ -25,17 +25,31 @@ class HostSummaryExperiment(Experiment):
 
         results = {}
 
+        # Load k_host values from result files
+        import json as _json
+        exp_root = os.path.join(os.path.dirname(__file__), "..")
+        def _load_k_host(exp_name, key):
+            rpath = os.path.join(exp_root, exp_name, "out", "results.json")
+            if not os.path.exists(rpath):
+                return None
+            with open(rpath) as _f:
+                rdata = _json.load(_f)
+            raw = rdata.get(key)
+            if raw is None or not isinstance(raw, dict):
+                return None
+            return VDR(raw["v"], raw["d"], raw.get("r", 0))
+
         hosts = [
-            {"name": "Si",      "bandgap": ctx["bandgap_si"],      "outer_e": 4, "k_host": VDR(995, 1000),          "compound": False},
-            {"name": "Ge",      "bandgap": ctx["bandgap_ge"],      "outer_e": 4, "k_host": ctx.get("k_host_ge"),    "compound": False},
-            {"name": "GaAs_Ga", "bandgap": ctx["bandgap_gaas"],    "outer_e": 3, "k_host": ctx.get("k_host_gaas"),  "compound": True},
-            {"name": "GaAs_As", "bandgap": ctx["bandgap_gaas"],    "outer_e": 5, "k_host": None,                     "compound": True},
-            {"name": "GaN_Ga",  "bandgap": ctx["bandgap_gan"],     "outer_e": 3, "k_host": ctx.get("k_host_gan"),   "compound": True},
-            {"name": "GaN_N",   "bandgap": ctx["bandgap_gan"],     "outer_e": 5, "k_host": None,                     "compound": True},
-            {"name": "SiC",     "bandgap": ctx["bandgap_sic4h"],   "outer_e": 4, "k_host": ctx.get("k_host_sic"),   "compound": False},
-            {"name": "Diamond", "bandgap": ctx["bandgap_diamond"], "outer_e": 4, "k_host": ctx.get("k_host_diamond"), "compound": False},
-            {"name": "InP_In",  "bandgap": ctx["bandgap_inp"],     "outer_e": 3, "k_host": ctx.get("k_host_inp"),   "compound": True},
-            {"name": "InP_P",   "bandgap": ctx["bandgap_inp"],     "outer_e": 5, "k_host": None,                     "compound": True},
+            {"name": "Si",      "bandgap": ctx["bandgap_si"],      "outer_e": 4, "k_host": VDR(995, 1000),                        "compound": False},
+            {"name": "Ge",      "bandgap": ctx["bandgap_ge"],      "outer_e": 4, "k_host": _load_k_host("ge_doping", "k_host"),    "compound": False},
+            {"name": "GaAs_Ga", "bandgap": ctx["bandgap_gaas"],    "outer_e": 3, "k_host": _load_k_host("gaas_doping", "k_host_ga"), "compound": True},
+            {"name": "GaAs_As", "bandgap": ctx["bandgap_gaas"],    "outer_e": 5, "k_host": None,                                   "compound": True},
+            {"name": "GaN_Ga",  "bandgap": ctx["bandgap_gan"],     "outer_e": 3, "k_host": _load_k_host("gan_doping", "k_host_ga"), "compound": True},
+            {"name": "GaN_N",   "bandgap": ctx["bandgap_gan"],     "outer_e": 5, "k_host": None,                                   "compound": True},
+            {"name": "SiC",     "bandgap": ctx["bandgap_sic4h"],   "outer_e": 4, "k_host": _load_k_host("sic_doping", "k_host"),   "compound": False},
+            {"name": "Diamond", "bandgap": ctx["bandgap_diamond"], "outer_e": 4, "k_host": _load_k_host("diamond_doping", "k_host"), "compound": False},
+            {"name": "InP_In",  "bandgap": ctx["bandgap_inp"],     "outer_e": 3, "k_host": _load_k_host("inp_doping", "k_host_in"), "compound": True},
+            {"name": "InP_P",   "bandgap": ctx["bandgap_inp"],     "outer_e": 5, "k_host": None,                                   "compound": True},
         ]
 
         total_pairs = 0
