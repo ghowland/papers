@@ -296,8 +296,8 @@
 | **[HOWL-PHYS-64-2026](papers/papers/PHYS/HOWL-PHYS-64-2026/manuscript.md)** | **Two Filters on Quantum Computation: The Channel Ceiling and the Sub-Quantum Floor** | Domain Classification of Quantum Algorithms from the Entanglement Budget and Discrete Exchange Minimum. |
 | **[HOWL-PHYS-65-2026](papers/papers/PHYS/HOWL-PHYS-65-2026/manuscript.md)** | **Electroweak D/K Conservation and the Frozen SU(2) Coupling** | Mirror symmetry of K corrections in α_em and sin²θ_W from DAG channel-cost geometry. |
 | **[HOWL-PHYS-66-2026](papers/papers/PHYS/HOWL-PHYS-66-2026/manuscript.md)** | **The Planck Cell-Tick Remainder Model** | Complete Specification and Status Report. |
-| **[HOWL-PHYS-67-2026](papers/papers/PHYS/HOWL-PHYS-67-2026/manuscript.md)** | **The ** | Complete . |
-
+| **[HOWL-PHYS-67-2026](papers/papers/PHYS/HOWL-PHYS-67-2026/manuscript.md)** | **Observer-Dependent Dimensionality from Gauge Structure in PCTRM** | Why 3D: the ceiling, the partition, and the colour filter. |
+| **[HOWL-PHYS-68-2026](papers/papers/PHYS/HOWL-PHYS-68-2026/manuscript.md)** | **Channel Budget Model for Semiconductor Doping Classification** | Per-Electron Surplus from the CKW Tangle Ceiling using PCTRM. |
 
 ---
 
