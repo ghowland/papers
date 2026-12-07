@@ -1,0 +1,130 @@
+{
+  "created": "2026-12-06T14:46:02.282057+00:00",
+  "modified": "2026-12-06T14:46:02.375107+00:00",
+  "id": 24893123,
+  "conceptrecid": "24893122",
+  "metadata": {
+    "title": "The Channel Budget: Entanglement Limits from Discrete Quantum Exchange",
+    "publication_date": "2026-04",
+    "description": "Paternal Operationalism: A Philosophy Born from Necessity\n\nThe Five Pillars and Their Distinction from Established Frameworks\n\nPaternal Operationalism emerged from forty-three years of operational practice under a singular constraint: the immediate responsibility to provide for dependent children. Unlike most philosophical frameworks that begin with abstract principles and derive applications to reality, this philosophy inverts the traditional approach\u2014it starts with concrete necessity and extracts principles from what actually works.\n\nThe foundational axiom is deceptively simple: \"I am a man with children to feed.\" This statement establishes a unique philosophical position between two extremes. Kings, who control everything and have others provide for them, can afford the luxury of detachment from outcomes. Slaves, who control nothing and cannot change their circumstances, must accept powerlessness. A man with children occupies the middle ground\u2014he controls some things but not everything, cannot afford detachment because his children's hunger is physically real, and cannot accept powerlessness because he possesses the capability to provide. This is the position where philosophy must demonstrate practical efficacy rather than theoretical elegance.\n\nPackage Contents:\n* `manuscript.md`: Paper\n* `README.md`: Overview\n\n**Status:** Architectural Blueprint for Independent Implementation",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Howland, Geoffrey",
+        "affiliation": "Independent Researcher",
+        "orcid": "0009-0009-7752-341X"
+      }
+    ],
+    "contributors": [
+      {
+        "name": "Howland, Geoffrey",
+        "affiliation": "Independent Researcher",
+        "type": "ContactPerson"
+      },
+      {
+        "name": "Claude Opus 4.6",
+        "affiliation": "Anthropic PBC",
+        "type": "Researcher"
+      }
+    ],
+    "keywords": [
+      "HOWL framework",
+      "howland archive",
+      "0"
+    ],
+    "subjects": [
+      {
+        "term": "Computer Science",
+        "identifier": "https://id.loc.gov/authorities/subjects/sh89003285",
+        "scheme": "url"
+      },
+      {
+        "term": "Information Theory",
+        "identifier": "https://id.loc.gov/authorities/subjects/sh85066288",
+        "scheme": "url"
+      },
+      {
+        "term": "Philosophy of Science",
+        "identifier": "https://id.loc.gov/authorities/subjects/sh85101258",
+        "scheme": "url"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/ghowland/papers/tree/main/papers/papers/papers/PHYS/HOWL-PHYS-60-2026",
+        "relation": "isSupplementedBy",
+        "resource_type": "software",
+        "scheme": "url"
+      }
+    ],
+    "version": "1.0",
+    "language": "eng",
+    "license": "cc-zero",
+    "imprint_publisher": "Zenodo",
+    "communities": [
+      {
+        "identifier": "howland-archive"
+      },
+      {
+        "identifier": "zenodo"
+      }
+    ],
+    "notes": "HOWL ARCHIVE PAPER - Registry ID: HOWL-0-2026.\n\nDependencies: [HOWL-MATH-1-2026], [HOWL-MATH-11-2026], [HOWL-MATH-12-2026], [HOWL-MATH-8-2026], [HOWL-PHYS-50-2026], [HOWL-PHYS-52-2026], [HOWL-PHYS-53-2026], [HOWL-PHYS-54-2026], [HOWL-PHYS-58-2026], [HOWL-PHYS-59-2026], [HOWL-PHYS-60-2026].",
+    "method": "Dependencies: [HOWL-MATH-1-2026], [HOWL-MATH-11-2026], [HOWL-MATH-12-2026], [HOWL-MATH-8-2026], [HOWL-PHYS-50-2026], [HOWL-PHYS-52-2026], [HOWL-PHYS-53-2026], [HOWL-PHYS-54-2026], [HOWL-PHYS-58-2026], [HOWL-PHYS-59-2026], [HOWL-PHYS-60-2026].",
+    "upload_type": "publication",
+    "publication_type": "article",
+    "prereserve_doi": {
+      "doi": "10.5281/zenodo.24893123",
+      "recid": 24893123
+    }
+  },
+  "title": "The Channel Budget: Entanglement Limits from Discrete Quantum Exchange",
+  "links": {
+    "self": "https://zenodo.org/api/deposit/depositions/24893123",
+    "html": "https://zenodo.org/deposit/24893123",
+    "badge": "https://zenodo.org/badge/doi/.svg",
+    "files": "https://zenodo.org/api/deposit/depositions/24893123/files",
+    "bucket": "https://zenodo.org/api/files/93d56989-d646-42df-97a0-42d0ac878ca2",
+    "thumb250": "https://zenodo.org/record/24893123/thumb250",
+    "thumbs": {
+      "10": "https://zenodo.org/record/24893123/thumb10",
+      "50": "https://zenodo.org/record/24893123/thumb50",
+      "100": "https://zenodo.org/record/24893123/thumb100",
+      "250": "https://zenodo.org/record/24893123/thumb250",
+      "750": "https://zenodo.org/record/24893123/thumb750",
+      "1200": "https://zenodo.org/record/24893123/thumb1200"
+    },
+    "latest_draft": "https://zenodo.org/api/deposit/depositions/24893123",
+    "latest_draft_html": "https://zenodo.org/deposit/24893123",
+    "publish": "https://zenodo.org/api/deposit/depositions/24893123/actions/publish",
+    "edit": "https://zenodo.org/api/deposit/depositions/24893123/actions/edit",
+    "discard": "https://zenodo.org/api/deposit/depositions/24893123/actions/discard",
+    "newversion": "https://zenodo.org/api/deposit/depositions/24893123/actions/newversion"
+  },
+  "record_id": 24893123,
+  "owner": 1539729,
+  "files": [
+    {
+      "id": "1ce1f7b2-9fc7-4234-a9a8-997f9b5cbe2b",
+      "filename": "!manuscript.pdf",
+      "filesize": 168573,
+      "checksum": "0c2b365b10cb21336deffd487eb211f2",
+      "links": {
+        "self": "https://zenodo.org/api/deposit/depositions/24893123/files/1ce1f7b2-9fc7-4234-a9a8-997f9b5cbe2b",
+        "download": "https://zenodo.org/api/records/24893123/draft/files/!manuscript.pdf/content"
+      }
+    },
+    {
+      "id": "d91959ee-e444-4a2f-a5e3-343fc5165052",
+      "filename": "HOWL-PHYS-60-2026.zip",
+      "filesize": 2322875,
+      "checksum": "4c00a0c92ab124a4261a670ce6e05d19",
+      "links": {
+        "self": "https://zenodo.org/api/deposit/depositions/24893123/files/d91959ee-e444-4a2f-a5e3-343fc5165052",
+        "download": "https://zenodo.org/api/records/24893123/draft/files/HOWL-PHYS-60-2026.zip/content"
+      }
+    }
+  ],
+  "state": "unsubmitted",
+  "submitted": false
+}

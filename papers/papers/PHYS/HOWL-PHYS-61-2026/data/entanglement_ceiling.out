@@ -1,0 +1,127 @@
+========================================================================
+ENTANGLEMENT CHANNEL BUDGET CALCULATOR
+All computation in VDR exact arithmetic
+========================================================================
+
+── Fundamental Constants (VDR Q335) ──
+
+  π       = [102-digit num / 101-digit den]
+  β = π/4 = [102-digit num / 102-digit den]
+  β²      = [202-digit num / 202-digit den]
+  2π      = [102-digit num / 101-digit den]
+
+── Channel Type Analysis ──
+
+  Channel                        θ_min          τ = sin²(θ/2)      Max Ch   Description
+  --------------------------------------------------------------------------------------------------------------
+  Optical photon                 π              1                  1        Single photon = single Bell pair
+  Exchange (√SWAP)               π/2            0.5                1        Direct wavefunction overlap, nearest neighbour
+  Dipole-dipole                  π/2            0.5                1        Virtual photon QED coupling at nm scale
+  Microwave (resonant)           π              1                  1        Resonant Jaynes-Cummings, full state transfer
+  Microwave (dispersive)         π/3            0.25               4        Off-resonant virtual photon, completed CZ gate
+  Phonon (MS gate)               π/2            0.5                1        Trapped ion shared motional mode
+  β rotation                     π/4 = β        0.1464466          6        One L1/L2 metric conversion on S²
+  PCTRM remainder (E=1/2π)       2π cycle       0.15915494         6        One full rotation cycle, substrate cost
+  β² angular integration         β² direct      0.61685027         1        Full angular integration cost on S²
+
+── RSA-2048 Shor's Algorithm Requirements ──
+
+  Key size:        2048 bits
+  Qubits needed:   4099
+  Partners/qubit:  4098
+  CKW τ per pair:  1/4098 = 1/4098
+
+── V-Slot Analysis: Physical Frame vs Mathematical Value ──
+
+  CKW says each pair gets τ = 1/4098
+  Question: does V = 0 in the physical D-frame?
+
+  Channel                        Phys D   V (quanta)   R (remainder)        Channel exists?
+  ------------------------------------------------------------------------------------------
+  Optical photon                 1        0            0.00024402           NO
+  Exchange (√SWAP)               1        0            0.00024402           NO
+  Dipole-dipole                  1        0            0.00024402           NO
+  Microwave (resonant)           1        0            0.00024402           NO
+  Microwave (dispersive)         4        0            0.00097608           NO
+  Phonon (MS gate)               1        0            0.00024402           NO
+  β rotation                     6        0            0.00146412           NO
+  PCTRM remainder (E=1/2π)       6        0            0.00146412           NO
+  β² angular integration         1        0            0.00024402           NO
+
+── QFT Gate Tangle: sin²(π/2^(k+1)) per gate ──
+
+  k    Gate angle     τ per gate             > β² cost?   > 1/4098?
+  -----------------------------------------------------------------
+  1    π/2^1          0.5                    NO           YES
+  2    π/2^2          0.1464466              NO           YES
+  3    π/2^3          0.03806023             NO           YES
+  4    π/2^4          0.00960735             NO           YES
+  5    π/2^5          0.00240763             NO           YES
+  6    π/2^6          0.00060227             NO           YES
+  7    π/2^7          0.00015059             NO           NO
+  8    π/2^8          0.00003764             NO           NO
+  9    π/2^9          0.00000941             NO           NO
+  10   π/2^10         0.00000235             NO           NO
+  11   π/2^11         0.00000058             NO           NO
+  12   π/2^12         0.00000014             NO           NO
+
+── QFT Total Tangle Sum (qubit 1 to all partners) ──
+
+  Sum of sin²(π/2^(k+1)) for k=1..N-1:
+  (First 16 terms, series converges geometrically)
+
+    k=1    τ_k = 0.5                     cumulative = 0.5
+    k=2    τ_k = 0.1464466               cumulative = 0.6464466
+    k=3    τ_k = 0.03806023              cumulative = 0.68450684
+    k=4    τ_k = 0.00960735              cumulative = 0.6941142
+    k=5    τ_k = 0.00240763              cumulative = 0.69652183
+    k=6    τ_k = 0.00060227              cumulative = 0.69712411
+    k=7    τ_k = 0.00015059              cumulative = 0.6972747
+    k=8    τ_k = 0.00003764              cumulative = 0.69731235
+    k=9    τ_k = 0.00000941              cumulative = 0.69732176
+    k=10   τ_k = 0.00000235              cumulative = 0.69732411
+    k=11   τ_k = 0.00000058              cumulative = 0.6973247
+    k=12   τ_k = 0.00000014              cumulative = 0.69732485
+    k=13   τ_k = 0.00000003              cumulative = 0.69732488
+    k=14   τ_k = 0.0                     cumulative = 0.69732489
+    k=15   τ_k = 0.0                     cumulative = 0.6973249
+    k=16   τ_k = 0.0                     cumulative = 0.6973249
+
+  Total (16 terms): 0.6973249
+  CKW budget:       1
+  Exceeds budget?   NO — state fits in budget
+
+── Entanglement Ceiling Summary ──
+
+  Channel ceilings (max simultaneous partners per qubit):
+
+    Optical photon                 █░░░░░░░░░░░  1
+    Exchange (√SWAP)               █░░░░░░░░░░░  1
+    Dipole-dipole                  █░░░░░░░░░░░  1
+    Microwave (resonant)           █░░░░░░░░░░░  1
+    Microwave (dispersive)         ████░░░░░░░░  4
+    Phonon (MS gate)               █░░░░░░░░░░░  1
+    β rotation                     ██████░░░░░░  6
+    PCTRM remainder (E=1/2π)       ██████░░░░░░  6
+    β² angular integration         █░░░░░░░░░░░  1
+
+  RSA-2048 requires:             ████████████→→→  4098
+
+  Every channel type produces a ceiling of 1-6.
+  RSA-2048 requires 4098.
+  No channel type can reach it.
+
+── Final Values (exported to mpmath for decimal display) ──
+
+  β = π/4           = 0.78539816339744827899949086713604629039764404296875
+  β²                = 0.61685027506808487451905875786906108260154724121094
+  sin²(β/2)         = 0.1464466094067262413869201509442063979804515838623
+  1/(2π)            = 0.15915494309189534560822210096375783905386924743652
+  1/4098            = 0.00024402147388970230057481103358441032469272613525391
+  QFT tangle sum    = 0.69732490087108722764952517536585219204425811767578
+
+========================================================================
+All intermediate computation used VDR exact arithmetic.
+Zero floating-point operations in the computation chain.
+========================================================================
+

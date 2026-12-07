@@ -1,0 +1,250 @@
+==============================================================================
+COMPLETE CHANNEL BUDGET ANALYSIS
+Standard Model Call Graph + PCTRM Channel Catalog
+All computation in VDR exact arithmetic — zero floats
+==============================================================================
+
+── TABLE 1: Channel Type / Minimum Tangle / Maximum Channels ──
+
+  #   Channel                             Category           θ_min        τ_min          Max Ch   Type
+  ---------------------------------------------------------------------------------------------------------
+  1   Strong confinement (gluon)          SU(3)              π            1              1        bilateral
+  2   Strong residual (nuclear)           SU(3) residual     π/2          0.5            1        bilateral
+  3   Higgs (mass generation)             SU(2) × U(1)       π            1              1        internal
+  4   W+ (charged current)                SU(2)              π/2          0.5            1        bilateral
+  5   W- (charged current)                SU(2)              π/2          0.5            1        bilateral
+  6   Z (neutral current)                 SU(2) × U(1)       π/2          0.5            1        bilateral
+  7   Photon/EM (real, absorption)        U(1)               π            1              1        bilateral
+  8   Photon/EM (virtual, dispersive)     U(1)               π/3          0.25           4        bilateral
+  9   Quark confinement                   SU(3) confinement  π            1              1        bilateral
+  10  Electron (atomic binding)           U(1) bound state   π/2          0.5            1        bilateral
+  11  Neutrino (weak interaction)         SU(2) × U(1)       π/2          0.5            1        bilateral
+  12  Neutrino oscillation                PMNS mixing        π/23         0.0046570269   214      internal
+  13  Gravitational (parent drain)        PCTRM — gravity    π            1              1        bilateral
+  14  Thermal (environmental)             PCTRM — thermal    π            1              1        bilateral
+  15  Entanglement (β rotation min)       PCTRM — entanglement β = π/4      0.1464466094   6        bilateral
+  16  Entanglement (PCTRM E=1/2π)         PCTRM — entanglement 1/2π direct  0.159154943    6        bilateral
+  17  Channel-sharing (merger/measurement) PCTRM — observation π            1              1        internal
+  18  CD (GUT scale)                      gauge_setup() — GUT π            1              1        bilateral
+
+── TABLE 2: RSA-2048 V-Slot Analysis (N=4099, τ=1/4098) ──
+
+  #   Channel                             D frame    V (quanta)   R (exact)          Exists?
+  ------------------------------------------------------------------------------------------
+  1   Strong confinement (gluon)          1          0            0.0002440214       NO
+  2   Strong residual (nuclear)           1          0            0.0002440214       NO
+  3   Higgs (mass generation)             1          0            0.0002440214       NO
+  4   W+ (charged current)                1          0            0.0002440214       NO
+  5   W- (charged current)                1          0            0.0002440214       NO
+  6   Z (neutral current)                 1          0            0.0002440214       NO
+  7   Photon/EM (real, absorption)        1          0            0.0002440214       NO
+  8   Photon/EM (virtual, dispersive)     4          0            0.0009760858       NO
+  9   Quark confinement                   1          0            0.0002440214       NO
+  10  Electron (atomic binding)           1          0            0.0002440214       NO
+  11  Neutrino (weak interaction)         1          0            0.0002440214       NO
+  12  Neutrino oscillation                214        0            0.0522205954       NO
+  13  Gravitational (parent drain)        1          0            0.0002440214       NO
+  14  Thermal (environmental)             1          0            0.0002440214       NO
+  15  Entanglement (β rotation min)       6          0            0.0014641288       NO
+  16  Entanglement (PCTRM E=1/2π)         6          0            0.0014641288       NO
+  17  Channel-sharing (merger/measurement) 1          0            0.0002440214       NO
+  18  CD (GUT scale)                      1          0            0.0002440214       NO
+
+── TABLE 3: Maximum Channels by Force ──
+
+  SU(3):
+    Strong confinement (gluon)          █░░░░░░░  1
+    Strong residual (nuclear)           █░░░░░░░  1
+    Quark confinement                   █░░░░░░░  1
+
+  SU(2):
+    Higgs (mass generation)             █░░░░░░░  1
+    W+ (charged current)                █░░░░░░░  1
+    W- (charged current)                █░░░░░░░  1
+    Z (neutral current)                 █░░░░░░░  1
+    Neutrino (weak interaction)         █░░░░░░░  1
+
+  U(1):
+    Photon/EM (real, absorption)        █░░░░░░░  1
+    Photon/EM (virtual, dispersive)     ████░░░░  4
+    Electron (atomic binding)           █░░░░░░░  1
+
+  PMNS:
+    Neutrino oscillation                ████████  214 (internal)
+
+  PCTRM:
+    Gravitational (parent drain)        █░░░░░░░  1
+    Thermal (environmental)             █░░░░░░░  1
+    Entanglement (β rotation min)       ██████░░  6
+    Entanglement (PCTRM E=1/2π)         ██████░░  6
+    Channel-sharing (merger/measurement) █░░░░░░░  1
+
+  gauge_setup():
+    CD (GUT scale)                      █░░░░░░░  1
+
+── TABLE 4: Universal Ceiling ──
+
+  BILATERAL channels (create entanglement between qubits):
+    Count:    15
+    Min ceil: 1
+    Max ceil: 6
+    RSA-2048: 4098
+    Gap:      683× to 4098×
+
+  INTERNAL channels (rotate single-qubit state, not entanglement):
+    Count:    3
+    Higgs (mass generation)                  max=1  (excluded from ceiling)
+    Neutrino oscillation                     max=214  (excluded from ceiling)
+    Channel-sharing (merger/measurement)     max=1  (excluded from ceiling)
+
+  All channels combined:
+    Min ceil: 1
+    Max ceil: 214
+
+  V-slot = 0 for RSA-2048 across ALL 18 channels: YES — no channel can form
+
+── TABLE 5: Call Graph Annotations ──
+
+  1. Strong confinement (gluon)
+     Activation: always (within nucleon)
+     Coupling:   gluon (8 types, color charge)
+     Scale:      Level 3 — nucleon interior
+     Notes:      line 11: long-lived, confined threads. Toroidal flux tubes, 99% of nucleon mass
+
+  2. Strong residual (nuclear)
+     Activation: conditional (nucleons in range)
+     Coupling:   pion exchange (line 12: short-lived, returns)
+     Scale:      Level 3 — inter-nucleon
+     Notes:      line 14: KILL channel p→e+π⁰. Pion mediates, short-lived, returns to nucleon
+
+  3. Higgs (mass generation)
+     Activation: always (massive solitons)
+     Coupling:   Higgs field (vev = 246 GeV)
+     Scale:      Levels 1-6 — all massive particles
+     Notes:      line 21-23: symmetry breaking call, returns vev=246 GeV, inertia begins here. Not spatial — adds tick-cost. INTERNAL — modulates mass, not bilateral entanglement
+
+  4. W+ (charged current)
+     Activation: conditional (flavour change)
+     Coupling:   W+ boson (80.4 GeV)
+     Scale:      Levels 1-3 — weak decay
+     Notes:      line 25: short-lived, returns. Range ~10⁻¹⁸ m (Higgs cost exhausts remainder)
+
+  5. W- (charged current)
+     Activation: conditional (flavour change)
+     Coupling:   W- boson (80.4 GeV)
+     Scale:      Levels 1-3 — weak decay
+     Notes:      line 26: short-lived, returns. Antiparticle of W+
+
+  6. Z (neutral current)
+     Activation: conditional (neutral current)
+     Coupling:   Z boson (91.2 GeV)
+     Scale:      Levels 1-3 — weak neutral
+     Notes:      line 27: short-lived, returns. Mixes with photon via Weinberg angle
+
+  7. Photon/EM (real, absorption)
+     Activation: always (charged solitons)
+     Coupling:   photon (massless, line 28: never returns)
+     Scale:      Levels 0-6 — all charged matter
+     Notes:      line 28-29: massless, never returns. EM() persistent channel. Real photon = complete state transfer
+
+  8. Photon/EM (virtual, dispersive)
+     Activation: always (charged solitons)
+     Coupling:   virtual photon (off-shell)
+     Scale:      Levels 0-6 — Coulomb, van der Waals
+     Notes:      Dispersive coupling through resonator or vacuum. Completed CZ gate rotation
+
+  9. Quark confinement
+     Activation: always (within hadron)
+     Coupling:   colour flux tube (line 32: shares w/ strong())
+     Scale:      Level 3 — quark interior
+     Notes:      line 31-33: long-lived, confined. nucleon() shares w/ strong(). Quarks never free at accessible energies
+
+  10. Electron (atomic binding)
+     Activation: always (in atom)
+     Coupling:   EM channel to nucleus
+     Scale:      Level 2 — atomic
+     Notes:      line 35-36: long-lived, never returns. atom() shared scope. Shell quantisation from remainder closure
+
+  11. Neutrino (weak interaction)
+     Activation: conditional (weak vertex)
+     Coupling:   W/Z exchange
+     Scale:      Level 1 — subatomic
+     Notes:      line 38: long-lived, near-massless. v_e, v_u, v_t flavours
+
+  12. Neutrino oscillation
+     Activation: always (propagating neutrino)
+     Coupling:   mass eigenstate mixing
+     Scale:      Level 1 — propagation
+     Notes:      line 42-46: threads mix scope. v_e↔v_u↔v_t. Mass mechanism OPEN. INTERNAL rotation — not bilateral entanglement. seesaw? Majorana? Not in RUM yet
+
+  13. Gravitational (parent drain)
+     Activation: always (parent-child)
+     Coupling:   hierarchical drain (1/r²)
+     Scale:      All levels — hierarchy
+     Notes:      PCTRM Table M1: radial inward to parent. Spherical + toroidal sectors. Not a gauge boson — substrate drain
+
+  14. Thermal (environmental)
+     Activation: always
+     Coupling:   thermal photon / phonon bath
+     Scale:      All levels
+     Notes:      PCTRM Table M1: omnidirectional, temperature-dependent throughput. Competes with entanglement for remainder
+
+  15. Entanglement (β rotation min)
+     Activation: conditional (specific interaction)
+     Coupling:   any carrier (channel-type dependent)
+     Scale:      All QM-operative levels
+     Notes:      PCTRM Table M1: conditional, soliton-bound. β rotation = one L1/L2 conversion = minimum distinguishable angular displacement
+
+  16. Entanglement (PCTRM E=1/2π)
+     Activation: conditional
+     Coupling:   remainder budget per tick
+     Scale:      All QM-operative levels
+     Notes:      PCTRM remainder cost: one full rotation cycle (2π) per channel per tick
+
+  17. Channel-sharing (merger/measurement)
+     Activation: conditional (measurement event)
+     Coupling:   pattern-global (not bilateral)
+     Scale:      All levels
+     Notes:      PCTRM Table M1: pattern-global, not endpoint-to-endpoint. PATTERN-GLOBAL — not bilateral entanglement
+
+  18. CD (GUT scale)
+     Activation: always (above GUT scale)
+     Coupling:   GUT boson (X, Y leptoquarks)
+     Scale:      Level 0-1 — GUT energy
+     Notes:      line 5-8: long-lived, Dirac mass local. Precedes inertia. KILL: p→e+π⁰ at 10³⁴ yr (not observed)
+
+── FINAL EXPORT (mpmath decimal) ──
+
+  β = π/4             = 0.78539816339744827899949086713604629039764404296875
+  β²                  = 0.61685027506808487451905875786906108260154724121094
+  sin²(β/2)           = 0.1464466094067262413869201509442063979804515838623
+  1/(2π)              = 0.15915494309189534560822210096375783905386924743652
+  1/4098 (RSA-2048 τ) = 0.00024402147388970230057481103358441032469272613525391
+
+  Channel τ_min values:
+    Strong confinement (gluon)          τ=1.0  max=1
+    Strong residual (nuclear)           τ=0.5  max=1
+    Higgs (mass generation)             τ=1.0  max=1
+    W+ (charged current)                τ=0.5  max=1
+    W- (charged current)                τ=0.5  max=1
+    Z (neutral current)                 τ=0.5  max=1
+    Photon/EM (real, absorption)        τ=1.0  max=1
+    Photon/EM (virtual, dispersive)     τ=0.25  max=4
+    Quark confinement                   τ=1.0  max=1
+    Electron (atomic binding)           τ=0.5  max=1
+    Neutrino (weak interaction)         τ=0.5  max=1
+    Neutrino oscillation                τ=0.0046570269818346238938078229807615571189671754837036  max=214
+    Gravitational (parent drain)        τ=1.0  max=1
+    Thermal (environmental)             τ=1.0  max=1
+    Entanglement (β rotation min)       τ=0.1464466094067262413869201509442063979804515838623  max=6
+    Entanglement (PCTRM E=1/2π)         τ=0.15915494309189534560822210096375783905386924743652  max=6
+    Channel-sharing (merger/measurement) τ=1.0  max=1
+    CD (GUT scale)                      τ=1.0  max=1
+
+==============================================================================
+Analysed 18 channel types.
+V-slot = 0 for RSA-2048 on every channel.
+Maximum ceiling across all SM + PCTRM channels: 214
+RSA-2048 requires 4098. Gap: 19× to 4098×
+All computation used VDR exact arithmetic. Zero floats.
+==============================================================================

@@ -7,7 +7,7 @@
 
 **Date:** December, 2026
 
-**DOI:** 10.5281/zenodo.zzz
+**DOI:** 10.5281/zenodo.24893123
 
 **Domain:** Quantum Information Theory / Discrete Substrate Physics / Exact Computational Methods
 

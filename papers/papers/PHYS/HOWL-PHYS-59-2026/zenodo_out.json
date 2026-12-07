@@ -63,10 +63,10 @@
     "imprint_publisher": "Zenodo",
     "communities": [
       {
-        "identifier": "howland-archive"
+        "identifier": "zenodo"
       },
       {
-        "identifier": "zenodo"
+        "identifier": "howland-archive"
       }
     ],
     "notes": "HOWL ARCHIVE PAPER - Registry ID: HOWL-0-2026.\n\nDependencies: [HOWL-MATH-11-2026], [HOWL-MATH-12-2026], [HOWL-PHYS-1-2026], [HOWL-PHYS-50-2026], [HOWL-PHYS-52-2026], [HOWL-PHYS-53-2026], [HOWL-PHYS-54-2026], [HOWL-PHYS-58-2026], [HOWL-PHYS-59-2026].",
@@ -85,6 +85,15 @@
     "badge": "https://zenodo.org/badge/doi/.svg",
     "files": "https://zenodo.org/api/deposit/depositions/24888960/files",
     "bucket": "https://zenodo.org/api/files/f2835960-9d30-4e9a-9db5-57858704888b",
+    "thumb250": "https://zenodo.org/record/24888960/thumb250",
+    "thumbs": {
+      "10": "https://zenodo.org/record/24888960/thumb10",
+      "50": "https://zenodo.org/record/24888960/thumb50",
+      "100": "https://zenodo.org/record/24888960/thumb100",
+      "250": "https://zenodo.org/record/24888960/thumb250",
+      "750": "https://zenodo.org/record/24888960/thumb750",
+      "1200": "https://zenodo.org/record/24888960/thumb1200"
+    },
     "latest_draft": "https://zenodo.org/api/deposit/depositions/24888960",
     "latest_draft_html": "https://zenodo.org/deposit/24888960",
     "publish": "https://zenodo.org/api/deposit/depositions/24888960/actions/publish",
@@ -94,7 +103,28 @@
   },
   "record_id": 24888960,
   "owner": 1539729,
-  "files": [],
+  "files": [
+    {
+      "id": "78ece3b2-29a1-40e8-bcda-8e23c0ab77e6",
+      "filename": "HOWL-PHYS-59-2026.zip",
+      "filesize": 2317287,
+      "checksum": "fceadb2fc0fe4e84871581a2c748eb1f",
+      "links": {
+        "self": "https://zenodo.org/api/deposit/depositions/24888960/files/78ece3b2-29a1-40e8-bcda-8e23c0ab77e6",
+        "download": "https://zenodo.org/api/records/24888960/draft/files/HOWL-PHYS-59-2026.zip/content"
+      }
+    },
+    {
+      "id": "48174422-0b24-4861-9669-82bbe0013869",
+      "filename": "!manuscript.pdf",
+      "filesize": 185001,
+      "checksum": "3ae73ac1d1220e676a97940930f4d733",
+      "links": {
+        "self": "https://zenodo.org/api/deposit/depositions/24888960/files/48174422-0b24-4861-9669-82bbe0013869",
+        "download": "https://zenodo.org/api/records/24888960/draft/files/!manuscript.pdf/content"
+      }
+    }
+  ],
   "state": "unsubmitted",
   "submitted": false
 }

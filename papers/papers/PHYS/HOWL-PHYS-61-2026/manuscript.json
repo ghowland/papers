@@ -1,0 +1,23 @@
+{
+    "file_name": "manuscript.md",
+    "title": "PCTRM Survives First Falsification Attempt",
+    "registry_id": "HOWL-0-2026",
+    "series_path": "[HOWL-MATH-1-2026] \u2192 [HOWL-MATH-11-2026] \u2192 [HOWL-MATH-12-2026] \u2192 [HOWL-PHYS-50-2026] \u2192 [HOWL-PHYS-52-2026] \u2192 [HOWL-PHYS-53-2026] \u2192 [HOWL-PHYS-54-2026] \u2192 [HOWL-PHYS-58-2026] \u2192 [HOWL-PHYS-59-2026] \u2192 [HOWL-PHYS-60-2026] \u2192 [HOWL-PHYS-61-2026]",
+    "doi": "10.5281/zenodo.24912278",
+    "abstract": "This paper reports the outcome of the first quantitative falsification attempt against the Pulsed Cellular Topological Remainder Model (PCTRM), a substrate theory that derives quantum mechanics from solitons on a unit-adjacency graph. PCTRM predicts that each qubit can sustain at most floor(2\u03c0) = 6 bilateral entanglement channels simultaneously, from a per-channel cost E = 1/(2\u03c0) against a normalised remainder budget R = 1. An independent derivation using accepted mathematics and physics \u2014 the CKW monogamy inequality, the geometric minimum rotation \u03b2 = \u03c0/4 on the Bloch sphere S\u00b2, and discrete quantum exchange \u2014 produces the same ceiling: floor(1/sin\u00b2(\u03c0/8)) = floor(1/0.14645) = floor(6.828) = 6. The two derivations share no assumptions and use no common inputs. Five independently derived components from four papers across four domains converge on this integer. The computational verification uses VDR exact rational arithmetic (Q335 basis, 100-digit precision), applied to physics for the first time. The model survived. Twenty-five falsification targets are enumerated, five resolved, twenty remaining. PCTRM is the first sub-Standard-Model theory to survive a falsification attempt at the level of a specific integer confirmed by independent mathematics.",
+    "dependencies": [
+        "[HOWL-MATH-1-2026]",
+        "[HOWL-MATH-11-2026]",
+        "[HOWL-MATH-12-2026]",
+        "[HOWL-MATH-8-2026]",
+        "[HOWL-PHYS-50-2026]",
+        "[HOWL-PHYS-52-2026]",
+        "[HOWL-PHYS-53-2026]",
+        "[HOWL-PHYS-54-2026]",
+        "[HOWL-PHYS-58-2026]",
+        "[HOWL-PHYS-59-2026]",
+        "[HOWL-PHYS-60-2026]",
+        "[HOWL-PHYS-61-2026]"
+    ],
+    "raw_content_preview": "# PCTRM Survives First Falsification Attempt ## Cross-Derivation Convergence on the Entanglement Channel Ceiling  **Registry:** HOWL-PHYS-61-2026  **Series Path:**  [HOWL-MATH-1-2026] \u2192 [HOWL-MATH-11-..."
+}
