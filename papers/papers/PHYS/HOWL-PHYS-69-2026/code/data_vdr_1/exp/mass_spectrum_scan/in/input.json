@@ -1,0 +1,18 @@
+{
+  "data": {},
+  "import": {
+    "pi_num": {"exp": "codata", "type": "in", "name": "pi_num"},
+    "k81_extracted": {"exp": "codata", "type": "in", "name": "k81_extracted"},
+    "k83_extracted": {"exp": "codata", "type": "in", "name": "k83_extracted"},
+    "ceiling": {"exp": "codata", "type": "in", "name": "ceiling"},
+    "e_channel": {"exp": "codata", "type": "in", "name": "e_channel_num"},
+    "r_budget": {"exp": "codata", "type": "in", "name": "r_budget"},
+    "beta": {"exp": "codata", "type": "in", "name": "beta"},
+    "mass_electron": {"exp": "codata", "type": "in", "name": "mass_electron"},
+    "mass_muon": {"exp": "codata", "type": "in", "name": "mass_muon"},
+    "mass_tau": {"exp": "codata", "type": "in", "name": "mass_tau"},
+    "mass_up": {"exp": "codata", "type": "in", "name": "mass_up"},
+    "mass_charm": {"exp": "codata", "type": "in", "name": "mass_charm"},
+    "mass_top": {"exp": "codata", "type": "in", "name": "mass_top"}
+  }
+}

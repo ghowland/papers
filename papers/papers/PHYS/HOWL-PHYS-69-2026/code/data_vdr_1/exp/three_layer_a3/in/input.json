@@ -1,0 +1,18 @@
+{
+  "data": {},
+  "import": {
+    "a3_rational": {"exp": "codata", "type": "in", "name": "a3_rational"},
+    "a3_pi2_coeff": {"exp": "codata", "type": "in", "name": "a3_pi2_coeff"},
+    "a3_pi2ln2_coeff": {"exp": "codata", "type": "in", "name": "a3_pi2ln2_coeff"},
+    "a3_pi4_coeff": {"exp": "codata", "type": "in", "name": "a3_pi4_coeff"},
+    "a3_z3_coeff": {"exp": "codata", "type": "in", "name": "a3_z3_coeff"},
+    "a3_z5_coeff": {"exp": "codata", "type": "in", "name": "a3_z5_coeff"},
+    "a3_pi2z3_coeff": {"exp": "codata", "type": "in", "name": "a3_pi2z3_coeff"},
+    "a3_li4_coeff": {"exp": "codata", "type": "in", "name": "a3_li4_coeff"},
+    "pi_squared": {"exp": "codata", "type": "in", "name": "pi_squared"},
+    "pi_fourth": {"exp": "codata", "type": "in", "name": "pi_fourth"},
+    "ln2": {"exp": "codata", "type": "in", "name": "ln2"},
+    "zeta3": {"exp": "codata", "type": "in", "name": "zeta3"},
+    "zeta5": {"exp": "codata", "type": "in", "name": "zeta5"}
+  }
+}

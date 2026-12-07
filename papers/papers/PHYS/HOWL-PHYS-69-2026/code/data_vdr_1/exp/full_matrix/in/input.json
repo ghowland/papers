@@ -1,0 +1,17 @@
+{
+  "data": {},
+  "import": {
+    "ceiling": {"exp": "codata", "type": "in", "name": "ceiling"},
+    "e_channel": {"exp": "codata", "type": "in", "name": "e_channel_num"},
+    "r_budget": {"exp": "codata", "type": "in", "name": "r_budget"},
+    "beta_squared": {"exp": "codata", "type": "in", "name": "beta_squared"},
+    "beta": {"exp": "codata", "type": "in", "name": "beta"},
+    "bandgap_si": {"exp": "codata", "type": "in", "name": "bandgap_si"},
+    "bandgap_ge": {"exp": "codata", "type": "in", "name": "bandgap_ge"},
+    "bandgap_gaas": {"exp": "codata", "type": "in", "name": "bandgap_gaas"},
+    "bandgap_gan": {"exp": "codata", "type": "in", "name": "bandgap_gan"},
+    "bandgap_sic4h": {"exp": "codata", "type": "in", "name": "bandgap_sic4h"},
+    "bandgap_diamond": {"exp": "codata", "type": "in", "name": "bandgap_diamond"},
+    "bandgap_inp": {"exp": "codata", "type": "in", "name": "bandgap_inp"}
+  }
+}

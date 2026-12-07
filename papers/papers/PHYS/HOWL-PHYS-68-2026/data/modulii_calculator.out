@@ -1,0 +1,211 @@
+==========================================================================================
+  PCTRM PER-HIERARCHY-BOUNDARY MODULI CALCULATOR
+  Activation energies, effective masses, bandgaps from channel budget
+  All VDR exact arithmetic — zero floats until export
+==========================================================================================
+
+  ── SECTION 1: BOUNDARY MODULI k(dopant, host) ──
+
+  k = surplus(dopant) / surplus(host)
+  k < 1: dopant tighter than host (donor in Si)
+  k > 1: dopant looser than host (acceptor in Si)
+  k = 1: isoelectronic (neutral)
+
+  Dopant_e   Host_e   S_dop        S_host       k            |1-k|        Type
+  ──────────────────────────────────────────────────────────────────────────────
+  0          4        1            0.164436     6.081373     5.081373     ACCEPTOR
+  1          4        0.522535     0.164436     3.177731     2.177731     ACCEPTOR
+  2          4        0.442957     0.164436     2.693791     1.693791     ACCEPTOR
+  3          4        0.310328     0.164436     1.887223     0.887223     ACCEPTOR
+  4          4        0.164436     0.164436     1            0            NEUTRAL
+  5          4        0.013239     0.164436     0.080513     0.919486     DONOR
+  6          4        -0.140610    0.164436     THERMAL      —            DEEP (at ceiling)
+  7          4        -0.136821    0.164436     THERMAL      —            DEEP (at ceiling)
+  8          4        -0.133978    0.164436     THERMAL      —            DEEP (at ceiling)
+
+  ── SECTION 2: PREDICTED ACTIVATION ENERGIES IN Si ──
+
+  E_a = E_gap × |1 - k| × β² / N_host
+  E_gap(Si) = 1120 meV
+  β² = 0.616850
+  N_host = 4
+
+  Elem   out_e  Type       k          |1-k|      E_a pred   E_a meas   Miss %
+  ──────────────────────────────────────────────────────────────────────────────
+  P      5      donor      0.0805     0.9194     158.8      45         252.9
+  As     5      donor      0.0805     0.9194     158.8      54         194.0
+  Sb     5      donor      0.0805     0.9194     158.8      43         269.3
+  Bi     5      donor      0.0805     0.9194     158.8      69         130.1
+  B      3      acceptor   1.8872     0.8872     153.2      45         240.5
+  Al     3      acceptor   1.8872     0.8872     153.2      67         128.7
+  Ga     3      acceptor   1.8872     0.8872     153.2      72         112.8
+  In     3      acceptor   1.8872     0.8872     153.2      155        -1.1
+  N      5      donor      0.0805     0.9194     158.8      17         834.1
+  Se     6      donor      THERMAL    —          345.4      250        —
+
+  ── SECTION 3: Δe = ±1 ACTIVATION ENERGIES ACROSS HOSTS ──
+
+  Comparing predicted E_a for the shallowest dopants (Δe = ±1)
+  across all standard hosts.
+
+  Host       E_gap    Donor(5)     Acceptor(3)  k_don      k_acc     
+  ────────────────────────────────────────────────────────────────
+  Si         1120     158.8        153.2        0.0805     1.8872    
+  Ge         660      93.5         90.3         0.0805     1.8872    
+  GaAs       1424     201.9        194.8        0.0805     1.8872    
+  GaN        3400     482.1        465.1        0.0805     1.8872    
+  SiC_4H     3260     462.2        446.0        0.0805     1.8872    
+  Diamond    5470     775.6        748.4        0.0805     1.8872    
+  InP        1344     190.5        183.8        0.0805     1.8872    
+
+  ── SECTION 4: BANDGAP FROM CHANNEL BUDGET ──
+
+  E_gap = |surplus(N) - surplus(N+1)| × 2 × Rydberg × 1000
+  2 × Rydberg = 27.211380 eV (Hartree energy)
+
+  Host_e   S(N)         S(N+1)       ΔS           E_gap pred   Example    E_gap meas   Miss %
+  ──────────────────────────────────────────────────────────────────────────────────────
+  4        0.164436     0.013239     0.151197     4114.2       Si         1120         267.3
+  4        0.164436     0.013239     0.151197     4114.2       Ge         660          523.3
+  4        0.164436     0.013239     0.151197     4114.2       Diamond    5470         -24.7
+  4        0.164436     0.013239     0.151197     4114.2       GaAs       1424         188.9
+
+  Note: The channel budget bandgap uses a single formula for
+  all hosts with outer_e = 4. It cannot distinguish Si from Ge
+  from Diamond because all three have identical channel budgets.
+  The measured bandgaps differ by 8× (Ge 660 vs Diamond 5470).
+  The difference comes from atomic properties outside the
+  outer-shell channel model: bond strength, lattice constant,
+  effective nuclear charge. The channel budget sets the SCALE
+  of the gap (order of magnitude). The host-specific physics
+  sets the MAGNITUDE within that scale.
+
+  ── SECTION 5: EFFECTIVE MASS RATIOS ──
+
+  m*/m_e = 1 / (k × N_host × β)
+
+  Elem   out_e  k          m*/m_e pred    Si band m*/m_e   Notes
+  ──────────────────────────────────────────────────────────────────────
+  P      5      0.0805     3.9534         1.080            donor
+  As     5      0.0805     3.9534         1.080            donor
+  Sb     5      0.0805     3.9534         1.080            donor
+  Bi     5      0.0805     3.9534         —                donor
+  B      3      1.8872     0.1686         0.537            acceptor
+  Al     3      1.8872     0.1686         0.537            acceptor
+  Ga     3      1.8872     0.1686         —                acceptor
+  In     3      1.8872     0.1686         —                acceptor
+
+  ── SECTION 6: KOIDE K FOR MASS TRIPLETS ──
+
+  K = (m₁+m₂+m₃) / (√m₁+√m₂+√m₃)²
+  Lepton prediction: K = 2/3 = 0.666...
+
+  Triplet                        K              K - 2/3        Match 2/3?
+  ────────────────────────────────────────────────────────────────────────
+  Leptons (e,μ,τ)                0.666660       -0.000006      YES
+  Up quarks (u,c,t)              0.848837       0.182170       no
+  Down quarks (d,s,b)            0.731427       0.064760       no
+  Weak bosons (W,Z,H)            0.336352       -0.330313      no
+  Light hadrons (p,n,π±)         0.377561       -0.289104      no
+
+  ── SECTION 7: MASS RATIOS FROM BOUNDARY MODULI ──
+
+  If remainder = inertia, the mass ratio between two
+  particles should relate to the ratio of their
+  boundary moduli at the relevant hierarchy levels.
+
+  Lepton mass ratios (measured):
+    m_μ/m_e  = 206.7682
+    m_τ/m_e  = 3477.2282
+    m_τ/m_μ  = 16.8170
+
+  Surplus ratios between adjacent classes:
+    surplus(1)/surplus(2) = 1.1796
+    surplus(2)/surplus(3) = 1.4273
+    surplus(3)/surplus(4) = 1.8872
+    surplus(4)/surplus(5) = 12.4202
+    surplus(5)/surplus(6) = THERMAL boundary
+
+  (m_μ/m_e)² = 42753.12
+
+  Exploratory: surplus ratio products vs mass ratios:
+    s(1)/s(2) × s(2)/s(3) = s(1)/s(3) = 1.6838
+    s(1)/s(4) = 3.1777
+    s(1)/s(5) = 39.4683
+    s(2)/s(5) = 33.4576
+    m_μ/m_e = 206.7682
+    m_τ/m_e = 3477.2282
+
+  None of the simple surplus ratios match the lepton mass
+  ratios directly. The mass spectrum requires the full
+  per-hierarchy-boundary moduli specification (the toroidal
+  sector moduli k₈₁, k₈₃, etc.) which are not yet derived.
+  The surplus ratios give the SCALE ordering but not the
+  MAGNITUDES.
+
+  ── SECTION 8: DUAL-GEOMETRY DECOMPOSITION ──
+
+  Every PCTRM quantity decomposes into:
+    Spherical modulus: scales as β² (angular conversions)
+    Number-theoretic remainder: ζ values, rationals
+    Toroidal remainder: K(k), E(k) at topology-specific moduli
+
+  Fine-structure constant decomposition:
+    1/α_tree  = 3/sin⁴(π/8) = 139.882
+    1/α_CODATA = 137.035
+    K fraction = -2.0770%
+    D fraction = 102.0770%
+
+  β² = (π/4)² = 0.616850
+  β⁴ = (π/4)⁴ = 0.380504
+
+  sin⁴(π/8) = 0.021446
+  3/sin⁴(π/8) = 139.882250
+  sin²(π/8) = 0.146446
+
+  48/49 correction:
+    1/α_tree × 48/49 = 137.027
+    1/α_CODATA       = 137.035
+    Miss: -0.0061%
+    7 = ceiling + 1 = 7
+    48 = 7² - 1 = 48
+    49 = 7²     = 49
+    Status: PENDING — no derivation of 48/49 from DAG
+
+  ── SECTION 9: SUMMARY ──
+
+  The boundary modulus k = surplus(dopant)/surplus(host)
+  correctly orders dopants by depth (shallow → deep).
+  The activation energy formula E_a = E_gap × |1-k| × β²/N
+  produces the correct order of magnitude for Si dopants
+  when the host bandgap is taken as input.
+
+  WHAT IS DERIVED:
+    - Donor/acceptor classification (from Δe)
+    - Depth ordering (from |1-k|)
+    - SURPLUS/THERMAL regime (from surplus sign)
+    - N→O boundary (outer_e 5→6)
+    - Activation energy scale (from E_gap × |1-k| × β²/N)
+
+  WHAT IS NOT YET DERIVED:
+    - Bandgap from first principles (requires atomic-scale
+      moduli: bond length, effective nuclear charge)
+    - Exact activation energies (requires host-specific
+      correction beyond the universal |1-k| formula)
+    - Mass spectrum (requires toroidal sector moduli)
+    - Lepton mass ratios (requires hierarchy-boundary k)
+    - Effective masses (requires band curvature from
+      channel propagation, not yet computed)
+
+  BLOCKING ITEMS:
+    1. Per-hierarchy-boundary moduli k at each level
+       (electron, muon, tau, quarks, bosons)
+    2. Toroidal sector moduli (k₈₁, k₈₃ from QED 4-loop)
+    3. SI bridge: ℏ, e, k_B from substrate
+    4. Bond-length / lattice constant from channel geometry
+
+==========================================================================================
+  All computation VDR exact arithmetic. Zero floats.
+  Boundary moduli, activation energies, Koide K, mass ratios
+  computed from channel budget + β = π/4.
+==========================================================================================
