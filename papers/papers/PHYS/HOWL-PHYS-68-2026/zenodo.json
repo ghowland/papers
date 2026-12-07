@@ -1,0 +1,70 @@
+{
+  "title": "Observer-Dependent Dimensionality from Gauge Structure in PCTRM",
+  "upload_type": "publication",
+  "publication_type": "article",
+  "description": "The PCTRM previously took the observed three-dimensional spatial structure as an input ([@HOWL-PHYS-63-2026]). This paper removes that input. The DAG substrate has no intrinsic dimension. The perceived spatial dimension is a property of the observer, not the substrate. An observer built from matter carrying gauge index N_max resolves C(D,2) = N_max independent rotation planes, requiring exactly D spatial dimensions. The channel ceiling = 6 from CKW + \u03b2 = \u03c0/4 produces the unique partition {3,2,1} into three distinct positive integers, where the assignment of indices to structural aspects follows spatial-extension ordering. N_max = 3 gives D = 3 as the unique integer solution, proven by exhaustion over D \u2208 {1,2,3,4}. The derivation produces additional structural results: a correlation between non-triangular gauge index and parity violation, confinement as channel-closure when the gauge boson's resolution matches the observer's dimension, the Higgs mechanism as dimensional transfer, and chirality defined in the electron's fractional dimensional excess \u0394 = (\u221a17\u22123)/2 over the photon. Two VDR batteries (45 tests, 100% pass) support the derivation. The input count of PCTRM drops to zero.",
+  "version": "1.0",
+  "publication_date": "2026-04",
+  "access_right": "open",
+  "license": "CC0-1.0",
+  "keywords": [
+    "HOWL framework",
+    "howland archive",
+    "0"
+  ],
+  "notes": "HOWL ARCHIVE PAPER - Registry ID: HOWL-0-2026.\n\nDependencies: HOWL Foundation Only.\n\n",
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/ghowland/papers/tree/main/papers/papers/papers/PHYS/HOWL-PHYS-67-2026",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Howland, Geoffrey",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0009-7752-341X"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Howland, Geoffrey",
+      "type": "ContactPerson",
+      "affiliation": "Independent Researcher"
+    },
+    {
+      "name": "Claude Opus 4.6",
+      "type": "Researcher",
+      "affiliation": "Anthropic PBC"
+    }
+  ],
+  "communities": [
+    {
+      "identifier": "zenodo"
+    },
+    {
+      "identifier": "howland-archive"
+    }
+  ],
+  "subjects": [
+    {
+      "term": "Computer Science",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh89003285",
+      "scheme": "url"
+    },
+    {
+      "term": "Information Theory",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh85066288",
+      "scheme": "url"
+    },
+    {
+      "term": "Philosophy of Science",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh85101258",
+      "scheme": "url"
+    }
+  ],
+  "language": "eng",
+  "method": "Dependencies: HOWL Foundation Only.\n\n"
+}
