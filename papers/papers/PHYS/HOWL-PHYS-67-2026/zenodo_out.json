@@ -85,6 +85,15 @@
     "badge": "https://zenodo.org/badge/doi/.svg",
     "files": "https://zenodo.org/api/deposit/depositions/24928219/files",
     "bucket": "https://zenodo.org/api/files/192fbf7e-7b1b-4ee3-b952-770aa7afd8df",
+    "thumb250": "https://zenodo.org/record/24928219/thumb250",
+    "thumbs": {
+      "10": "https://zenodo.org/record/24928219/thumb10",
+      "50": "https://zenodo.org/record/24928219/thumb50",
+      "100": "https://zenodo.org/record/24928219/thumb100",
+      "250": "https://zenodo.org/record/24928219/thumb250",
+      "750": "https://zenodo.org/record/24928219/thumb750",
+      "1200": "https://zenodo.org/record/24928219/thumb1200"
+    },
     "latest_draft": "https://zenodo.org/api/deposit/depositions/24928219",
     "latest_draft_html": "https://zenodo.org/deposit/24928219",
     "publish": "https://zenodo.org/api/deposit/depositions/24928219/actions/publish",
@@ -94,7 +103,28 @@
   },
   "record_id": 24928219,
   "owner": 1539729,
-  "files": [],
+  "files": [
+    {
+      "id": "fc754cce-aa61-4e4f-9a54-8bdb3441b600",
+      "filename": "!manuscript.pdf",
+      "filesize": 76336,
+      "checksum": "2952fa6c566e2935349d842eff511e11",
+      "links": {
+        "self": "https://zenodo.org/api/deposit/depositions/24928219/files/fc754cce-aa61-4e4f-9a54-8bdb3441b600",
+        "download": "https://zenodo.org/api/records/24928219/draft/files/!manuscript.pdf/content"
+      }
+    },
+    {
+      "id": "d78b476b-5e71-4eeb-97c5-9bab1c894cf8",
+      "filename": "HOWL-PHYS-67-2026.zip",
+      "filesize": 179112,
+      "checksum": "79eda4ab56a9a3619e525f8d157829e6",
+      "links": {
+        "self": "https://zenodo.org/api/deposit/depositions/24928219/files/d78b476b-5e71-4eeb-97c5-9bab1c894cf8",
+        "download": "https://zenodo.org/api/records/24928219/draft/files/HOWL-PHYS-67-2026.zip/content"
+      }
+    }
+  ],
   "state": "unsubmitted",
   "submitted": false
 }

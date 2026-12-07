@@ -57,13 +57,17 @@ VDR verification: dimension_from_gauge_battery.py Tests 1.1, 1.2. sin²(π/8) = 
 
 VDR verification: dimension_from_gauge_battery.py Tests 2.1, 2.2. Exhaustive enumeration over all subsets of {1,...,6}.
 
-**3.2 — Why three parts.** The DAG hierarchy has three structural aspects:
+**3.2 — Why three parts.** The selection principle: each part of the partition corresponds to a structural feature of the DAG's directed graph (nodes, edges, sibling sets) that defines a distinct class of interaction requiring its own gauge group. The features must be properties of the graph itself, not of what occupies it. Soliton properties such as spin (propagation behaviour), charge (channel throughput), and mass (remainder drain rate) are properties of patterns in the graph, not of the graph's structure. They do not define spatial dimensions because they do not define independent rotation planes in the direction space. Only the geometric structure of the DAG's parent-child-sibling relationships defines rotation planes.
 
-- **The edge itself:** one topological feature connecting parent and child → smallest index.
-- **The soliton's orientation relative to the edge:** two states (up/down the hierarchy) → middle index.
-- **The sibling structure:** cells sharing the same parent occupy the most spatially-extended relationship, involving the full lateral adjacency at that hierarchy level → largest index.
+A DAG with unique parents has exactly three structural features:
 
-Three structural aspects → three gauge groups → three-part partition required.
+- **The edge itself:** one topological feature connecting parent and child. A single connection. → smallest index.
+- **The soliton's orientation relative to the edge:** two states (up/down the hierarchy). The directed edge admits two orientations for a soliton traversing it. → middle index.
+- **The sibling structure:** cells sharing the same parent occupy lateral adjacency at that hierarchy level. This is the most spatially-extended feature — siblings span the full lateral extent of the parent's region. → largest index.
+
+No fourth structural feature of a DAG with unique parents exists that is not reducible to one of these three. The edge, orientation, and sibling set exhaust the graph-structural features. This is a property of directed acyclic graphs with unique-parent hierarchy, not a choice made to match the partition.
+
+Three structural features → three gauge groups → three-part partition required.
 
 **3.3 — Assignment by spatial-extension ordering.** The partition {3,2,1} assigns indices by how spatially extended each structural aspect is. The sibling relationship is the most spatially extended (lateral adjacency across the full hierarchy level) → receives the largest index, N = 3. The parent-child orientation is directional but local (two states of a single edge) → receives the middle index, N = 2. The edge meeting point is a single topological feature → receives the smallest index, N = 1.
 
@@ -137,7 +141,9 @@ VDR verification: dimension_from_gauge_battery.py Test 6.1, dimension_stability_
 
 ## Section 7 — The Photon at D = 2
 
-Photon gauge content: U(1), N_max = 1. C(D,2) = 1 → D = 2. The photon resolves two transverse spatial dimensions. Electromagnetic radiation has two polarisation states because the photon provides one rotation plane (C(2,2) = 1), which defines two perpendicular axes. The propagation direction (v_lat = 1) is not a resolved spatial dimension — it is the direction the photon moves through the DAG.
+Photon gauge content: U(1), N_max = 1. C(D,2) = 1 → D = 2. The photon resolves two transverse spatial dimensions. Electromagnetic radiation has two polarisation states because the photon provides one rotation plane (C(2,2) = 1), which defines two perpendicular axes.
+
+The propagation direction is not counted as a resolved rotation plane. The substrate argument: a rotation plane requires two axes that the observer can distinguish as a stationary spatial frame. The propagation direction is consumed by the soliton's motion — the photon advances one cell per tick along this direction. It is the direction of advance, not a direction available for spatial resolution. In the DAG, the direction vector is used for position update (step 6 of the per-tick sequence), not for resolving the spatial structure at the current cell. Rotation planes are properties of the spatial structure at a cell; the propagation direction is a property of the transition between cells. These are distinct substrate operations.
 
 VDR verification: dimension_from_gauge_battery.py Tests 3.3, 5.3, 6.2.
 
@@ -163,7 +169,7 @@ VDR verification: dimension_from_gauge_battery.py Tests 3.2, 10.1, 10.2.
 
 This is a correlation, not a derived causal mechanism. The SM explanation for parity violation is the chiral coupling structure: only left-handed fermions couple to SU(2). The PCTRM observation is that the parity-violating gauge group is structurally distinguished from the parity-conserving ones by being the only one whose index does not correspond to an integer spatial dimension. Whether the non-triangular index is the structural cause of chiral coupling, or whether both are consequences of a deeper substrate property, is an open question.
 
-Prediction: in any extension of the SM, a gauge group with a non-triangular index will violate parity. In the SM, the prediction is confirmed: only N = 2 is non-triangular, and only SU(2) violates parity.
+Within the SM, the correlation is confirmed: N = 2 is the only non-triangular index, and SU(2) is the only parity-violating gauge group. This is a consistency check, not a prediction for SM extensions. The ceiling is saturated at 6, so no new gauge group can be added ([@HOWL-PHYS-63-2026]). The prediction is therefore not testable by discovering new forces — it is testable by confirming that the correlation holds within the existing SM structure, which it does.
 
 VDR verification: dimension_stability_gauge_battery.py Tests 7.1, 7.2.
 
@@ -199,7 +205,7 @@ The confinement criterion in PCTRM: a gauge boson is confined when (a) its chann
 
 ## Section 12 — Stability and Non-Integer Dimension
 
-**12.1 — Classification.** All weakly-decaying fundamental particles (muon, tau, W, Z) have N_max = 2 and non-integer D ≈ 2.56. The Higgs also decays but is spin-0 with N_max = 0 (see note in Section 6). Among spin-1/2 and spin-1 particles, every unstable fundamental has non-integer D. Every stable or confined particle has integer D.
+**12.1 — Classification.** All weakly-decaying fundamental particles (muon, tau, W, Z) have N_max = 2 and non-integer D ≈ 2.56. The Higgs also decays but is spin-0 with N_max = 0 (see note in Section 6). Among spin-1/2 and spin-1 particles, every unstable fundamental has non-integer D. Every stable or confined particle either has integer D (quarks, gluons at D = 3; photon at D = 2) or is the lightest state in its channel (electron, neutrinos at D ≈ 2.56, stabilised by charge/lepton number conservation).
 
 **12.2 — Necessary but not sufficient.** The electron and neutrinos have non-integer D ≈ 2.56 but are stable. They are the lightest states in their respective channels (conservation of electric charge for the electron, conservation of lepton number for neutrinos). Non-integer D particles that CAN decay DO decay. Those that cannot are stabilised by conservation laws, not by their dimension.
 
@@ -272,7 +278,7 @@ VDR verification: dimension_from_gauge_battery.py Tests 9.1, 9.2.
 
 - A fourth independent spatial direction is physically observed (not a mathematical construction, but a measurable spatial degree of freedom).
 - A free colour-octet state is observed (free gluon, unconfined colour). Falsifies the dimensional-match confinement criterion.
-- A third (longitudinal) polarisation is observed for real photons. Falsifies photon D = 2.
+- A longitudinal polarisation for real photons would falsify both PCTRM and the SM equally (both predict 2 transverse polarisations for massless spin-1). This is a shared prediction, not PCTRM-specific. A PCTRM-specific test of D_photon = 2 is the structural argument that the number of polarisations equals the number of axes in C(D,2) = 1 → D = 2 — if a mechanism were found that gives a massless spin-1 boson 3 polarisations without contradicting SR, PCTRM would be specifically falsified while a modified SM might accommodate it.
 - A gauge group with non-triangular index is found to conserve parity in a future extension of the SM. Falsifies the parity-dimension correlation.
 
 **17.2 — Strong tests.**
@@ -357,6 +363,10 @@ The input count of PCTRM drops to zero. 45 VDR tests across two batteries confir
     Section 8        dimension_from_gauge             3.2, 10.1, 10.2
     Section 9        dimension_stability_gauge        7.1, 7.2
     Section 10       dimension_stability_gauge        3.1, 3.2, 3.3
+                     (Tests compute D_obs − D_particle; Section 10 uses
+                     these values as a structural observation about
+                     resolution vs propagation, not as the dropped
+                     gauge-d.o.f. formula from earlier drafts)
     Section 11       (structural argument)            —
     Section 12       dimension_stability_gauge        2.1-2.3
     Section 13       (structural argument)            —
