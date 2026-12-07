@@ -1,0 +1,70 @@
+{
+  "title": "The Planck Cell-Tick Remainder Model",
+  "upload_type": "publication",
+  "publication_type": "article",
+  "description": "The Planck Cell-Tick Remainder Model (PCTRM) is a sub-Standard-Model theory that derives SM observables from a discrete substrate: a Directed Acyclic Graph of Planck-scale cells with direction-conditional adjacency, updated by a universal tick. This paper is the complete specification of PCTRM as of December 2026. It defines every element of the model from substrate primitives through cosmological structure, states every derived result, catalogues every test battery, and lists every open problem. PCTRM does not extend the Standard Model. It derives the Standard Model from below.\n\nThe model operates from five substrate primitives (cells, ticks, direction-conditional adjacency, remainder, channels), one observed input (3D spatial dimension), and one proven constant (\u03b2 = \u03c0/4). From these it derives the SM gauge group structure SU(3) \u00d7 SU(2) \u00d7 U(1), tree-level coupling constants, the D/K separation of gravity into frozen geometry and tick dynamics, limits on quantum computation, cosmological density parameters, and proton stability. 146 VDR exact-arithmetic tests across five batteries yield a 96.1% pass rate on non-deliberate tests, with 17 tests pending. Each prediction is stated in a form that an experiment can confirm or refute. The full specification includes commitments not yet under test: the quiver, dual-geometry sectors, hierarchical coordinates, the mass mechanism, gravitational dynamics, QM derivation, and cosmological structure. The nearest-term experimental test is the thorium-229 sector splitting measurement (2028\u20132032).",
+  "version": "1.0",
+  "publication_date": "2026-04",
+  "access_right": "open",
+  "license": "CC0-1.0",
+  "keywords": [
+    "HOWL framework",
+    "howland archive",
+    "0"
+  ],
+  "notes": "HOWL ARCHIVE PAPER - Registry ID: HOWL-0-2026.\n\nDependencies: HOWL Foundation Only.\n\n",
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/ghowland/papers/tree/main/papers/papers/papers/PHYS/HOWL-PHYS-66-2026",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Howland, Geoffrey",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0009-7752-341X"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Howland, Geoffrey",
+      "type": "ContactPerson",
+      "affiliation": "Independent Researcher"
+    },
+    {
+      "name": "Claude Opus 4.6",
+      "type": "Researcher",
+      "affiliation": "Anthropic PBC"
+    }
+  ],
+  "communities": [
+    {
+      "identifier": "zenodo"
+    },
+    {
+      "identifier": "howland-archive"
+    }
+  ],
+  "subjects": [
+    {
+      "term": "Computer Science",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh89003285",
+      "scheme": "url"
+    },
+    {
+      "term": "Information Theory",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh85066288",
+      "scheme": "url"
+    },
+    {
+      "term": "Philosophy of Science",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh85101258",
+      "scheme": "url"
+    }
+  ],
+  "language": "eng",
+  "method": "Dependencies: HOWL Foundation Only.\n\n"
+}
