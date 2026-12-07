@@ -1,0 +1,130 @@
+{
+  "created": "2026-12-07T18:57:26.069054+00:00",
+  "modified": "2026-12-07T19:00:39.516370+00:00",
+  "id": 24949007,
+  "conceptrecid": "24949006",
+  "metadata": {
+    "title": "Toroidal Doping Classification",
+    "publication_date": "2026-04",
+    "description": "Paternal Operationalism: A Philosophy Born from Necessity\n\nThe Five Pillars and Their Distinction from Established Frameworks\n\nPaternal Operationalism emerged from forty-three years of operational practice under a singular constraint: the immediate responsibility to provide for dependent children. Unlike most philosophical frameworks that begin with abstract principles and derive applications to reality, this philosophy inverts the traditional approach\u2014it starts with concrete necessity and extracts principles from what actually works.\n\nThe foundational axiom is deceptively simple: \"I am a man with children to feed.\" This statement establishes a unique philosophical position between two extremes. Kings, who control everything and have others provide for them, can afford the luxury of detachment from outcomes. Slaves, who control nothing and cannot change their circumstances, must accept powerlessness. A man with children occupies the middle ground\u2014he controls some things but not everything, cannot afford detachment because his children's hunger is physically real, and cannot accept powerlessness because he possesses the capability to provide. This is the position where philosophy must demonstrate practical efficacy rather than theoretical elegance.\n\nPackage Contents:\n* `manuscript.md`: Paper\n* `README.md`: Overview\n\n**Status:** Architectural Blueprint for Independent Implementation",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Howland, Geoffrey",
+        "affiliation": "Independent Researcher",
+        "orcid": "0009-0009-7752-341X"
+      }
+    ],
+    "contributors": [
+      {
+        "name": "Howland, Geoffrey",
+        "affiliation": "Independent Researcher",
+        "type": "ContactPerson"
+      },
+      {
+        "name": "Claude Opus 4.6",
+        "affiliation": "Anthropic PBC",
+        "type": "Researcher"
+      }
+    ],
+    "keywords": [
+      "HOWL framework",
+      "howland archive",
+      "physics"
+    ],
+    "subjects": [
+      {
+        "term": "Computer Science",
+        "identifier": "https://id.loc.gov/authorities/subjects/sh89003285",
+        "scheme": "url"
+      },
+      {
+        "term": "Information Theory",
+        "identifier": "https://id.loc.gov/authorities/subjects/sh85066288",
+        "scheme": "url"
+      },
+      {
+        "term": "Philosophy of Science",
+        "identifier": "https://id.loc.gov/authorities/subjects/sh85101258",
+        "scheme": "url"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/ghowland/papers/tree/main/papers/papers/papers/PHYS/HOWL-PHYS-70-2026",
+        "relation": "isSupplementedBy",
+        "resource_type": "software",
+        "scheme": "url"
+      }
+    ],
+    "version": "1.0",
+    "language": "eng",
+    "license": "cc-zero",
+    "imprint_publisher": "Zenodo",
+    "communities": [
+      {
+        "identifier": "howland-archive"
+      },
+      {
+        "identifier": "zenodo"
+      }
+    ],
+    "notes": "HOWL ARCHIVE PAPER - Registry ID: HOWL-PHYS-70-2026.\n\nDependencies: HOWL Foundation Only.",
+    "method": "Dependencies: HOWL Foundation Only.",
+    "upload_type": "publication",
+    "publication_type": "article",
+    "prereserve_doi": {
+      "doi": "10.5281/zenodo.24949007",
+      "recid": 24949007
+    }
+  },
+  "title": "Toroidal Doping Classification",
+  "links": {
+    "self": "https://zenodo.org/api/deposit/depositions/24949007",
+    "html": "https://zenodo.org/deposit/24949007",
+    "badge": "https://zenodo.org/badge/doi/.svg",
+    "files": "https://zenodo.org/api/deposit/depositions/24949007/files",
+    "bucket": "https://zenodo.org/api/files/454dbb52-0dc2-403b-b65b-1c411e650878",
+    "thumb250": "https://zenodo.org/record/24949007/thumb250",
+    "thumbs": {
+      "10": "https://zenodo.org/record/24949007/thumb10",
+      "50": "https://zenodo.org/record/24949007/thumb50",
+      "100": "https://zenodo.org/record/24949007/thumb100",
+      "250": "https://zenodo.org/record/24949007/thumb250",
+      "750": "https://zenodo.org/record/24949007/thumb750",
+      "1200": "https://zenodo.org/record/24949007/thumb1200"
+    },
+    "latest_draft": "https://zenodo.org/api/deposit/depositions/24949007",
+    "latest_draft_html": "https://zenodo.org/deposit/24949007",
+    "publish": "https://zenodo.org/api/deposit/depositions/24949007/actions/publish",
+    "edit": "https://zenodo.org/api/deposit/depositions/24949007/actions/edit",
+    "discard": "https://zenodo.org/api/deposit/depositions/24949007/actions/discard",
+    "newversion": "https://zenodo.org/api/deposit/depositions/24949007/actions/newversion"
+  },
+  "record_id": 24949007,
+  "owner": 1539729,
+  "files": [
+    {
+      "id": "d9b58e80-68f7-4b29-a8c0-05df3fa9bfbd",
+      "filename": "HOWL-PHYS-70-2026.zip",
+      "filesize": 410302,
+      "checksum": "370bafde451928dd6cb80ede1ca30352",
+      "links": {
+        "self": "https://zenodo.org/api/deposit/depositions/24949007/files/d9b58e80-68f7-4b29-a8c0-05df3fa9bfbd",
+        "download": "https://zenodo.org/api/records/24949007/draft/files/HOWL-PHYS-70-2026.zip/content"
+      }
+    },
+    {
+      "id": "5c76ecb3-d41a-4bee-bcc9-8b2816cee2ef",
+      "filename": "!manuscript.pdf",
+      "filesize": 80888,
+      "checksum": "b5741f6a9a5d253556d2c570eff07b6d",
+      "links": {
+        "self": "https://zenodo.org/api/deposit/depositions/24949007/files/5c76ecb3-d41a-4bee-bcc9-8b2816cee2ef",
+        "download": "https://zenodo.org/api/records/24949007/draft/files/!manuscript.pdf/content"
+      }
+    }
+  ],
+  "state": "unsubmitted",
+  "submitted": false
+}

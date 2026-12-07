@@ -1,4 +1,4 @@
-# The Modulus Superset
+# Toroidal Doping Classification
 
 **AI Usage Disclosure:** Only the top metadata, figures, MD to PDF conversion formatting, refs and final copyright sections were edited by the author. All paper content was LLM-generated using Anthropic's Claude Opus 4.6.
 
@@ -6,9 +6,7 @@
 
 ## Abstract
 
-This paper completes the modulus/remainder decomposition programme for the Planck Cell-Tick Remainder Model. Every PCTRM quantity decomposes into three layers: a spherical modulus from β = π/4, a number-theoretic remainder from ζ values and rationals, and a toroidal remainder from complete elliptic integrals K(k) and E(k) at topology-specific moduli. Twenty-one computational experiments using VDR exact arithmetic produce 1398 outputs that connect the channel budget framework to QED four-loop structure, semiconductor doping physics, and the SM mass spectrum through a single decomposition.
-
-The central new result is the toroidal activation energy correction. The spherical channel budget predicts activation energies for shallow dopants in Si that overshoot measured values by 130–270%. Multiplying by E(k₈₃)/K(k₈₃) = 0.256, where k₈₃ = 0.99713 is the QED topology-83 modulus extracted from the Laporta constants, reduces the miss to 5–16% for all tested dopants. The correction is a host property: a single modulus k_host = 0.995 found from P (donor) also works for B (acceptor) at 5.5% miss. No free parameters are introduced. The correction connects semiconductor activation energies to four-loop QED through the same toroidal geometry.
+The Planck Cell-Tick Remainder Model classifies all dopant-host pairs from five primitives, one proven constant (β = π/4), zero free parameters, and one observed input (the host bandgap). This paper tabulates the classification with toroidal-corrected activation energies for seven semiconductor hosts: Si, Ge, GaAs, GaN, 4H-SiC, diamond, and InP. Per-host toroidal moduli k_host are extracted by inverting E(k)/K(k) = E_a(measured)/E_a(spherical) using the shallowest standard dopant. The correction reduces activation energy miss from 130–3460% to 2–24% for acceptors in GaAs, InP, and 4H-SiC. The best new result is Al in 4H-SiC: spherical miss 346%, corrected miss 3.2%. Diamond B prefers the k₈₃ topology correction (miss 6.3%), falsifying the PHYS-69 prediction that all diamond dopants prefer k₈₁. Donor corrections in III-V compounds require a separate calibration from acceptor corrections. The depth threshold fix from PHYS-68 reclassifies outer_e=3 and outer_e=5 dopants from DEEP to ACCEPTOR and DONOR respectively. Six novel shallow dopant candidates are identified with corrected E_a < 100 meV in Ge, GaAs, and InP.
 
 ---
 
@@ -48,14 +46,14 @@ zenodo_package/
 If you use this work in a pedagogical or research context, please cite:
 
 ```bibtex
-@article{ HOWL-PHYS-69-2026,
-  title={ The Modulus Superset },
+@article{ HOWL-PHYS-70-2026,
+  title={ Toroidal Doping Classification },
   author={Howland, Geoffrey},
   journal={Zenodo},
   year={2026},
-  doi = {10.5281/zenodo.24947423},
-  url = {https://zenodo.org/record/24947423},
-  note={Howland Archive: HOWL-PHYS-69-2026. Prerequisites: None (foundation paper) }
+  doi = {10.5281/zenodo.24949007},
+  url = {https://zenodo.org/record/24949007},
+  note={Howland Archive: HOWL-PHYS-70-2026. Prerequisites: None (foundation paper) }
 }
 ```
 ---

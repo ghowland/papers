@@ -299,6 +299,7 @@
 | **[HOWL-PHYS-67-2026](papers/papers/PHYS/HOWL-PHYS-67-2026/manuscript.md)** | **Observer-Dependent Dimensionality from Gauge Structure in PCTRM** | Why 3D: the ceiling, the partition, and the colour filter. |
 | **[HOWL-PHYS-68-2026](papers/papers/PHYS/HOWL-PHYS-68-2026/manuscript.md)** | **Channel Budget Model for Semiconductor Doping Classification** | Per-Electron Surplus from the CKW Tangle Ceiling using PCTRM. |
 | **[HOWL-PHYS-69-2026](papers/papers/PHYS/HOWL-PHYS-69-2026/manuscript.md)** | **The Modulus Superset** | Spherical, Toroidal, and Hierarchy-Boundary Moduli from the Channel Budget. |
+| **[HOWL-PHYS-70-2026](papers/papers/PHYS/HOWL-PHYS-70-2026/manuscript.md)** | **Toroidal Doping Classification** | A Channel-Budget Tool for IC Engineers. |
 
 ---
 
