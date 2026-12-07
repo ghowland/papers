@@ -1,0 +1,16 @@
+{
+  "data": {
+    "bandgap": {"v": 5470, "d": 1, "r": 0},
+    "host_outer_e": {"v": 4, "d": 1, "r": 0},
+    "ea_b": {"v": 370, "d": 1, "r": 0},
+    "ea_p": {"v": 600, "d": 1, "r": 0},
+    "ea_n": {"v": 1700, "d": 1, "r": 0}
+  },
+  "import": {
+    "beta_squared": {"exp": "codata", "type": "in", "name": "beta_squared"},
+    "ceiling": {"exp": "codata", "type": "in", "name": "ceiling"},
+    "pi_num": {"exp": "codata", "type": "in", "name": "pi_num"},
+    "k81_extracted": {"exp": "codata", "type": "in", "name": "k81_extracted"},
+    "k83_extracted": {"exp": "codata", "type": "in", "name": "k83_extracted"}
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "data": {
+    "lattice_si": {"v": 5431, "d": 1000, "r": 0},
+    "lattice_ge": {"v": 5658, "d": 1000, "r": 0},
+    "lattice_gaas": {"v": 5653, "d": 1000, "r": 0},
+    "lattice_gan": {"v": 3189, "d": 1000, "r": 0},
+    "lattice_sic": {"v": 3073, "d": 1000, "r": 0},
+    "lattice_diamond": {"v": 3567, "d": 1000, "r": 0},
+    "lattice_inp": {"v": 5869, "d": 1000, "r": 0},
+    "k_host_si": {"v": 995, "d": 1000, "r": 0}
+  },
+  "import": {
+    "pi_num": {"exp": "codata", "type": "in", "name": "pi_num"},
+    "k_host_ge": {"exp": "ge_doping", "type": "out", "name": "k_host"},
+    "k_host_gaas": {"exp": "gaas_doping", "type": "out", "name": "k_host_ga"},
+    "k_host_gan": {"exp": "gan_doping", "type": "out", "name": "k_host_ga"},
+    "k_host_sic": {"exp": "sic_doping", "type": "out", "name": "k_host"},
+    "k_host_diamond": {"exp": "diamond_doping", "type": "out", "name": "k_host"},
+    "k_host_inp": {"exp": "inp_doping", "type": "out", "name": "k_host_in"}
+  }
+}

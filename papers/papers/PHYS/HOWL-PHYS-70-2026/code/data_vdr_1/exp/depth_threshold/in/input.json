@@ -1,0 +1,10 @@
+{
+  "data": {
+    "threshold_old": {"v": 82, "d": 1000, "r": 0},
+    "threshold_new_factor": {"v": 1, "d": 1, "r": 0}
+  },
+  "import": {
+    "beta_squared": {"exp": "codata", "type": "in", "name": "beta_squared"},
+    "ceiling": {"exp": "codata", "type": "in", "name": "ceiling"}
+  }
+}

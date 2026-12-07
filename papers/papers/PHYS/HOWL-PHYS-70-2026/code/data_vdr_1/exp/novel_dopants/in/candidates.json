@@ -1,0 +1,22 @@
+{
+  "data": {
+    "ea_threshold_shallow": {"v": 100, "d": 1, "r": 0}
+  },
+  "import": {
+    "beta_squared": {"exp": "codata", "type": "in", "name": "beta_squared"},
+    "ceiling": {"exp": "codata", "type": "in", "name": "ceiling"},
+    "pi_num": {"exp": "codata", "type": "in", "name": "pi_num"},
+    "bandgap_si": {"exp": "codata", "type": "in", "name": "bandgap_si"},
+    "bandgap_ge": {"exp": "codata", "type": "in", "name": "bandgap_ge"},
+    "bandgap_gaas": {"exp": "codata", "type": "in", "name": "bandgap_gaas"},
+    "bandgap_gan": {"exp": "codata", "type": "in", "name": "bandgap_gan"},
+    "bandgap_sic4h": {"exp": "codata", "type": "in", "name": "bandgap_sic4h"},
+    "bandgap_diamond": {"exp": "codata", "type": "in", "name": "bandgap_diamond"},
+    "bandgap_inp": {"exp": "codata", "type": "in", "name": "bandgap_inp"},
+    "k_host_ge": {"exp": "ge_doping", "type": "out", "name": "k_host"},
+    "k_host_gaas": {"exp": "gaas_doping", "type": "out", "name": "k_host_ga"},
+    "k_host_gan": {"exp": "gan_doping", "type": "out", "name": "k_host_ga"},
+    "k_host_sic": {"exp": "sic_doping", "type": "out", "name": "k_host"},
+    "k_host_inp": {"exp": "inp_doping", "type": "out", "name": "k_host_in"}
+  }
+}

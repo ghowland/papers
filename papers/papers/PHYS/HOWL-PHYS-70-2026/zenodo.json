@@ -1,0 +1,70 @@
+{
+  "title": "The Modulus Superset",
+  "upload_type": "publication",
+  "publication_type": "article",
+  "description": "This paper completes the modulus/remainder decomposition programme for the Planck Cell-Tick Remainder Model. Every PCTRM quantity decomposes into three layers: a spherical modulus from \u03b2 = \u03c0/4, a number-theoretic remainder from \u03b6 values and rationals, and a toroidal remainder from complete elliptic integrals K(k) and E(k) at topology-specific moduli. Twenty-one computational experiments using VDR exact arithmetic produce 1398 outputs that connect the channel budget framework to QED four-loop structure, semiconductor doping physics, and the SM mass spectrum through a single decomposition.\n\nThe central new result is the toroidal activation energy correction. The spherical channel budget predicts activation energies for shallow dopants in Si that overshoot measured values by 130\u2013270%. Multiplying by E(k\u2088\u2083)/K(k\u2088\u2083) = 0.256, where k\u2088\u2083 = 0.99713 is the QED topology-83 modulus extracted from the Laporta constants, reduces the miss to 5\u201316% for all tested dopants. The correction is a host property: a single modulus k_host = 0.995 found from P (donor) also works for B (acceptor) at 5.5% miss. No free parameters are introduced. The correction connects semiconductor activation energies to four-loop QED through the same toroidal geometry.",
+  "version": "1.0",
+  "publication_date": "2026-04",
+  "access_right": "open",
+  "license": "CC0-1.0",
+  "keywords": [
+    "HOWL framework",
+    "howland archive",
+    "physics"
+  ],
+  "notes": "HOWL ARCHIVE PAPER - Registry ID: HOWL-PHYS-69-2026.\n\nDependencies: HOWL Foundation Only.\n\n",
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/ghowland/papers/tree/main/papers/papers/papers/PHYS/HOWL-PHYS-69-2026",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Howland, Geoffrey",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0009-7752-341X"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Howland, Geoffrey",
+      "type": "ContactPerson",
+      "affiliation": "Independent Researcher"
+    },
+    {
+      "name": "Claude Opus 4.6",
+      "type": "Researcher",
+      "affiliation": "Anthropic PBC"
+    }
+  ],
+  "communities": [
+    {
+      "identifier": "zenodo"
+    },
+    {
+      "identifier": "howland-archive"
+    }
+  ],
+  "subjects": [
+    {
+      "term": "Computer Science",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh89003285",
+      "scheme": "url"
+    },
+    {
+      "term": "Information Theory",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh85066288",
+      "scheme": "url"
+    },
+    {
+      "term": "Philosophy of Science",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh85101258",
+      "scheme": "url"
+    }
+  ],
+  "language": "eng",
+  "method": "Dependencies: HOWL Foundation Only.\n\n"
+}

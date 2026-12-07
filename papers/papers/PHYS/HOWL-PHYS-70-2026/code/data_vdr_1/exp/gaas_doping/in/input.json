@@ -1,0 +1,17 @@
+{
+  "data": {
+    "bandgap": {"v": 1424, "d": 1, "r": 0},
+    "site_a_outer_e": {"v": 3, "d": 1, "r": 0},
+    "site_b_outer_e": {"v": 5, "d": 1, "r": 0},
+    "ea_si_ga": {"v": 58, "d": 10, "r": 0},
+    "ea_be_ga": {"v": 28, "d": 1, "r": 0},
+    "ea_zn_ga": {"v": 31, "d": 1, "r": 0},
+    "ea_mg_ga": {"v": 28, "d": 1, "r": 0},
+    "ea_c_as": {"v": 26, "d": 1, "r": 0}
+  },
+  "import": {
+    "beta_squared": {"exp": "codata", "type": "in", "name": "beta_squared"},
+    "ceiling": {"exp": "codata", "type": "in", "name": "ceiling"},
+    "pi_num": {"exp": "codata", "type": "in", "name": "pi_num"}
+  }
+}
