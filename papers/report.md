@@ -1,13 +1,13 @@
 # HOWL Papers Audit Report
 
-**Generated:** 2026-12-07 10:20:38 UTC
+**Generated:** 2026-12-07 10:44:55 UTC
 
 ## Summary
 
 - **Total Papers:** 251
-- **Valid:** 245
-- **Invalid:** 6
-- **Total Errors:** 8
+- **Valid:** 246
+- **Invalid:** 5
+- **Total Errors:** 7
 - **Total Warnings:** 559
 
 ## By Subject
@@ -33,8 +33,8 @@
 
 ## By Status
 
-- **Published (has DOI):** 245
-- **Draft (stub .zzz):** 6
+- **Published (has DOI):** 246
+- **Draft (stub .zzz):** 5
 
 ## Validation Issues
 
@@ -51,9 +51,6 @@
   - ❌ Missing Registry field in frontmatter
 
 **HOWL-PHYS-41-2026**
-  - ❌ Missing Registry field in frontmatter
-
-**HOWL-PHYS-67-2026**
   - ❌ Missing Registry field in frontmatter
 
 **HOWL-VDR-36-2026**

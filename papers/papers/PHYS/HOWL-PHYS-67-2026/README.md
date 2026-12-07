@@ -1,4 +1,4 @@
-# Electroweak D/K Conservation and the Frozen SU(2) Coupling
+# Observer-Dependent Dimensionality from Gauge Structure in PCTRM
 
 **AI Usage Disclosure:** Only the top metadata, figures, MD to PDF conversion formatting, refs and final copyright sections were edited by the author. All paper content was LLM-generated using Anthropic's Claude Opus 4.6.
 
@@ -6,9 +6,7 @@
 
 ## Abstract
 
-The Planck Cell-Tick Remainder Model (PCTRM) assigns tree-level values to the fine-structure constant (1/α_tree = 139.882) and the Weinberg angle (sin²θ_W = 0.22654) from frozen DAG channel-cost geometry. This paper shows that the K corrections required to reach measured values are mirror images at q² = 0: K(α_em) = +2.03% and K(sin²θ_W) = −2.07%, summing to −0.031%. The conserved quantity under radiative corrections is the SU(2) inverse coupling 1/α₂ = (1/α_em) × sin²θ_W, which changes by only 0.011% from tree to measurement — three orders of magnitude less than either component. The U(1) coupling absorbs 230 times more K correction than SU(2), consistent with the DAG structural hierarchy where SU(2) encodes the parent-child edge (most structural) and U(1) encodes the crossing point (least structural).
-
-The K sum is not conserved under renormalisation group flow. It varies by 32.4% across eight orders of magnitude in energy and crosses zero near 10 TeV, where QED and electroweak running produce equal and opposite deviations from tree values. Three VDR exact-arithmetic test batteries (62/64 PASS, 2 deliberate FAIL, 1 PENDING) establish D/K fractions across general relativity (89%/11%), GPS engineering (86.4%/13.6%), and the electroweak sector (98%/2% at q² = 0, 91.5%/8.5% at M_Z). The 48/49 correction to the tree-level fine-structure constant is constrained to be U(1)-specific, narrowing the search for a DAG derivation. The frozen SU(2) coupling, the 10 TeV zero crossing, and the K ordering by gauge structure are testable at future colliders (FCC-ee, FCC-hh).
+The PCTRM previously took the observed three-dimensional spatial structure as an input ([@HOWL-PHYS-63-2026]). This paper removes that input. The DAG substrate has no intrinsic dimension. The perceived spatial dimension is a property of the observer, not the substrate. An observer built from matter carrying gauge index N_max resolves C(D,2) = N_max independent rotation planes, requiring exactly D spatial dimensions. The channel ceiling = 6 from CKW + β = π/4 produces the unique partition {3,2,1} into three distinct positive integers, where the assignment of indices to structural aspects follows spatial-extension ordering. N_max = 3 gives D = 3 as the unique integer solution, proven by exhaustion over D ∈ {1,2,3,4}. The derivation produces additional structural results: a correlation between non-triangular gauge index and parity violation, confinement as channel-closure when the gauge boson's resolution matches the observer's dimension, the Higgs mechanism as dimensional transfer, and chirality defined in the electron's fractional dimensional excess Δ = (√17−3)/2 over the photon. Two VDR batteries (45 tests, 100% pass) support the derivation. The input count of PCTRM drops to zero.
 
 ---
 
@@ -49,12 +47,12 @@ If you use this work in a pedagogical or research context, please cite:
 
 ```bibtex
 @article{ HOWL-0-2026,
-  title={ Electroweak D/K Conservation and the Frozen SU(2) Coupling },
+  title={ Observer-Dependent Dimensionality from Gauge Structure in PCTRM },
   author={Howland, Geoffrey},
   journal={Zenodo},
   year={2026},
-  doi = {10.5281/zenodo.24924506},
-  url = {https://zenodo.org/record/24924506},
+  doi = {10.5281/zenodo.24928219},
+  url = {https://zenodo.org/record/24928219},
   note={Howland Archive: HOWL-0-2026. Prerequisites: None (foundation paper) }
 }
 ```
