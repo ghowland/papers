@@ -15,10 +15,6 @@
 
 ---
 
-I'll write this as a complete paper in chat. This is long — the full HOWL-PHYS-62-2026.
-
----
-
 ## Abstract
 
 The Planck Cell-Tick Remainder Model (PCTRM) is a sub-Standard-Model theory that derives quantum mechanics from solitons on a unit-adjacency directed acyclic graph (DAG) at Planck scale. The substrate computes one cell per tick. This rate is invariant because the next cell does not exist until computed. This paper applies the substrate speed invariant to eight observed superluminal phenomena and derives testable predictions for quantum tunnelling across the periodic table.

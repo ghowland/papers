@@ -291,6 +291,7 @@
 | **[HOWL-PHYS-59-2026](papers/papers/PHYS/HOWL-PHYS-59-2026/manuscript.md)** | **The Monogamy Ceiling: Entanglement Budget Limits on Quantum Computation Scale** | Coffman-Kundu-Wootters Applied to Shor's Algorithm, the Foundational Gap in Quantum Mechanics, and PCTRM Remainder-Budget Derivation of the Entanglement Ceiling. |
 | **[HOWL-PHYS-60-2026](papers/papers/PHYS/HOWL-PHYS-60-2026/manuscript.md)** | **The Channel Budget: Entanglement Limits from Discrete Quantum Exchange** | Bilateral Channel Maximums Across the Standard Model, the PCTRM Remainder-Budget Derivation, and Computational Proof via VDR Exact Arithmetic. |
 | **[HOWL-PHYS-61-2026](papers/papers/PHYS/HOWL-PHYS-61-2026/manuscript.md)** | **Planck Cell-Tick Remainder Model (PCTRM) Survives First Falsification Attempt** | Cross-Derivation Convergence on the Entanglement Channel Ceiling. |
+| **[HOWL-PHYS-62-2026](papers/papers/PHYS/HOWL-PHYS-62-2026/manuscript.md)** | **Superluminal Phenomena and Tunnelling Predictions from the Planck Cell-Tick Remainder Model** | Exact Computation via VDR Arithmetic, Experimental Verification, and Pre-Registered Predictions Across the Periodic Table. |
 
 ---
 
