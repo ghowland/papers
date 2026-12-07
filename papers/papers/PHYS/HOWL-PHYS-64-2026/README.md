@@ -1,4 +1,4 @@
-# Gauge Group Derivation from DAG Parent-Child Geometry in PCTRM
+# Two Filters on Quantum Computation: The Channel Ceiling and the Sub-Quantum Floor
 
 **AI Usage Disclosure:** Only the top metadata, figures, MD to PDF conversion formatting, refs and final copyright sections were edited by the author. All paper content was LLM-generated using Anthropic's Claude Opus 4.6.
 
@@ -6,13 +6,21 @@
 
 ## Abstract
 
-The Standard Model postulates the gauge group SU(3) × SU(2) × U(1) with fundamental representation dimensions 3, 2, 1. These numbers are inputs to the theory. The SM does not explain why these three groups, why these dimensions, or why no fourth group exists.
+This paper identifies two independent filters that determine which quantum algorithms can execute on physical hardware and which cannot. Both filters derive from a single geometric fact: qubit states live on the two-sphere S², and the minimum distinguishable rotation on S² is β = π/4, the proven L1/L2 metric conversion factor on circular geometry.
 
-This paper derives the gauge indices 3, 2, 1 from the Planck Cell-Tick Remainder Model (PCTRM) parent-child hierarchy, given the observed input of three spatial dimensions. The derivation proceeds through four independent paths: DAG attachment geometry at three scales, quantum tunnelling coefficients, Cabibbo Doublet quantum numbers, and channel ceiling saturation. All four paths produce the same triple (3, 2, 1). The gauge index sum 3 + 2 + 1 = 6 equals the entanglement channel ceiling derived independently from quantum error correction (PHYS-53/54), explaining why no fourth gauge group exists.
+**Filter 1 (Channel Ceiling).** Each qubit can sustain at most 6 simultaneous bilateral entanglement channels. This follows from the Coffman-Kundu-Wootters (CKW) monogamy inequality (total bipartite tangle per qubit ≤ 1) divided by the minimum tangle per channel (sin²(π/8) ≈ 0.146). Any algorithm requiring more than 6 simultaneous entanglement partners per qubit is physically impossible. This eliminates all-to-all algorithms at scale, including Shor's factoring algorithm at every cryptographically relevant key size.
 
-From the derived gauge indices, the paper computes the Weinberg angle (2.0% from measured), the W/Z mass ratio (0.43% from measured), and the gauge boson count (12, exact). The derived structure predicts infinite proton lifetime (consistent with Super-K), zero magnetic monopoles (consistent with all searches), and no additional gauge groups (consistent with observation). The tree-level fine structure constant 3/sin⁴(π/8) = 139.88 is 2.08% above CODATA. Full FSC derivation is deferred.
+**Filter 2 (Sub-Quantum Floor).** Each entangling gate must deliver at least one quantum of angular displacement on S², which requires a rotation angle θ ≥ π/4. Any gate requesting a smaller rotation produces zero entanglement — the rotation is below the minimum distinguishable displacement on the Bloch sphere, the physical system delivers zero quanta, and the gate produces no correlation between its operands. This eliminates high-precision quantum phase estimation and all algorithms that depend on it.
 
-Supporting VDR exact-arithmetic test batteries achieve 92.7% pass rate (gauge structure, 38/41) and 91.7% pass rate (FSC running, 22/24), with all failures in exploratory or known-structural tests.
+The two filters share a common geometric quantity: sin²(π/8) ≈ 0.146, the tangle from one β rotation on S². The ceiling uses this quantity as a divisor: floor(1/sin²(π/8)) = 6. The floor uses it as a threshold. The ceiling rests on a proven theorem (CKW) and proven mathematics (β). The floor rests on a physical argument from discrete exchange. Their epistemic status differs: the ceiling is established; the floor is physically motivated but not proven.
+
+Applied to the quantum algorithm catalogue, the two filters classify every algorithm into feasible (passes both filters), infeasible (fails one or both), or boundary (feasible at small scale, infeasible at large scale). The Quantum Fourier Transform (QFT), the core subroutine of Shor's factoring algorithm, fails both filters: it requires all-to-all entanglement (fails the ceiling) and uses exponentially decreasing rotation angles (fails the floor beyond k = 2). At any register size, only 2 of the QFT's N-1 controlled gates per qubit deliver at least one quantum of entanglement. The remaining N-3 gates produce zero entanglement.
+
+Quantum phase estimation — the subroutine behind Shor's algorithm, the Harrow-Hassidim-Lloyd (HHL) algorithm for quantum linear algebra, and quantum counting — is limited to 2 bits of precision by the sub-quantum floor. This is insufficient for any cryptographic, eigenvalue, or linear-algebra application.
+
+The viable quantum computing space is defined by both boundaries simultaneously: ≤ 6 entanglement partners per qubit AND gate rotation angle ≥ π/4 per entangling gate. This space includes variational algorithms with local connectivity and coarse rotations, quantum simulation with nearest-neighbour Hamiltonians, quantum sensing, and quantum key distribution. It excludes every algorithm whose quantum advantage depends on the QFT, phase estimation, or high-precision controlled rotations.
+
+All computation uses VDR (Value, Denominator, Remainder) exact rational arithmetic at Q335 precision (100 digits, 38 orders of magnitude beyond the Planck precision floor). Zero floating-point operations in any computation chain. Five falsification conditions are stated.
 
 ---
 
@@ -53,12 +61,12 @@ If you use this work in a pedagogical or research context, please cite:
 
 ```bibtex
 @article{ HOWL-0-2026,
-  title={ Gauge Group Derivation from DAG Parent-Child Geometry in PCTRM },
+  title={ Two Filters on Quantum Computation: The Channel Ceiling and the Sub-Quantum Floor },
   author={Howland, Geoffrey},
   journal={Zenodo},
   year={2026},
-  doi = {10.5281/zenodo.24917724},
-  url = {https://zenodo.org/record/24917724},
+  doi = {10.5281/zenodo.24920411},
+  url = {https://zenodo.org/record/24920411},
   note={Howland Archive: HOWL-0-2026. Prerequisites: None (foundation paper) }
 }
 ```

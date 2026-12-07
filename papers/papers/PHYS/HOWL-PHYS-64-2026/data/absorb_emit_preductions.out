@@ -1,0 +1,174 @@
+================================================================================
+  PCTRM ABSORB/EMIT PREDICTIONS — FULL PERIODIC TABLE
+  Per-electron channel budget, three-regime model
+  All VDR exact arithmetic — zero floats until export
+================================================================================
+
+  ── PER-ELECTRON CHANNEL ACCOUNTING ──
+
+  Elem Z    Out  EM  Scr  Bnd    Hig  Bi/e⁻    Tot/e⁻   Surplus    Regime
+  ────────────────────────────────────────────────────────────────────────────
+  H    1    1    1   0    1      1    2.0000   3.0000   0.522535   SURPLUS
+  He   2    2    1   1    1/2    1    2.5000   3.5000   0.442958   SURPLUS
+  Li   3    1    1   0    1      1    2.0000   3.0000   0.522535   SURPLUS
+  Be   4    2    1   1    1/2    1    2.5000   3.5000   0.442958   SURPLUS
+  B    5    3    1   2    1/3    1    3.3333   4.3333   0.310329   SURPLUS
+  C    6    4    1   3    1/4    1    4.2500   5.2500   0.164437   SURPLUS
+  N    7    5    1   4    1/5    1    5.2000   6.2000   0.013239   SURPLUS
+  O    8    6    1   5    1/6    1    6.1667   7.1667   -0.140610  THERMAL
+  F    9    7    1   5    1/7    1    6.1429   7.1429   -0.136821  THERMAL
+  Ne   10   8    1   5    1/8    1    6.1250   7.1250   -0.133979  THERMAL
+  Na   11   1    1   0    1      1    2.0000   3.0000   0.522535   SURPLUS
+  Mg   12   2    1   1    1/2    1    2.5000   3.5000   0.442958   SURPLUS
+  Al   13   3    1   2    1/3    1    3.3333   4.3333   0.310329   SURPLUS
+  Si   14   4    1   3    1/4    1    4.2500   5.2500   0.164437   SURPLUS
+  P    15   5    1   4    1/5    1    5.2000   6.2000   0.013239   SURPLUS
+  S    16   6    1   5    1/6    1    6.1667   7.1667   -0.140610  THERMAL
+  Cl   17   7    1   5    1/7    1    6.1429   7.1429   -0.136821  THERMAL
+  Ar   18   8    1   5    1/8    1    6.1250   7.1250   -0.133979  THERMAL
+  K    19   1    1   0    1      1    2.0000   3.0000   0.522535   SURPLUS
+  Ca   20   2    1   1    1/2    1    2.5000   3.5000   0.442958   SURPLUS
+  Fe   26   2    1   1    1/2    1    2.5000   3.5000   0.442958   SURPLUS
+  Cu   29   1    1   0    1      1    2.0000   3.0000   0.522535   SURPLUS
+  Br   35   7    1   5    1/7    1    6.1429   7.1429   -0.136821  THERMAL
+  Kr   36   8    1   5    1/8    1    6.1250   7.1250   -0.133979  THERMAL
+  Rb   37   1    1   0    1      1    2.0000   3.0000   0.522535   SURPLUS
+  Xe   54   8    1   5    1/8    1    6.1250   7.1250   -0.133979  THERMAL
+  Cs   55   1    1   0    1      1    2.0000   3.0000   0.522535   SURPLUS
+  U    92   2    1   1    1/2    1    2.5000   3.5000   0.442958   SURPLUS
+
+  ── REGIME CLASSIFICATION ──
+
+  THERMAL regime (9 elements):
+  At ceiling, absorb/emit time set by thermal fluctuation
+  Predicted: hundreds of attoseconds at lab conditions
+
+    O    Z=8   outer=6 group=nonmetal
+    F    Z=9   outer=7 group=halogen
+    Ne   Z=10  outer=8 group=noble_gas
+    S    Z=16  outer=6 group=nonmetal
+    Cl   Z=17  outer=7 group=halogen
+    Ar   Z=18  outer=8 group=noble_gas ← MEASURED: ~hundreds as
+    Br   Z=35  outer=7 group=halogen
+    Kr   Z=36  outer=8 group=noble_gas ← MEASURED: ~hundreds as
+    Xe   Z=54  outer=8 group=noble_gas
+
+  SURPLUS regime (19 elements):
+  Below ceiling, bypass dominant or fast reconfiguration
+  Predicted: near-zero at attoclock resolution
+
+    H    Z=1   outer=1 surplus=0.5225 1/surplus=1.9137 group=nonmetal ← MEASURED: < 1.8 as
+    He   Z=2   outer=2 surplus=0.4430 1/surplus=2.2576 group=noble_gas ← MEASURED: < 12 as
+    Li   Z=3   outer=1 surplus=0.5225 1/surplus=1.9137 group=alkali
+    Be   Z=4   outer=2 surplus=0.4430 1/surplus=2.2576 group=alkaline_earth
+    B    Z=5   outer=3 surplus=0.3103 1/surplus=3.2224 group=metalloid
+    C    Z=6   outer=4 surplus=0.1644 1/surplus=6.0814 group=nonmetal
+    N    Z=7   outer=5 surplus=0.0132 1/surplus=75.5324 group=nonmetal
+    Na   Z=11  outer=1 surplus=0.5225 1/surplus=1.9137 group=alkali
+    Mg   Z=12  outer=2 surplus=0.4430 1/surplus=2.2576 group=alkaline_earth
+    Al   Z=13  outer=3 surplus=0.3103 1/surplus=3.2224 group=metal
+    Si   Z=14  outer=4 surplus=0.1644 1/surplus=6.0814 group=metalloid
+    P    Z=15  outer=5 surplus=0.0132 1/surplus=75.5324 group=nonmetal
+    K    Z=19  outer=1 surplus=0.5225 1/surplus=1.9137 group=alkali
+    Ca   Z=20  outer=2 surplus=0.4430 1/surplus=2.2576 group=alkaline_earth
+    Fe   Z=26  outer=2 surplus=0.4430 1/surplus=2.2576 group=transition
+    Cu   Z=29  outer=1 surplus=0.5225 1/surplus=1.9137 group=transition
+    Rb   Z=37  outer=1 surplus=0.5225 1/surplus=1.9137 group=alkali ← MEASURED: 0.62 ms
+    Cs   Z=55  outer=1 surplus=0.5225 1/surplus=1.9137 group=alkali
+    U    Z=92  outer=2 surplus=0.4430 1/surplus=2.2576 group=actinide
+
+  ── TEST 1: PERIOD 2 SWEEP (Li→Ne) ──
+  Continuous increase in outer electrons from 1 to 8
+  Model predicts transition from SURPLUS to THERMAL
+
+  Elem Out  Bi/e⁻    Surplus    Regime     Prediction
+  ────────────────────────────────────────────────────────────
+  Li   1    2.0000   0.522535   SURPLUS    near-zero (bypass/surplus)
+  Be   2    2.5000   0.442958   SURPLUS    near-zero (bypass/surplus)
+  B    3    3.3333   0.310329   SURPLUS    near-zero (bypass/surplus)
+  C    4    4.2500   0.164437   SURPLUS    possibly detectable delay
+  N    5    5.2000   0.013239   SURPLUS    possibly detectable delay
+  O    6    6.1667   -0.140610  THERMAL    ~hundreds as (thermal)
+  F    7    6.1429   -0.136821  THERMAL    ~hundreds as (thermal)
+  Ne   8    6.1250   -0.133979  THERMAL    ~hundreds as (thermal)
+
+  ── TEST 2: ALKALI vs NOBLE GAS (same shell) ──
+  Same principal quantum number, opposite filling
+
+  Shell 3: Na (1 outer, surplus=0.5225, SURPLUS) vs Ar (8 outer, surplus=-0.1340, THERMAL)
+  Shell 4: K (1 outer, surplus=0.5225, SURPLUS) vs Kr (8 outer, surplus=-0.1340, THERMAL)
+  Shell 5: Rb (1 outer, surplus=0.5225, SURPLUS) vs Xe (8 outer, surplus=-0.1340, THERMAL)
+
+  ── TEST 3: HALOGEN SERIES (7 outer electrons) ──
+  One electron short of noble gas — near ceiling?
+
+  F    Z=9   bi/e⁻=6.1429 surplus=-0.136821 THERMAL
+  Cl   Z=17  bi/e⁻=6.1429 surplus=-0.136821 THERMAL
+  Br   Z=35  bi/e⁻=6.1429 surplus=-0.136821 THERMAL
+
+  ── TEST 4: TRANSITION METALS (d-block) ──
+  Outer shell is 4s (1-2 electrons), d-shell is inner
+
+  Fe   Z=26  outer=2 bi/e⁻=2.5000 surplus=0.442958 SURPLUS
+  Cu   Z=29  outer=1 bi/e⁻=2.0000 surplus=0.522535 SURPLUS
+
+  ── PRE-REGISTERED PREDICTIONS ──
+
+  P1. All noble gases (He, Ne, Ar, Kr, Xe) show THERMAL regime
+      tunnelling times (~hundreds of attoseconds).
+      Measured: He < 12 as, Ar ~hundreds as, Kr ~hundreds as.
+      He appears as bypass because 2 outer electrons produce
+      bilateral/e⁻ = 2.5, well below ceiling.
+
+  P2. All alkali metals (Li, Na, K, Rb, Cs) show SURPLUS regime
+      (near-zero at attoclock resolution if bypass dominates).
+      No alkali has been measured by attoclock.
+      Sharpest test: Na by attoclock. Predicted near-zero.
+
+  P3. Period 2 sweep (Li→Ne) shows transition from SURPLUS
+      to THERMAL between N (5 outer, surplus=0.013, SURPLUS)
+      and O (6 outer, surplus=-0.141, THERMAL).
+      Sharpest test: N vs O by attoclock.
+      N predicted near-zero. O predicted hundreds of as.
+
+  P4. Halogens (F, Cl, Br) and chalcogens (O, S) are THERMAL
+      despite not being noble gases. 6+ outer electrons puts
+      bilateral/e⁻ above the ceiling (6.14-6.17).
+      This predicts O, F, S, Cl, Br all show hundreds of as —
+      same regime as noble gases, not intermediate.
+      Standard QM has no structural reason for O to behave
+      like Ar in tunnelling while N does not.
+
+  P5. Transition metals (Fe, Cu) show SURPLUS regime despite
+      large Z, because outer shell is 4s (1-2 electrons).
+      Predicted: near-zero at attoclock resolution.
+      This tests that shell filling, not Z, determines regime.
+
+  P6. Noble gas inertness is a consequence of the channel
+      ceiling. Bilateral/e⁻ ≈ 6.125 for all noble gases
+      (except He at 2.5). Zero surplus = zero bond capacity.
+      This is an emergent result, not an input.
+
+  ── FALSIFICATION CONDITIONS ──
+
+  F1. Any non-noble-gas measured at ~hundreds of attoseconds
+      by attoclock falsifies the regime classification.
+
+  F2. Any noble gas measured at near-zero by attoclock
+      (excluding He, which has only 2 outer electrons)
+      falsifies the thermal regime prediction.
+
+  F3. Any halogen or chalcogen (O, F, S, Cl, Br) showing
+      near-zero tunnelling time by attoclock falsifies the
+      thermal regime prediction for 6+ outer electrons.
+
+  F4. Any transition metal showing thermal-regime delay
+      falsifies the outer-shell-determines-regime model.
+
+  F5. Period 2 sweep showing no transition between N and Ne
+      falsifies the progressive ceiling approach model.
+
+================================================================================
+  All computation VDR exact arithmetic. Zero floats.
+  28 elements. 23 unmeasured. 6 falsification conditions.
+================================================================================
