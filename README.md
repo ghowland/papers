@@ -295,7 +295,9 @@
 | **[HOWL-PHYS-63-2026](papers/papers/PHYS/HOWL-PHYS-63-2026/manuscript.md)** | **Gauge Group Derivation from DAG Parent-Child Geometry in PCTRM** | Why SU(3) × SU(2) × U(1) and No Other Combination. |
 | **[HOWL-PHYS-64-2026](papers/papers/PHYS/HOWL-PHYS-64-2026/manuscript.md)** | **Two Filters on Quantum Computation: The Channel Ceiling and the Sub-Quantum Floor** | Domain Classification of Quantum Algorithms from the Entanglement Budget and Discrete Exchange Minimum. |
 | **[HOWL-PHYS-65-2026](papers/papers/PHYS/HOWL-PHYS-65-2026/manuscript.md)** | **Electroweak D/K Conservation and the Frozen SU(2) Coupling** | Mirror symmetry of K corrections in α_em and sin²θ_W from DAG channel-cost geometry. |
-| **[HOWL-PHYS-66-2026](papers/papers/PHYS/HOWL-PHYS-66-2026/manuscript.md)** | **Coupling** | Mirror . |
+| **[HOWL-PHYS-66-2026](papers/papers/PHYS/HOWL-PHYS-66-2026/manuscript.md)** | **The Planck Cell-Tick Remainder Model** | Complete Specification and Status Report. |
+| **[HOWL-PHYS-67-2026](papers/papers/PHYS/HOWL-PHYS-67-2026/manuscript.md)** | **The ** | Complete . |
+
 
 ---
 
