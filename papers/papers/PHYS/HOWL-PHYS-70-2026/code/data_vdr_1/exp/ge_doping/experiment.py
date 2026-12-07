@@ -9,8 +9,8 @@ from vdr import VDR
 from lib.experiment import Experiment
 from lib.channel import per_electron_surplus, activation_energy_thermal
 from lib.elliptic import elliptic_k_agm, elliptic_e_series, vdr_sqrt
+from lib.k_host_scan import find_k_host, ek_at_k
 from lib.report import fmt, miss_pct
-
 
 class GeDopingExperiment(Experiment):
 
@@ -72,33 +72,12 @@ class GeDopingExperiment(Experiment):
             target_ek = ea_p_meas / ea_p_sph
             results["target_ek_ratio"] = target_ek
 
-            # Scan k_host
-            best_k = VDR(0)
-            best_miss = VDR(1000000)
-            for ki in range(900, 1000):
-                k_test = VDR(ki, 1000)
-                k_sq = k_test * k_test
-                e_val, _ee = elliptic_e_series(k_sq, pi_vdr)
-                k_val, _ke = elliptic_k_agm(k_sq, pi_vdr)
-                ek_ratio = e_val / k_val
-                diff = ek_ratio - target_ek
-                if diff.to_fraction() < 0:
-                    abs_diff = VDR(0) - diff
-                else:
-                    abs_diff = diff
-                if abs_diff.to_fraction() < best_miss.to_fraction():
-                    best_miss = abs_diff
-                    best_k = k_test
-
+            best_k = find_k_host(target_ek, pi_vdr)
             results["k_host"] = best_k
 
-            # Compute E/K at k_host
-            k_host_sq = best_k * best_k
-            e_host, _ee = elliptic_e_series(k_host_sq, pi_vdr)
-            k_host_val, _ke = elliptic_k_agm(k_host_sq, pi_vdr)
-            ek_host = e_host / k_host_val
+            ek_host = ek_at_k(best_k, pi_vdr)
             results["ek_host"] = ek_host
-
+            
             # Validate against all dopants
             for d in dopants:
                 ea_sph = results.get(d["name"] + "_ea_sph")

@@ -10,7 +10,10 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", ".."))
 from vdr import VDR
 from lib.experiment import Experiment
 from lib.elliptic import elliptic_k_agm, elliptic_e_series
+from lib.k_host_scan import find_k_host, ek_at_k
 from lib.report import fmt, miss_pct
+from lib.report import fmt, miss_pct
+from lib.k_host_scan import ek_at_k
 
 
 def find_k_host_from_target(target_ek, pi_vdr):
@@ -84,10 +87,7 @@ class KHostCorrelationExperiment(Experiment):
             results[prefix + "k_host"] = h["k_host"]
 
             # Compute E/K at k_host
-            k_sq = h["k_host"] * h["k_host"]
-            e_val, _ee = elliptic_e_series(k_sq, pi_vdr)
-            k_val, _ke = elliptic_k_agm(k_sq, pi_vdr)
-            ek = e_val / k_val
+            ek = ek_at_k(h["k_host"], pi_vdr)
             results[prefix + "ek"] = ek
 
         results["host_count"] = VDR(len(hosts))

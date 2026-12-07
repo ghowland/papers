@@ -9,6 +9,7 @@ from vdr import VDR
 from lib.experiment import Experiment
 from lib.channel import per_electron_surplus, activation_energy_thermal
 from lib.elliptic import elliptic_k_agm, elliptic_e_series
+from lib.k_host_scan import find_k_host, ek_at_k
 from lib.report import fmt, miss_pct
 
 
@@ -112,10 +113,7 @@ class DiamondDopingExperiment(Experiment):
         k81 = ctx["k81_extracted"]
         k83 = ctx["k83_extracted"]
         for k_name, k_val in [("k81", k81), ("k83", k83)]:
-            k_sq = k_val * k_val
-            e_val, _ee = elliptic_e_series(k_sq, pi_vdr)
-            k_ell, _ke = elliptic_k_agm(k_sq, pi_vdr)
-            ek = e_val / k_ell
+            ek = ek_at_k(k_val, pi_vdr)
             results["ek_" + k_name] = ek
             for d in dopants:
                 ea_sph = results.get(d["name"] + "_ea_sph")

@@ -1,60 +1,6 @@
-Running a4_toroidal...
-======================================================================
-  A₄ TOROIDAL DECOMPOSITION
-======================================================================
-
-  A₄ measured = -1.912245
-
-  Gauge      Best k     A₄ pred        Miss %
-  ────────────────────────────────────────────
-  13/8       0.9950     -1.912221      -0.001252%
-  13/6       0.9660     -1.909759      -0.130030%
-  26/13      0.9790     -1.908333      -0.204575%
-  3/2        0.9970     -1.885731      -1.386526%
-  7/4        0.9910     -1.898445      -0.721655%
-  2/1        0.9790     -1.908333      -0.204575%
-  1/1        0.9980     -1.321201      -30.908398%
-  6/1        0.9000     -4.355528      127.770305%
-  7/1        0.9000     -5.081449      165.732023%
-  42/1       0.9000     -30.488696     1494.392138%
-
-  At extracted topology moduli:
-    13/8 at k81: pred=-3.637984  miss=90.246695%
-    13/6 at k81: pred=-4.850645  miss=153.662260%
-    26/13 at k81: pred=-4.477519  miss=134.149779%
-    13/8 at k83: pred=-2.054261  miss=7.426656%
-    13/6 at k83: pred=-2.739015  miss=43.235541%
-    26/13 at k83: pred=-2.528322  miss=32.217422%
-
-  Total outputs: 53
-======================================================================
-
-  Output: exp/a4_toroidal/out/results.json
-  Values: 53
-
-Running channel_decomposition...
-======================================================================
-  CHANNEL DECOMPOSITION EXPERIMENT
-======================================================================
-
-  Note: k_screen for acceptors (outer_e=3) in Si = 2/3 = Koide K
-
-  Dopant k_scr    k_bnd    k_cmp    k_sur    Ea_sur   Ea_cmp   Ea_meas  miss_s   miss_c
-  ──────────────────────────────────────────────────────────────────────────────
-  P      1.333    0.800    1.066    0.080    158.8    11.5     45       252.%    -74.%
-  As     1.333    0.800    1.066    0.080    158.8    11.5     54       194.%    -78.%
-  Sb     1.333    0.800    1.066    0.080    158.8    11.5     43       269.%    -73.%
-  Bi     1.333    0.800    1.066    0.080    158.8    11.5     69       130.%    -83.%
-  B      0.666    1.333    0.888    1.887    153.2    19.1     45       240.%    -57.%
-  Al     0.666    1.333    0.888    1.887    153.2    19.1     67       128.%    -71.%
-  Ga     0.666    1.333    0.888    1.887    153.2    19.1     72       112.%    -73.%
-  In     0.666    1.333    0.888    1.887    153.2    19.1     155      -1.%     -87.%
-
-  Total outputs: 92
-======================================================================
-
-  Output: exp/channel_decomposition/out/results.json
-  Values: 92
+Running program: Host Doping Suite
+  Per-host toroidal moduli and master table for PHYS-70
+  11 experiments
 
 Running codata...
 ======================================================================
@@ -182,612 +128,290 @@ Running codata...
   Output: exp/codata/out/results.json
   Values: 117
 
-Running compound_semiconductors...
+Running ge_doping...
 ======================================================================
-  COMPOUND SEMICONDUCTOR SITE-SPECIFIC CLASSIFICATION
-======================================================================
-
-  GaAs:
-    Site A outer_e=3  surplus=0.310328
-    Site B outer_e=5  surplus=0.013239
-    Si on site A: DONOR
-    Si on site B: ACCEPTOR
-    dop_e  SiteA type   SiteA k    SiteB type   SiteB k
-    1      ACCEPTOR     1.6838     ACCEPTOR     39.4683
-    2      ACCEPTOR     1.4273     ACCEPTOR     33.4576
-    3      NEUTRAL      1          ACCEPTOR     23.4398
-    4      DONOR        0.5298     ACCEPTOR     12.4202
-    5      DONOR        0.0426     NEUTRAL      1
-    6      THERMAL      —          THERMAL      —
-    7      THERMAL      —          THERMAL      —
-    8      THERMAL      —          THERMAL      —
-
-  GaN:
-    Site A outer_e=3  surplus=0.310328
-    Site B outer_e=5  surplus=0.013239
-    Si on site A: DONOR
-    Si on site B: ACCEPTOR
-
-  InP:
-    Site A outer_e=3  surplus=0.310328
-    Site B outer_e=5  surplus=0.013239
-    Si on site A: DONOR
-    Si on site B: ACCEPTOR
-
-  ZnSe:
-    Site A outer_e=2  surplus=0.442957
-    Site B outer_e=6  surplus=-0.140610
-    Si on site A: DONOR
-    Si on site B: THERMAL
-
-  CdTe:
-    Site A outer_e=2  surplus=0.442957
-    Site B outer_e=6  surplus=-0.140610
-    Si on site A: DONOR
-    Si on site B: THERMAL
-
-  Total outputs: 198
+  Ge DOPING — HOST TOROIDAL MODULUS
 ======================================================================
 
-  Output: exp/compound_semiconductors/out/results.json
-  Values: 198
+  Bandgap: 660 meV
+  Host surplus (outer_e=4): 0.164436
+  k_host: 0.999900
+  E/K(k_host): 0.184111
 
-Running correction_48_49...
-======================================================================
-  48/49 CORRECTION EXPERIMENT
-======================================================================
+  Dopant  Type       E_a sph    E_a corr   E_a meas   Miss sph   Miss corr
+  ────────────────────────────────────────────────────────────────────
+  P      donor         187.1       34.4         12   1459.7%    187.1%
+  As     donor         187.1       34.4       12.7   1373.7%    171.3%
+  Sb     donor         187.1       34.4        9.6   1849.7%    258.9%
+  B      acceptor      180.6       33.2       10.4   1636.5%    219.7%
+  Al     acceptor      180.6       33.2       10.2   1670.6%    225.9%
+  Ga     acceptor      180.6       33.2       10.8   1572.2%    207.8%
 
-  1/α_tree     = 139.882250
-  1/α_tree×48/49 = 137.027510
-  1/α_CODATA   = 137.035999
-  Miss from CODATA: -0.006194%
-
-  K(k_α)/K(0) = 48/49: NO — K(k)/K(0) >= 1 for all k
-  Reason: K(k) is monotonically increasing from K(0)=pi/2, so K(k)/K(0) >= 1, but 48/49 < 1
-
-  K(0)/K(k_α) = 48/49:
-    Best k = 0.282000
-    K(0)/K(k) = 0.979602
-    Miss: 0.001048%
-
-  E(k)/K(k) = 48/49:
-    Best k = 0.202000
-    E/K = 0.979491
-    Miss: -0.010216%
-
-  A₄ ≈ −(13/8)×K(k)/π:
-    Best k = 0.995000
-    Predicted = -1.912221
-    Measured  = -1.912245
-    Miss: -0.001252%
-
-  1-k₈₁ = 0.000006
-  1-k₈₃ = 0.002869
-  Best structural match 1-k_k81: β^3 × sin²^4 × C^-2  miss=0.476000%
-  Best structural match 1-k_k83: β^1 × sin²^3 × C^-1 × 7^1  miss=0.285000%
-
-  Alpha gap tests (gap = α_CODATA - α_tree):
-    gap = -2.846250
+  Total outputs: 53
 ======================================================================
 
-  Output: exp/correction_48_49/out/results.json
+  Output: exp/ge_doping/out/results.json
+  Values: 53
+
+Running gaas_doping...
+======================================================================
+  GaAs DOPING — SITE-SPECIFIC HOST TOROIDAL MODULUS
+======================================================================
+
+  Bandgap: 1424 meV
+  Ga site surplus (outer_e=3): 0.310328
+  As site surplus (outer_e=5): 0.013239
+  k_host (Ga site): 0.999900
+  E/K(k_host): 0.184111
+
+  Dopant  Site  Class      E_a sph    E_a corr   E_a meas   Miss sph   Miss corr
+  ────────────────────────────────────────────────────────────────────────
+  Si     GA    DONOR         206.4       38.0        5.8    3459.9%     555.4%
+  Be     GA    ACCEPTOR      187.7       34.5         28     570.3%      23.4%
+  Zn     GA    ACCEPTOR      187.7       34.5         31     505.5%      11.4%
+  Mg     GA    ACCEPTOR      187.7       34.5         28     570.3%      23.4%
+  C      AS    ACCEPTOR     5015.7          —         26   19191.3%          —
+
+  Total outputs: 44
+======================================================================
+
+  Output: exp/gaas_doping/out/results.json
+  Values: 44
+
+Running gan_doping...
+======================================================================
+  GaN DOPING — SITE-SPECIFIC HOST TOROIDAL MODULUS
+======================================================================
+
+  Bandgap: 3400 meV
+  Ga site surplus (outer_e=3): 0.310328
+  N site surplus (outer_e=5): 0.013239
+  k_host (Ga site): 0.999000
+  E/K(k_host): 0.231506
+
+  Dopant  Site  Class      E_a sph    E_a corr   E_a meas   Miss sph   Miss corr
+  ────────────────────────────────────────────────────────────────────────
+  Si     GA    DONOR         492.9      114.1         17    2799.9%     571.3%
+  Mg     GA    ACCEPTOR      448.1      103.7        170     163.6%     -38.9%
+  Be     GA    ACCEPTOR      448.1      103.7         60     646.9%      72.9%
+  Zn     GA    ACCEPTOR      448.1      103.7        330      35.8%     -68.5%
+  O      N     DEEP              —          —          —          —          —
+  S      N     DEEP              —          —          —          —          —
+
+  Total outputs: 42
+======================================================================
+
+  Output: exp/gan_doping/out/results.json
   Values: 42
 
-Running cross_topology_ratios...
+Running sic_doping...
 ======================================================================
-  CROSS-TOPOLOGY RATIO ANALYSIS
-======================================================================
-
-  C81a/C83a = 42.1098
-  ceiling × (ceiling+1) = 42
-  Residual from 42 = 0.1098
-
-  Residual 0.110 tested against:
-    beta_sq_over_ceiling           miss=6.8%
-    sin2_pi8                       miss=-24.9%
-    1_over_ceiling                 miss=-34.0%
-    surplus_4_approx               miss=-33.1%
-    beta_over_c7                   miss=-2.0%
-    sin2_over_2                    miss=50.0%
-
-  Within-topology ratios:
-    Topo 81: a/b=-13.3390  b/c=37.0557  a/c=-494.2899
-    Topo 83: a/b=-3.4303  b/c=1.8583  a/c=-6.3749
-
-  Near-rational tests:
-    topo81_ab vs -40/3: miss=0.043135%
-    topo81_bc vs 37/1: miss=0.150713%
-    topo83_ab vs -24/7: miss=0.051615%
-    topo83_bc vs 13/7: miss=0.067197%
-
-  Ratio of ratios (a/b)₈₁/(a/b)₈₃ = 3.8885
-
-  Total outputs: 57
+  4H-SiC DOPING — HOST TOROIDAL MODULUS
 ======================================================================
 
-  Output: exp/cross_topology_ratios/out/results.json
-  Values: 57
+  Bandgap: 3260 meV
+  Host surplus (outer_e=4): 0.164436
+  k_host: 0.999000
+  E/K(k_host): 0.231506
 
-Running dag_moduli...
-======================================================================
-  DAG STRUCTURAL FEATURE MODULI
-======================================================================
+  Dopant  Type       E_a sph    E_a corr   E_a meas   Miss sph   Miss corr
+  ────────────────────────────────────────────────────────────────────
+  N_hex  donor         924.5      214.0         54   1612.0%    296.3%
+  N_cub  donor         924.5      214.0        101    815.3%    111.9%
+  P      donor         924.5      214.0         61   1415.5%    250.8%
+  Al     acceptor      892.0      206.5        200    346.0%      3.2%
+  B      acceptor      892.0      206.5        350    154.8%    -40.9%
 
-  k_edge (R₂/R₁ = β):  0.785398
-  k_soliton (s2/s1):    0.847708
-  k_sibling (s3/s2):    0.700582
-  Product (all three):  0.466440
-
-  K₈₁/π = 2.238759
-  K₈₃/π = 1.264161
-
-  DAG products vs topology K/π:
-    k_product_all             vs K81/π: -79.1%     vs K83/π: -63.1%
-    k_edge_x_soliton          vs K81/π: -70.2%     vs K83/π: -47.3%
-    k_soliton_x_sibling       vs K81/π: -73.4%     vs K83/π: -53.0%
-    k_edge                    vs K81/π: -64.9%     vs K83/π: -37.8%
-    k_soliton                 vs K81/π: -62.1%     vs K83/π: -32.9%
-    k_sibling                 vs K81/π: -68.7%     vs K83/π: -44.5%
-
-  Plane moduli (from C(3,2)=3 planes):
-    N=3: 0.243238
-    N=2: 0.347194
-    N=1: 0.409567
-
-  R₃/R₂ = 0.666666
-  R₄/R₃ = 0.589048
-  R₄/R₂ = 0.392699
-
-  Total outputs: 31
+  Total outputs: 45
 ======================================================================
 
-  Output: exp/dag_moduli/out/results.json
-  Values: 31
+  Output: exp/sic_doping/out/results.json
+  Values: 45
 
-Running full_matrix...
+Running diamond_doping...
 ======================================================================
-  FULL DOPANT-HOST MATRIX
-======================================================================
-
-  Total pairs: 56
-  Total values: 336
-
-  Si host summary:
-  dop_e  type       k            k_scr    k_bnd    E_a meV
-  ──────────────────────────────────────────────────────
-  1      ACCEPTOR   3.1777       0        4        376.1
-  2      ACCEPTOR   2.6937       0.333    2        292.5
-  3      ACCEPTOR   1.8872       0.666    1.333    153.2
-  4      NEUTRAL    1            1        1        0
-  5      DONOR      0.0805       1.333    0.800    158.8
-  6      DEEP       THERMAL      1.666    0.666    345.4
-  7      DEEP       THERMAL      1.666    0.571    345.4
-  8      DEEP       THERMAL      1.666    0.500    345.4
-
-  Classification totals (all hosts):
-    DONOR:    7
-    ACCEPTOR: 21
-    NEUTRAL:  7
-    DEEP:     21
-
-  Total outputs: 338
+  DIAMOND DOPING — ALL DEEP, TOPOLOGY TEST
 ======================================================================
 
-  Output: exp/full_matrix/out/results.json
-  Values: 338
+  Bandgap: 5470 meV
+  Host surplus (outer_e=4): 0.164436
+  k_host: 0.998000
+  E/K(k_host): 0.251126
 
-Running gauge_weighted_surplus...
-======================================================================
-  GAUGE-WEIGHTED SURPLUS
-======================================================================
+  Spherical predictions:
+  Dopant  Type       E_a sph    E_a meas   Miss sph
+  ──────────────────────────────────────────────────
+  B      acceptor     1496.8        370    304.5%
+  P      donor        1551.2        600    158.5%
+  N      donor        1551.2       1700     -8.7%
 
-  Per-gauge-index surplus:
-    U(1):  0.976692
-    SU(2): 0.840845
-    SU(3): 0.592458
-    Partition-weighted (3:2:1): 0.739292
+  Topology corrections (PHYS-69 prediction 2: diamond prefers k₈₁):
+  E/K at k81: 0.147752
+  E/K at k83: 0.262802
+  Dopant  E/K×k₈₁    Miss k₈₁   E/K×k₈₃    Miss k₈₃
+  ───────────────────────────────────────────────────────
+  B         221.1     -40.2%      393.3       6.3%
+  P         229.2     -61.7%      407.6     -32.0%
+  N         229.2     -86.5%      407.6     -76.0%
 
-  Per-particle gauge surplus:
-    electron     N_max=2  surplus=0.840845
-    muon         N_max=2  surplus=0.840845
-    tau          N_max=2  surplus=0.840845
-    up           N_max=3  surplus=0.592458
-    down         N_max=3  surplus=0.592458
-    strange      N_max=3  surplus=0.592458
-    charm        N_max=3  surplus=0.592458
-    bottom       N_max=3  surplus=0.592458
-    top          N_max=3  surplus=0.592458
-    w            N_max=2  surplus=0.840845
-    z            N_max=2  surplus=0.840845
-    higgs        N_max=2  surplus=0.840845
-
-  e/μ same N_max: YES
-  e/μ k_gauge: 1
-  e/u k_gauge: 1.419247
-  m_u/m_e: 4.227014
-
-  Total outputs: 232
+  Total outputs: 43
 ======================================================================
 
-  Output: exp/gauge_weighted_surplus/out/results.json
-  Values: 232
+  Output: exp/diamond_doping/out/results.json
+  Values: 43
 
-Running koide_filling...
+Running inp_doping...
 ======================================================================
-  KOIDE K AND FILLING FRACTIONS
-======================================================================
-
-  R₃/R₂ = 0.666666
-  2/3   = 0.666666
-
-  K(leptons         ) = 0.666660  diff=-0.000006
-  K(up_quarks       ) = 0.848837  diff=0.182170
-  K(down_quarks     ) = 0.731427  diff=0.064760
-  K(weak_bosons     ) = 0.336352  diff=-0.330313
-  K(light_hadrons   ) = 0.377561  diff=-0.289104
-
-  a² (leptons) = 1.999963  miss from 2: -18.465567 ppm
-  4-loop shift = 0.054582 ppm  direction: TOWARD_23
-
-  m_μ/m_e = 206.7682
-  m_τ/m_e = 3477.2282
-  (m_μ/m_e)² = 42753.12
+  InP DOPING — SITE-SPECIFIC HOST TOROIDAL MODULUS
 ======================================================================
 
-  Output: exp/koide_filling/out/results.json
-  Values: 29
+  Bandgap: 1344 meV
+  In site surplus (outer_e=3): 0.310328
+  P site surplus (outer_e=5): 0.013239
+  k_host (In site): 0.999000
+  E/K(k_host): 0.231506
 
-Running mass_spectrum_scan...
-======================================================================
-  MASS SPECTRUM SCAN
-======================================================================
-
-  K₈₁/π = 2.238759
-  K₈₃/π = 1.264161
-
-  K/π power scan (best match per mass ratio):
-    mu_e           target=206.76     (K81/π)^4 × (K83/π)^4          miss=68.970000%
-    tau_e          target=3477.22    (K81/π)^4 × (K83/π)^4          miss=98.150000%
-    tau_mu         target=16.81      (K81/π)^4 × (K83/π)^-2         miss=6.520000%
-    charm_up       target=587.96     (K81/π)^4 × (K83/π)^4          miss=89.080000%
-    top_up         target=79768.51   (K81/π)^4 × (K83/π)^4          miss=99.910000%
-    top_charm      target=135.66     (K81/π)^4 × (K83/π)^4          miss=52.710000%
-
-  Extended scan (K/π × surplus ratios, within 5%):
-    mu_e           (K81/π)^0×(K83/π)^3×(s1/s4)^4  miss=0.360000%
-    tau_e          (K81/π)^1×(K83/π)^0×(s1/s5)^2  miss=0.290000%
-    tau_mu         (K81/π)^-2×(K83/π)^2×(s2/s4)^4  miss=0.160000%
-    charm_up       (K81/π)^3×(K83/π)^0×(s2/s4)^4  miss=0.490000%
-    top_up         (K81/π)^0×(K83/π)^1×(s1/s5)^3  miss=2.560000%
-    top_charm      (K81/π)^-3×(K83/π)^-1×(s4/s5)^3  miss=0.430000%
-
-  Koide δ = 2/9 = 0.222222
-    sin2/r2                   = 0.186402  miss=-16.118978%
-    s4/s1                     = 0.314689  miss=41.610462%
-    s5/s3                     = 0.042662  miss=-80.801933%
-    beta_over_pi              = 0.249999  miss=12.499999%
-    1_over_ceiling_minus_1    = 0.200000  miss=-10%
-
-  Total outputs: 50
-======================================================================
-
-  Output: exp/mass_spectrum_scan/out/results.json
-  Values: 50
-
-Running moduli_from_pctrm...
-======================================================================
-  MODULI FROM PCTRM STRUCTURAL CONSTANTS
-======================================================================
-
-  1-k₈₁ = 0.000006
-  1-k₈₃ = 0.002869
-
-  Scan 1 matches for 1-k_k81 (β^a×sin²^b×C^c×7^d):
-    Total within 5%: 10
-    1. β^3 × sin²^4 × C^-2                      miss=0.476000%
-    2. β^2 × sin²^1 × C^-1 × 7^-4               miss=0.821000%
-    3. β^1 × sin²^3 × C^1 × 7^-4                miss=0.887000%
-    4. β^4 × sin²^2 × C^-4                      miss=1.240000%
-    5. β^4 × sin²^1 × C^-4 × 7^-1               miss=1.241000%
-    6. β^1 × sin²^4 × C^1 × 7^-3                miss=1.602000%
-    7. β^3 × sin²^3 × C^-2 × 7^-1               miss=2.916000%
-    8. β^2 × sin²^2 × C^-1 × 7^-3               miss=3.355000%
-    9. β^4 × C^-4 × 7^-2                        miss=3.661000%
-    10. β^4 × sin²^3 × C^-4 × 7^1                miss=3.783000%
-
-  Scan 2 ratio matches for 1-k_k81 (named_a/named_b):
-
-  Scan 1 matches for 1-k_k83 (β^a×sin²^b×C^c×7^d):
-    Total within 5%: 12
-    1. β^1 × sin²^3 × C^-1 × 7^1                miss=0.285000%
-    2. β^2 × C^-3                               miss=0.484000%
-    3. 7^-3                                     miss=1.594000%
-    4. β^3 × sin²^3 × C^-4 × 7^4                miss=1.766000%
-    5. β^2 × sin²^1 × C^-3 × 7^1                miss=2.016000%
-    6. β^1 × sin²^2 × C^-1                      miss=2.172000%
-    7. β^1 × sin²^4 × C^-1 × 7^2                miss=2.805000%
-    8. sin²^4 × C^1                             miss=3.831000%
-    9. sin²^1 × 7^-2                            miss=4.147000%
-    10. β^3 × sin²^2 × C^-4 × 7^3                miss=4.174000%
-
-  Scan 2 ratio matches for 1-k_k83 (named_a/named_b):
-
-  Gauge ratio U(1)/SU(3) = 0.171572
-  Gauge ratio SU(2)/SU(3) = 0.585786
-
-  Total outputs: 66
-======================================================================
-
-  Output: exp/moduli_from_pctrm/out/results.json
-  Values: 66
-
-Running si_bridge...
-======================================================================
-  SI BRIDGE EXPERIMENT
-======================================================================
-
-  1/α_tree = 3/sin⁴(π/8) = 139.882250
-  Self-consistency miss: 0.000000%
-
-  Rydberg from hydrogen model: 13.605693 eV
-  Rydberg CODATA: 13.605690 eV
-  Hydrogen model miss: 0.000022%
-
-  Surplus transition Δs(2→3) = 0.132629
-  Gap from surplus(2→3) × 2Ry: 3609.0 meV
-
-  sin²θ_W (tree) = 0.226540
-  sin²θ_W (meas) = 0.23122
-  Miss: -2.023648%
-
-  Proton C = 6β = 4.712388
-  3π/2 = 4.712388
-  Miss: -0.000000%
-
-  U(1) channel capacity = 0.146446
-  e² (natural) = 0.091701
-  Scale for e from sin²(π/8): 0.626175
-
-  Total outputs: 19
-======================================================================
-
-  Output: exp/si_bridge/out/results.json
-  Values: 19
-
-Running spherical_surplus...
-======================================================================
-  SPHERICAL SURPLUS EXPERIMENT
-======================================================================
-
-  Surplus by outer_e:
-    outer_e=0: 1
-    outer_e=1: 0.522535
-    outer_e=2: 0.442957
-    outer_e=3: 0.310328
-    outer_e=4: 0.164436
-    outer_e=5: 0.013239
-    outer_e=6: -0.140610
-    outer_e=7: -0.136821
-    outer_e=8: -0.133978
-
-  Boundary moduli (host outer_e=4):
-    dop_e=0: k=6.081373       type=ACCEPTOR
-    dop_e=1: k=3.177731       type=ACCEPTOR
-    dop_e=2: k=2.693791       type=ACCEPTOR
-    dop_e=3: k=1.887223       type=ACCEPTOR
-    dop_e=4: k=1              type=NEUTRAL
-    dop_e=5: k=0.080513       type=DONOR
-    dop_e=6: k=THERMAL        type=DEEP
-    dop_e=7: k=THERMAL        type=DEEP
-    dop_e=8: k=THERMAL        type=DEEP
-
-  Activation energies in Si (predicted):
-    P   : 158.8 meV
-    AS  : 158.8 meV
-    SB  : 158.8 meV
-    BI  : 158.8 meV
-    B   : 153.2 meV
-    AL  : 153.2 meV
-    GA  : 153.2 meV
-    IN  : 153.2 meV
-    N   : 158.8 meV
-    SE  : 345.4 meV
-
-  Surplus ratios (adjacent):
-    s(1)/s(2) = 1.1796
-    s(2)/s(3) = 1.4273
-    s(3)/s(4) = 1.8872
-    s(4)/s(5) = 12.4202
-    s(5)/s(6) = THERMAL boundary
-    s(6)/s(7) = THERMAL boundary
-    s(7)/s(8) = THERMAL boundary
-
-  Total outputs: 74
-======================================================================
-
-  Output: exp/spherical_surplus/out/results.json
-  Values: 74
-
-Running surplus_ratio_matrix...
-======================================================================
-  SURPLUS RATIO MATRIX
-======================================================================
-
-  Adjacent surplus ratios:
-    s(0)/s(1) = 1.9137
-    s(1)/s(2) = 1.1796
-    s(2)/s(3) = 1.4273
-    s(3)/s(4) = 1.8872
-    s(4)/s(5) = 12.4202
-    s(5)/s(6) = THERMAL
-    s(6)/s(7) = THERMAL
-    s(7)/s(8) = THERMAL
-
-  Anomalous jump s(4)/s(5) = 12.4202
-  Max ratio s(1)/s(5) = 39.4683
-
-  Best surplus-ratio matches to mass ratios:
-    mu_e                 target=206.7682     best=s(0)/s(4) * s(2)/s(5)          miss=1.59%
-    tau_e                target=3477.2282    best=s(0)/s(5) * s(1)/s(5)          miss=14.26%
-    tau_mu               target=16.8170      best=s(3)/s(2) * s(3)/s(5)          miss=2.35%
-    charm_up             target=587.9629     best=s(3)/s(5) * s(3)/s(5)          miss=6.55%
-    top_up               target=79768.5185   best=s(0)/s(5) * s(0)/s(5)          miss=92.84%
-    strange_down         target=20           best=s(2)/s(1) * s(3)/s(5)          miss=0.64%
-    bottom_down          target=895.0749     best=s(1)/s(5) * s(3)/s(5)          miss=3.35%
-
-  Total outputs: 68
-======================================================================
-
-  Output: exp/surplus_ratio_matrix/out/results.json
-  Values: 68
-
-Running three_layer_a2...
-======================================================================
-  THREE-LAYER DECOMPOSITION OF A₂
-======================================================================
-
-  Terms:
-    197/144          = 1.368055
-    (1/12)π²         = 0.822467
-    -(1/2)π²ln2      = -3.420544
-    (3/4)ζ(3)        = 0.901542
-
-  Layers:
-    Modulus (β²):     -2.598077 (53.3%)
-    Layer 1 (β⁰ NT): 2.269598 (46.6%)
-    Layer 2 (β⁰ T):  0
-    Net A₂:          -0.328478
-    Cancellation:    94.9%
-======================================================================
-
-  Output: exp/three_layer_a2/out/results.json
-  Values: 13
-
-Running three_layer_a3...
-======================================================================
-  THREE-LAYER DECOMPOSITION OF A₃
-======================================================================
-
-  Layers:
-    Modulus β²:       -11.055131
-    Modulus β⁴:       -10.778135
-    Modulus total:    -21.833266 (48.6%)
-    Layer 1 (β⁰ NT): 23.014508 (51.3%)
-    Layer 2 (β⁰ T):  0
-    Net A₃:          1.181241
-    Cancellation:    99.7%
-    Largest term:    -226.516040
-======================================================================
-
-  Output: exp/three_layer_a3/out/results.json
-  Values: 21
-
-Running topology_moduli...
-======================================================================
-  TOPOLOGY-SPECIFIC MODULI
-======================================================================
-
-  Topology 81:
-    k         = 0.999993
-    1-k       = 0.000006
-    K(k)      = 7.033270
-    K(k)/π    = 2.238759
-    E(k)      = 1.012282
-    k'        = 0.003526
-    K(k')     = 1.570801
-    K/K'      = 4.477505
-    K/E       = 6.947935
-    Legendre miss = 1.224151%
-
-  Topology 83:
-    k         = 0.997130
-    1-k       = 0.002869
-    K(k)      = 3.971479
-    K(k)/π    = 1.264161
-    E(k)      = 1.018444
-    k'        = 0.075704
-    K(k')     = 1.573054
-    K/K'      = 2.524693
-    K/E       = 3.899555
-    Legendre miss = 0.850293%
-
-  E/K = 2/3 at k = 0.773900
-    E/K = 0.666847
-======================================================================
-
-  Output: exp/topology_moduli/out/results.json
-  Values: 29
-
-Running toroidal_activation...
-======================================================================
-  TOROIDAL ACTIVATION ENERGY CORRECTION
-======================================================================
-
-  E/K at k₈1 = 0.143927
-  E/K at k₈3 = 0.256439
-
-  Dopant E_a sph    E_a meas   Miss sph   Best form        E_a corr   Miss corr
+  Dopant  Site  Class      E_a sph    E_a corr   E_a meas   Miss sph   Miss corr
   ────────────────────────────────────────────────────────────────────────
-  P      158.8      45         252.9%     E/K_k83          40.7       9.4%
-  As     158.8      54         194.0%     pi/2K_k83        62.8       16.3%
-  Sb     158.8      43         269.3%     E/K_k83          40.7       5.2%
-  Bi     158.8      69         130.1%     K'/K_k83         62.9       8.8%
-  B      153.2      45         240.5%     E/K_k83          39.2       12.6%
-  Al     153.2      67         128.7%     K'/K_k83         60.6       9.4%
-  Ga     153.2      72         112.8%     K'/K_k83         60.6       15.6%
-  In     153.2      155        -1.1%      1-E/K_k81        131.1      15.3%
-  N      158.8      17         834.1%     E/K_k81          22.8       34.4%
+  Si     IN    DONOR         194.8       45.1          7    2683.9%     544.5%
+  Zn     IN    ACCEPTOR      177.1       41.0         47     276.9%     -12.7%
+  Mg     IN    ACCEPTOR      177.1       41.0         40     342.9%       2.5%
+  Cd     IN    ACCEPTOR      177.1       41.0         58     205.4%     -29.2%
 
-  Per-host modulus k_host(Si) from P: 0.995000
-  Target E/K ratio: 0.283353
-  Same k works for B? YES
-  B miss at k_host: -5.466655%
-
-  Total outputs: 204
+  Total outputs: 38
 ======================================================================
 
-  Output: exp/toroidal_activation/out/results.json
-  Values: 204
+  Output: exp/inp_doping/out/results.json
+  Values: 38
 
-Running validation...
+Running depth_threshold...
 ======================================================================
-  VALIDATION AGAINST KNOWN-GOOD VALUES
-======================================================================
-
-  [PASS] Surplus at outer_e=4: computed=0.164436 expected=0.164436 miss=0% (threshold=1.0%)
-  [PASS] Surplus at outer_e=5: computed=0.013239 expected=0.013239 miss=0.002000% (threshold=1.0%)
-  [PASS] k(donor 5, host 4): computed=0.080513 expected=0.080513 miss=0% (threshold=1.0%)
-  [PASS] k(acceptor 3, host 4): computed=1.887223 expected=1.887223 miss=0% (threshold=1.0%)
-  [PASS] E_a P in Si (meV): computed=158.811949 expected=158.800000 miss=0.007000% (threshold=5.0%)
-  [PASS] E_a B in Si (meV): computed=153.239600 expected=153.200000 miss=0.025000% (threshold=5.0%)
-  [PASS] Koide K leptons: computed=0.666660 expected=0.666660 miss=0% (threshold=0.1%)
-  [PASS] Bandgap pred outer_e=4 (meV): computed=4114.284353 expected=4114.200000 miss=0.002000% (threshold=5.0%)
-  [PASS] 1/α × 48/49: computed=137.027510 expected=137.027000 miss=0% (threshold=0.1%)
-
-  PASS: 9  FAIL: 0  SKIP: 0
-  ALL PASSED: True
+  DEPTH THRESHOLD FIX
 ======================================================================
 
-  Output: exp/validation/out/results.json
-  Values: 41
+  Host surplus (outer_e=4): 0.164436
+  Old threshold (surplus/2): 0.082218
+  New threshold (surplus):   0.164436
 
-Running zeta_subtraction...
-======================================================================
-  ZETA SUBTRACTION EXPERIMENT
+  outer_e  Old class    New class    Changed
+  ──────────────────────────────────────────
+  0        DEEP         DEEP
+  1        DEEP         DEEP
+  2        DEEP         DEEP
+  3        DEEP         ACCEPTOR     <<<
+  4        NEUTRAL      NEUTRAL
+  5        DEEP         DONOR        <<<
+  6        DEEP         DEEP
+  7        DEEP         DEEP
+  8        DEEP         DEEP
+
+  Classifications changed: 2
+
+  Total outputs: 39
 ======================================================================
 
-  Integral   Residual       Form       Predicted      Miss %
+  Output: exp/depth_threshold/out/results.json
+  Values: 39
+
+Running k_host_correlation...
+======================================================================
+  k_HOST CORRELATION WITH LATTICE CONSTANT
+======================================================================
+
+  Hosts with k_host: 7
+
+  Host       Lattice (pm)  k_host    E/K(k_host)
+  ──────────────────────────────────────────────────
+  Si           5.431000    0.995000    0.283228
+  Ge           5.658000    0.999900    0.184111
+  GaAs         5.653000    0.999900    0.184111
+  GaN          3.189000    0.999000    0.231506
+  SiC          3.073000    0.999000    0.231506
+  Diamond      3.567000    0.998000    0.251126
+  InP          5.869000    0.999000    0.231506
+
+  Correlation: NON_MONOTONE
+
+  Ratios to Si:
+  Host       k/k_Si        a/a_Si
+  ────────────────────────────────────
+  Ge         1.004924      1.041797
+  GaAs       1.004924      1.040876
+  GaN        1.004020      0.587184
+  SiC        1.004020      0.565825
+  Diamond    1.003015      0.656785
+  InP        1.004020      1.080648
+
+  Total outputs: 56
+======================================================================
+
+  Output: exp/k_host_correlation/out/results.json
+  Values: 56
+
+Running host_summary...
+======================================================================
+  HOST SUMMARY — MASTER TABLE FOR PHYS-70
+======================================================================
+
+  Host        outer_e  Surplus    Bandgap  k_host    E/K
   ──────────────────────────────────────────────────────────────
-  c81a       119.098699     K*pi       119.316627     0.182981
-  c81b       -13.932959     K^3        -13.916563     -0.117675
-  c81c       1.837770       K          1.834766       -0.163455
-  c83a       -0.834978      K^2/pi     -0.836764      0.213911
-  c83b       4.000380       E*pi       4.034198       0.845368
-  c83c       -2.508558      K^3        -2.505629      -0.116755
+  Si              4     0.164436     1120   0.995000   0.283228
+  Ge              4     0.164436      660   0.999900   0.184111
+  GaAs_Ga         3     0.310328     1424   0.999900   0.184111
+  GaAs_As         5     0.013239     1424        —        —
+  GaN_Ga          3     0.310328     3400   0.999000   0.231506
+  GaN_N           5     0.013239     3400        —        —
+  SiC             4     0.164436     3260   0.999000   0.231506
+  Diamond         4     0.164436     5470   0.998000   0.251126
+  InP_In          3     0.310328     1344   0.999000   0.231506
+  InP_P           5     0.013239     1344        —        —
 
-  Integrals processed: 6
+  Classification counts:
+    DONOR:    10
+    ACCEPTOR: 40
+    NEUTRAL:  10
+    DEEP:     30
+    Total:    90
+
+  Si dopant table (corrected E_a):
+  dop_e  Class      k          E_a sph    E_a corr
+  ──────────────────────────────────────────────────
+  0      ACCEPTOR     6.081373     1755.2      497.1
+  1      ACCEPTOR     3.177731      752.2      213.0
+  2      ACCEPTOR     2.693791      585.0      165.7
+  3      ACCEPTOR     1.887223      306.4       86.8
+  4      NEUTRAL             1          —          —
+  5      DONOR        0.080513      317.6       89.9
+  6      DEEP                —          —          —
+  7      DEEP                —          —          —
+  8      DEEP                —          —          —
+
+  Total outputs: 284
 ======================================================================
 
-  Output: exp/zeta_subtraction/out/results.json
-  Values: 25
-  
+  Output: exp/host_summary/out/results.json
+  Values: 284
+
+Running novel_dopants...
+======================================================================
+  NOVEL DOPANT CANDIDATES — E_a < 100 meV, NON-STANDARD
+======================================================================
+
+  Candidates found: 6
+
+  Host        dop_e  Class      E_a corr   E_a sph    k          Corrected?
+  ────────────────────────────────────────────────────────────────────
+  Ge             1    ACCEPTOR       81.6      443.3     3.177731    YES
+  Ge             2    ACCEPTOR       63.4      344.7     2.693791    YES
+  GaAs_Ga        1    ACCEPTOR       55.2      300.3     1.683812    YES
+  GaAs_Ga        5    DONOR          77.4      420.4     0.042662    YES
+  InP_In         1    ACCEPTOR       65.6      283.4     1.683812    YES
+  InP_In         5    DONOR          91.8      396.8     0.042662    YES
+
+  Total outputs: 43
+======================================================================
+
+  Output: exp/novel_dopants/out/results.json
+  Values: 43
+
+Program complete.

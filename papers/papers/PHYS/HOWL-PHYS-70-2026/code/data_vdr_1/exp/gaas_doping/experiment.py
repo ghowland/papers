@@ -9,15 +9,32 @@ from vdr import VDR
 from lib.experiment import Experiment
 from lib.channel import per_electron_surplus, activation_energy_thermal
 from lib.elliptic import elliptic_k_agm, elliptic_e_series
+from lib.k_host_scan import find_k_host, ek_at_k
 from lib.report import fmt, miss_pct
 
 
 def find_k_host(target_ek, pi_vdr):
-    """Scan k from 0.900 to 0.999 to find where E/K = target_ek."""
+    """Scan k: coarse 0.900-0.990 step 0.01, fine 0.990-0.9999 step 0.0001."""
     best_k = VDR(0)
     best_miss = VDR(1000000)
-    for ki in range(900, 1000):
+    # Coarse scan
+    for ki in range(900, 990, 10):
         k_test = VDR(ki, 1000)
+        k_sq = k_test * k_test
+        e_val, _ee = elliptic_e_series(k_sq, pi_vdr)
+        k_val, _ke = elliptic_k_agm(k_sq, pi_vdr)
+        ek = e_val / k_val
+        diff = ek - target_ek
+        if diff.to_fraction() < 0:
+            abs_diff = VDR(0) - diff
+        else:
+            abs_diff = diff
+        if abs_diff.to_fraction() < best_miss.to_fraction():
+            best_miss = abs_diff
+            best_k = k_test
+    # Fine scan
+    for ki in range(9900, 10000):
+        k_test = VDR(ki, 10000)
         k_sq = k_test * k_test
         e_val, _ee = elliptic_e_series(k_sq, pi_vdr)
         k_val, _ke = elliptic_k_agm(k_sq, pi_vdr)
@@ -132,10 +149,7 @@ class GaAsDopingExperiment(Experiment):
             k_host = find_k_host(target_ek, pi_vdr)
             results["k_host_ga"] = k_host
 
-            k_host_sq = k_host * k_host
-            e_h, _ee = elliptic_e_series(k_host_sq, pi_vdr)
-            k_h, _ke = elliptic_k_agm(k_host_sq, pi_vdr)
-            ek_host = e_h / k_h
+            ek_host = ek_at_k(k_host, pi_vdr)
             results["ek_host_ga"] = ek_host
 
             # Validate against all Ga-site dopants

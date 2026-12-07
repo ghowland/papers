@@ -9,6 +9,7 @@ from vdr import VDR
 from lib.experiment import Experiment
 from lib.channel import per_electron_surplus, activation_energy_thermal
 from lib.elliptic import elliptic_k_agm, elliptic_e_series
+from lib.k_host_scan import find_k_host, ek_at_k
 from lib.report import fmt, miss_pct
 
 
