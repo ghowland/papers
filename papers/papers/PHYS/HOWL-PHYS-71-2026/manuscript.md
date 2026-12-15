@@ -7,7 +7,7 @@
 
 **Date:** December, 2026
 
-**DOI:** 10.5281/zenodo.zzz
+**DOI:** 10.5281/zenodo.25224431
 
 **Domain:** QED / Sub-Standard-Model Theory / Measurement Theory
 
@@ -537,4 +537,354 @@ Five falsification channels are identified, three using existing experimental da
 **Central Statement:** The 2.035% gap between tree-level 1/α = 139.882 and CODATA 1/α = 137.036 is a toroidal probe limitation. The photon resolves D = 2 and cannot encode the toroidal fraction of the electromagnetic coupling. The toroidal fraction is 1/(C+1)² = 1/49 = 2.041%, matching the measured gap to 0.30%. The QED loop expansion decomposes into spherical, branching, and toroidal layers. The toroidal layer enters at four loops through the Laporta constants. The self-consistency of the decomposition is confirmed by exact g-2 series inversion. Everything from five primitives, one proven constant, zero free parameters.
 
 ---
+
+## Appendix C — Complete Three-Layer Term Tables
+
+### C.1 A₂ Individual Terms (Four Terms)
+
+| # | Term | Exact Coefficient | Layer | VDR Value | Sign |
+|---|---|---|---|---|---|
+| 1 | rational | 197/144 | Branching | +1.368056 | + |
+| 2 | π² | 1/12 | Spherical | +0.822467 | + |
+| 3 | π²ln(2) | −1/2 | Spherical | −3.420544 | − |
+| 4 | ζ(3) | 3/4 | Branching | +0.901543 | + |
+
+| Quantity | Value |
+|---|---|
+| Σ\|terms\| | 6.5126 |
+| \|Net A₂\| | 0.3285 |
+| Cancellation | 94.95% |
+| Spherical total | −2.5981 |
+| Branching total | +2.2696 |
+| Spherical fraction of \|sph\|+\|br\| | 53.37% |
+| Branching fraction of \|sph\|+\|br\| | 46.62% |
+
+### C.2 A₃ Individual Terms (Ten Terms)
+
+| # | Term | Exact Coefficient | Layer | VDR Value | Sign |
+|---|---|---|---|---|---|
+| 1 | rational | 28259/5184 | Branching | +5.4512 | + |
+| 2 | π² | 17101/810 | Spherical | +208.3705 | + |
+| 3 | π²ln(2) | −298/9 | Spherical | −226.5160 | − |
+| 4 | π⁴ | −239/2160 | Spherical | −10.7781 | − |
+| 5 | ζ(3) | 139/18 | Branching | +9.2826 | + |
+| 6 | ζ(5) | −215/24 | Branching | −9.2891 | − |
+| 7 | π²ζ(3) | 83/72 | Spherical | +13.6764 | + |
+| 8 | Li₄(1/2) | 100/3 | Branching | +17.2493 | + |
+| 9 | π²ln²(2) | −25/18 | Spherical | −6.5859 | − |
+| 10 | ln⁴(2) | 25/18 | Branching | +0.3206 | + |
+
+| Quantity | Value |
+|---|---|
+| Σ\|terms\| (all 10) | 507.52 |
+| \|Net A₃\| | 1.1812 |
+| Cancellation | 99.76% |
+| Spherical total | −21.8333 |
+| Branching total | +23.0145 |
+| Spherical fraction of \|sph\|+\|br\| | 48.68% |
+| Branching fraction of \|sph\|+\|br\| | 51.31% |
+
+### C.3 Layer Classification Rules
+
+A term belongs to a layer by its dominant geometric content:
+
+- **Spherical:** the term contains π raised to any power as a factor. This includes mixed terms such as π²ζ(3) and π²ln(2), because the π factor carries the angular channel geometry. The angular content is the structural contribution; the multiplier (ζ, ln, rational) modulates its amplitude.
+
+- **Branching:** the term contains no π factor. Its content is rational numbers, ζ values, polylogarithms, or powers of ln(2). These count radial shells, binary branching paths, and combinatorial weights of the DAG adjacency structure.
+
+- **Toroidal:** the term contains complete elliptic integrals K(k) or E(k) at moduli k > 0, or transcendental numbers algebraically independent of all polylogarithmic constants. Zero at loops 1–3. Nonzero from loop 4.
+
+The mixed term π²ln²(2) is classified as spherical because its geometric structure is angular (π² provides the rotation-plane content). The ln²(2) modulates the amplitude of the angular term via the binary branching depth. The reverse classification — branching with angular modulation — would be equally valid but is not used because the π factor is what determines whether the photon probe can resolve the term. All π-containing terms live in the flat plane that the D = 2 photon resolves.
+
+---
+
+## Appendix D — Cancellation Staircase
+
+### D.1 Per-Loop Cancellation Progression
+
+| Loop | \|Net\| | Σ\|terms\| | Cancellation | Leakage | Leakage Ratio to Previous |
+|---|---|---|---|---|---|
+| 1 | 0.5000 | 0.5000 | 0.00% | 100.00% | — |
+| 2 | 0.3285 | 6.5126 | 94.95% | 5.044% | — |
+| 3 | 1.1812 | 507.52 | 99.77% | 0.233% | 21.67 |
+| 4 | 1.9122 | — | — | — | — |
+
+A₁ has one term and no cancellation. A₄ contains the Laporta constants, which are not analytically decomposed into individual spherical/branching/toroidal terms in this paper; the total is known but the per-term decomposition requires the full analytical form with separated elliptic content.
+
+### D.2 Leakage Ratio and Integer Alphabet Candidates
+
+The leakage ratio A₂/A₃ = 5.044/0.233 = 21.67. Candidates tested:
+
+| Expression | Value | Miss from 21.67 |
+|---|---|---|
+| C(C+1)/2 = 6×7/2 | 21 | 3.19% |
+| 2C+C+1 | 19 | 14.1% |
+| C²/2 | 18 | 20.4% |
+| C(C−1)/2 | 15 | 44.5% |
+| 2C | 12 | 80.6% |
+| (C+1)²/C | 49/6 = 8.167 | 165% |
+| C+1 | 7 | 210% |
+| 1/sin²(π/8) | 6.828 | 217% |
+| π/β | 4 | 442% |
+
+C(C+1)/2 = 21 wins at 3.19% miss. This is the triangular number T₇, which counts the number of pairwise combinations of 7 items: C(7,2) = 21. The 7 items are the 7 channel types (6 gauge + 1 hierarchy). The interpretation: each loop order adds one complete set of pairwise channel-channel interactions to the radial restoring force. The total restoring force grows by the number of pairwise interactions per shell.
+
+The 3.19% miss is not explained by this paper. It may arise from the channels having unequal restoring contributions (the hierarchy channel contributes differently from the gauge channels), or from the per-term cancellation method not being the correct measure of the physical leakage.
+
+---
+
+## Appendix E — Elliptic Form Verification
+
+### E.1 The 48/49 Correction in Three Forms
+
+| Form | Expression | Value | Miss from 48/49 |
+|---|---|---|---|
+| Integer | 1 − 1/(C+1)² = 1 − 1/49 | 48/49 = 0.979591836734693 | 0.000% (exact) |
+| Elliptic K ratio | K(0)/K(0.282) = (π/2)/K(0.282) | 0.979602 | 0.001% |
+| Elliptic E/K | E(0.202)/K(0.202) | 0.979492 | 0.010% |
+
+### E.2 Modulus Interpretation
+
+The modulus k_α = 0.282 for the K ratio form is far from the near-singular Laporta moduli (k₈₁ = 0.9999, k₈₃ = 0.997). It describes a mildly eccentric ellipse. The electromagnetic coupling's toroidal departure from circularity is small — the channel is almost circular, with an eccentricity of 0.282.
+
+The modulus k = 0.202 for the E/K form is even smaller. E(k)/K(k) decreases from 1 at k = 0 (circle) toward 0 as k → 1 (pinched torus). At k = 0.202, E/K = 0.9795 — almost all of the circular period is traversed. Only 2% of the full coupling is in the toroidal wrap that the photon misses.
+
+Both moduli are computed from the equation E(k)/K(k) = 48/49 or K(0)/K(k) = 48/49, solved by VDR scan. They are not independent predictions — they are restatements of 48/49 in elliptic language. The physical content is the same: the toroidal miss is small and the channel geometry is almost circular at the U(1) scale.
+
+### E.3 Contrast with Semiconductor Moduli
+
+| System | Modulus k | E(k)/K(k) | Toroidal fraction |
+|---|---|---|---|
+| Fine-structure constant | 0.202–0.282 | 0.980 | 2% |
+| Si host lattice | 0.995 | 0.283 | 72% |
+| QED topology 83 | 0.997 | 0.256 | 74% |
+| QED topology 81 | 0.9999 | 0.144 | 86% |
+
+The fine-structure constant has a small toroidal fraction because the U(1) coupling is predominantly spherical (the photon channel is nearly circular). The semiconductor lattice has a large toroidal fraction because the covalent bond geometry is highly elongated (the electron channel in silicon is far from circular). The QED four-loop topologies have even larger toroidal fractions because they probe the substrate at a depth where the channel elongation is extreme.
+
+The same mathematical framework (complete elliptic integrals at specific moduli) describes all four systems. The modulus k parameterises the channel eccentricity at each scale. The substrate has one geometric mechanism (channel elongation) that manifests at different scales with different moduli.
+
+---
+
+## Appendix F — Per-Particle Dimensional Resolution Table
+
+Extended from [@HOWL-PHYS-67-2026] with probe implications.
+
+| Particle | Gauge Content | N_max | D | Integer? | Toroidal Visibility |
+|---|---|---|---|---|---|
+| Quark | SU(3)×SU(2)×U(1) | 3 | 3.000 | YES | Full (D matches observer) |
+| Gluon | SU(3) | 3 | 3.000 | YES | Full (confined) |
+| Electron | SU(2)×U(1) | 2 | 2.562 | NO | Partial (fractional D) |
+| Neutrino | SU(2)×U(1) | 2 | 2.562 | NO | Partial (fractional D) |
+| Muon | SU(2)×U(1) | 2 | 2.562 | NO | Partial (above 22 MeV crossover) |
+| W boson | SU(2) | 2 | 2.562 | NO | Partial |
+| Z boson | SU(2)×U(1) | 2 | 2.562 | NO | Partial |
+| Photon | U(1) | 1 | 2.000 | YES | None (flat probe) |
+| Higgs | singlet | 0 | 0 | YES* | Via couplings only |
+| Atom | All (via quarks) | 3 | 3.000 | YES | Full |
+
+*Higgs D = 0 from own quantum numbers; couples to all massive particles through interactions.
+
+The column "Toroidal Visibility" classifies how much of the toroidal sector each particle can resolve as a probe. The photon (D = 2, flat) sees none. The electron and muon (D ≈ 2.56, fractional) see a fraction — they resolve the toroidal wrap partially because their dimension exceeds 2 but does not reach 3. Quarks and gluons (D = 3, integer) resolve the full toroidal sector within their confinement volume.
+
+The 22 MeV crossover ([@HOWL-PHYS-66-2026] Section 6.4) is the energy at which a probe begins to resolve the toroidal sector. The electron (m = 0.511 MeV) is below this threshold — it probes the vacuum's spherical sector. The muon (m = 105.7 MeV) is above it — it probes the toroidal sector. This distinction is relevant to the muon g-2 discrepancy (Section 12.5 of the main paper).
+
+---
+
+## Appendix G — Cross-Topology Structure at Four Loops
+
+### G.1 Laporta Master Integral Magnitudes
+
+| Integral | Topology | Magnitude | Modulus k |
+|---|---|---|---|
+| C81a | 81 | 116.695 | 0.999994 |
+| C81b | 81 | 8.748 | 0.999994 |
+| C81c | 81 | 0.236 | 0.999994 |
+| C83a | 83 | 2.771 | 0.997130 |
+| C83b | 83 | 0.808 | 0.997130 |
+| C83c | 83 | 0.435 | 0.997130 |
+
+Within-topology convergence: three independent integrals within each topology converge to the same modulus. Topology 81 spread: 167 ppb. Topology 83 spread: 25 ppm. The convergence confirms each topology has a single characteristic modulus — it is one geometric object, not three independent coincidences.
+
+### G.2 Cross-Topology Ratios
+
+| Ratio | Value | PCTRM Expression | Miss |
+|---|---|---|---|
+| C81a/C83a | 42.110 | C×(C+1) + β/(C+1) = 42.112 | 0.005% |
+| C81a/C81b | 13.338 | −40/3 = −13.333 (magnitude) | 0.043% |
+| C83a/C83b | 3.429 | −24/7 = −3.429 (magnitude) | 0.052% |
+| C83b/C83c | 1.858 | 13/7 = 1.857 | 0.067% |
+
+The cross-topology ratio C81a/C83a = 42.11 ≈ C(C+1) = 42. The refined expression C(C+1) + β/(C+1) = 42 + π/28 = 42.112 matches at 0.005%. The within-topology ratios involve 7 = C+1 and 13 = modified SU(2) beta numerator in their denominators. The Feynman diagram internal structure is encoded in the PCTRM gauge constants.
+
+### G.3 Topology Modulus Structural Expressions (Status)
+
+[@HOWL-PHYS-69-2026] reports:
+
+    1 − k₈₁ ≈ β³ × sin⁴(π/8) × C⁻² (miss 0.48%)
+    1 − k₈₃ ≈ β × sin³(π/8) × C⁻¹ × 7 (miss 0.29%)
+
+The VDR experiments in this paper find that the computed expressions give values that differ from the actual 1 − k values by factors of 46.4 (topology 81) and 17.9 (topology 83). The source of the discrepancy is unresolved. Possible causes: (a) the exponents in the published formulas use a different convention for sin(π/8) vs sin²(π/8); (b) additional multiplicative factors are present in the full PHYS-69 computation that were not captured in the compact formula transcription; (c) the formulas apply to different quantities than 1 − k (such as K(k)/π − 1 or the complementary modulus k'). Resolution requires checking against the full PHYS-69 VDR experiment outputs.
+
+---
+
+## Appendix H — The A₄ Toroidal Prediction in Detail
+
+### H.1 The Expression
+
+    A₄ = −(13/8) × K(k_host) / π
+
+where K is the complete elliptic integral of the first kind, k_host = 0.995 is the silicon host modulus from [@HOWL-PHYS-69-2026], and 13/8 is a gauge-weighted normalisation.
+
+### H.2 Component Origin
+
+| Factor | Value | Origin |
+|---|---|---|
+| 13 | integer | Modified SU(2) beta coefficient numerator: b₂' = −13/6 |
+| 8 | integer | Loop normalisation in β units: 8 = 2π/β |
+| K(0.995) | 3.6969 | Complete elliptic integral at Si host modulus |
+| π | 3.14159 | Spherical period (denominator converts toroidal to spherical units) |
+| K(0.995)/π | 1.1766 | Ratio of toroidal to spherical periods |
+
+### H.3 Why k_host = 0.995
+
+The modulus k_host = 0.995 appears in both the semiconductor activation energy correction ([@HOWL-PHYS-69-2026]) and the four-loop QED coefficient. In the semiconductor context, k_host is the modulus at which E(k)/K(k) × E_a(spherical) matches the measured activation energy for phosphorus donors in silicon. In the QED context, it is the modulus at which −(13/8)K(k)/π matches A₄.
+
+The same modulus governing two different physical systems (semiconductor doping and four-loop QED) is the central cross-domain connection of the toroidal sector. Both systems probe the channel geometry at a scale where the circular approximation breaks down. The silicon lattice breaks circularity through its covalent bond geometry. The four-loop QED integral breaks circularity through its diagram topology. Both arrive at k ≈ 0.995 because the substrate's channel geometry has a characteristic eccentricity at this scale.
+
+The near-equality k_host ≈ k₈₃ (0.995 vs 0.997, within 0.2%) connects the semiconductor energy scale to QED topology 83. The distinction between k_host and k₈₃ may arise from the Si lattice imposing a slightly different boundary condition than the QED vacuum, or from the Q50 precision of the elliptic computation in the VDR experiment framework.
+
+---
+
+## Appendix I — Connection to the D/K Programme
+
+### I.1 K Corrections Across Domains
+
+| Quantity | D% | K% | K Source |
+|---|---|---|---|
+| 1/α₂ (SU(2) coupling) | 99.989 | 0.011 | [@HOWL-PHYS-65-2026] |
+| 1/α_em at q² = 0 | 97.965 | 2.035 | This paper |
+| 1/α₁ (U(1) coupling) | 97.37 | 2.63 | [@HOWL-PHYS-65-2026] |
+| α_em at M_Z | 91.5 | 8.5 | [@HOWL-PHYS-65-2026] |
+| GPS net time shift | 86.4 | 13.6 | [@HOWL-PHYS-44-2026] |
+| GR (18 classical tests) | 89 | 11 | [@HOWL-PHYS-44-2026] |
+
+### I.2 K Ordering and Probe Dimension
+
+The K ordering K(α₂) ≪ K(α_em) < K(α₁) has a probe-dimension interpretation:
+
+- **K(α₂) = 0.011%.** The SU(2) coupling is measured through weak processes that use W/Z bosons as the effective probe. The W/Z resolve D ≈ 2.56. They see almost all of the toroidal sector. The toroidal miss is minimal.
+
+- **K(α_em) = 2.035%.** The electromagnetic coupling is measured through photon-mediated processes. The photon resolves D = 2. It misses the toroidal sector.
+
+- **K(α₁) = 2.63%.** The U(1) hypercharge coupling includes the GUT normalisation factor 5/3, which amplifies the toroidal miss. U(1) is the most purely spherical gauge group (D = 2, flat, zero curvature), so it misses the most toroidal content.
+
+The K ordering is the dimensional ordering of the measurement probes: higher-D probes produce smaller K corrections because they resolve more of the toroidal sector.
+
+### I.3 K at M_Z
+
+At the Z pole (q² = M_Z²), K(α_em) grows from 2.035% to 8.5%. In the SM, this is the running of α from 1/137 to 1/128. In PCTRM, the running has two components:
+
+(a) The probe energy increases. At higher q², the virtual photon resolves shorter distances and begins to penetrate the toroidal structure of the vacuum. The toroidal visibility increases.
+
+(b) Genuine running from the quiver perturbation at higher energy shells. The perturbation at higher energy probes deeper into the substrate, encountering more remainder overflow.
+
+Both components are real. The D/K decomposition separates them. The D component (tree-level, frozen geometry) stays at 1/α_tree = 139.882 at all energies. The K component grows with energy because both the toroidal visibility and the perturbative corrections increase.
+
+---
+
+## Appendix J — The Chiral Plane Connection
+
+### J.1 The Electron's Fractional Dimension
+
+The electron resolves D = (1+√17)/2 ≈ 2.562 from its gauge content SU(2)×U(1) with N_max = 2. The photon resolves D = 2. The gap is Δ = D_electron − D_photon = (√17−3)/2 ≈ 0.562.
+
+### J.2 The Chiral Plane as Toroidal Wrap
+
+The fractional excess Δ ≈ 0.562 is the structure the photon cannot probe. It lies between D = 2 (a flat plane) and D = 3 (a volume). A structure that has more content than a plane but does not complete a volume is geometrically a torus: a surface that wraps back on itself without filling three-dimensional space.
+
+The chiral plane — the rotation plane in which left-handed and right-handed electrons are distinguished — lives in this fractional excess. The photon cannot access it because photon resolution is flat (D = 2). The W and Z bosons resolve D ≈ 2.56 (same fractional dimension as the electron) and therefore can access the chiral plane. This is why QED conserves parity (the photon does not see the chiral distinction) while the weak interaction violates parity (the W/Z operate in the chiral plane).
+
+### J.3 Toroidal Nature of the Chiral Plane
+
+A toroidal topology is the natural geometry for the fractional excess. The torus has the property of being a 2D surface (consistent with the electron's dimensional baseline of D = 2) that wraps in a direction requiring D > 2 to resolve (consistent with the fractional excess Δ = 0.56). The wrap direction is the chiral direction.
+
+The photon passes through the toroidal structure but cannot trace the closed loop. It sees the electron's position in the flat transverse plane but cannot resolve the wrap. The weak bosons share the electron's fractional dimension and can resolve the wrap — they distinguish the two orientations of the torus (left-handed and right-handed).
+
+This connects the toroidal probe limitation on α (this paper) to the parity violation structure of the SM ([@HOWL-PHYS-67-2026]). Both arise from the same geometric fact: the photon resolves D = 2 and the toroidal wrap lives in D > 2.
+
+---
+
+## Appendix K — Experimental Data Available for Next Steps
+
+### K.1 α(M_Z) Direct Measurements
+
+| Source | Method | 1/α(M_Z²) | Uncertainty | Probe |
+|---|---|---|---|---|
+| LEP (dispersion) | e⁺e⁻ → hadrons + theory | 128.940 | ±0.048 | Photon (D = 2) |
+| LEP OPAL (direct) | Bhabha scattering t-dependence | 128.936 | ±0.046 | Photon (D = 2) |
+| FCC-ee (planned) | Muon asymmetry near Z pole | — | ±0.003 (target) | Z-mediated (D ≈ 2.56) |
+
+All existing measurements use photon-mediated processes. The FCC-ee muon asymmetry method is the first proposed measurement that uses a D > 2 probe process. If it returns a value of 1/α(M_Z) that differs systematically from the photon-based extrapolation, the difference is a candidate toroidal signal.
+
+### K.2 Muon g-2 Status
+
+| Source | a_μ × 10¹¹ | Probe Basis |
+|---|---|---|
+| Experiment (Fermilab Run 1-6) | 116592059(22) | Direct muon precession |
+| SM WP2020 (dispersive HVP) | 116591810(43) | e⁺e⁻ data (photon, D = 2) |
+| SM (lattice HVP, BMW+) | ~116592010(40) | Lattice (no probe limitation) |
+| Δa_μ (dispersive) | 249(48) | 5.1σ tension |
+| Δa_μ (lattice) | 42(42) | 1.0σ, no tension |
+
+The dispersive-lattice HVP discrepancy is the difference between computing the hadronic vacuum polarisation from photon-mediated e⁺e⁻ → hadrons data (D = 2 probe) and computing it directly on the lattice (no probe limitation). The discrepancy is a candidate toroidal signal: the lattice sees the toroidal sector of the hadronic vacuum that the photon-based data cannot encode.
+
+### K.3 Semiconductor Activation Energies (Multi-Host)
+
+| Host | Dopant | Type | E_a measured (meV) | E_a hydrogenic (meV) | Ratio |
+|---|---|---|---|---|---|
+| Si | P | donor | 45 | 31.3 (Faulkner) | 1.44 |
+| Si | B | acceptor | 45 | — | — |
+| Ge | P | donor | 12.0 | 9.8 (EMT) | 1.22 |
+| Ge | As | donor | 14.2 | 9.8 | 1.45 |
+| Ge | B | acceptor | 10.4 | — | — |
+| GaAs | Si (Ga site) | donor | 5.84 | 5.83 (EMT) | 1.00 |
+| GaAs | Ge (Ga site) | donor | 6.0 | 5.83 | 1.03 |
+| Diamond | B | acceptor | 370 | — | — |
+| Diamond | P | donor | 600 | — | — |
+| Diamond | N | donor | 1700 | — | — |
+
+The ratio E_a(measured)/E_a(hydrogenic) varies systematically across hosts. GaAs ratios are near 1.0 (the spherical model works — the toroidal correction is negligible because the large dielectric constant spreads the electron orbit beyond the toroidal bond geometry). Si ratios are ~1.4 (significant toroidal correction). Diamond ratios cannot be computed from the hydrogenic model because all dopants are deep.
+
+The prediction for the multi-host k_host experiment: k_host should decrease (correction approaches 1, model works better) as the dielectric constant increases (ε_GaAs = 12.9, ε_Si = 11.7, ε_Ge = 16.0). Ge is the test: ε_Ge > ε_Si, so k_host(Ge) should be less than k_host(Si) = 0.995, meaning the toroidal correction is smaller in Ge than in Si. The measured activation energies for Ge dopants (all shallower than Si dopants) are consistent with this prediction.
+
+---
+
+## Appendix L — Notation and Acronym Reference
+
+| Symbol | Definition | First Appearance |
+|---|---|---|
+| PCTRM | Planck Cell-Tick Remainder Model | Section 1.1 |
+| SM | Standard Model of particle physics | Section 1.1 |
+| DAG | Directed Acyclic Graph (the substrate topology) | Section 1.1 |
+| VDR | Value, Denominator, Remainder (exact arithmetic system) | Section 8 |
+| CKW | Coffman-Kundu-Wootters (tangle inequality) | Section 1.2 |
+| β | π/4, the L1/L2 metric conversion factor | Section 1.2 |
+| C | Channel ceiling = 6 | Section 1.2 |
+| N_max | Largest gauge index a particle carries | Section 1.2 |
+| D | Resolved spatial dimension from C(D,2) = N_max | Section 1.2 |
+| K correction | The fraction of a quantity that is tick-dependent (not frozen geometry) | Section 1.2 |
+| D correction | The fraction of a quantity that is frozen geometry (tick-independent) | Section 1.2 |
+| α | Fine-structure constant, α ≈ 1/137 | Section 1.3 |
+| α_tree | Tree-level α from PCTRM: 1/α_tree = 3/sin⁴(π/8) | Section 1.3 |
+| A_n | Mass-independent QED coefficient at n-loop order | Section 6 |
+| K(k) | Complete elliptic integral of the first kind at modulus k | Section 4.4 |
+| E(k) | Complete elliptic integral of the second kind at modulus k | Section 5.4 |
+| k₈₁ | Topology-81 modulus = 0.999994 | Section 6.3 |
+| k₈₃ | Topology-83 modulus = 0.997130 | Section 6.3 |
+| k_host | Per-host semiconductor toroidal modulus (Si: 0.995) | Appendix E.3 |
+| HVP | Hadronic vacuum polarisation | Section 12.5 |
+| FCC-ee | Future Circular Collider (electron-positron mode) | Section 11.1 |
+| Li₄(1/2) | Polylogarithm of order 4 at argument 1/2 | Section 6.2 |
+| CODATA | Committee on Data for Science and Technology (fundamental constants) | Section 1.3 |
 

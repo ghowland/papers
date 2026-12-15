@@ -1,6 +1,6 @@
 # HOWL Papers Audit Report
 
-**Generated:** 2026-12-15 05:52:17 UTC
+**Generated:** 2026-12-15 05:56:16 UTC
 
 ## Summary
 
@@ -8,7 +8,7 @@
 - **Valid:** 251
 - **Invalid:** 4
 - **Total Errors:** 5
-- **Total Warnings:** 566
+- **Total Warnings:** 563
 
 ## By Subject
 
@@ -33,8 +33,8 @@
 
 ## By Status
 
-- **Published (has DOI):** 250
-- **Draft (stub .zzz):** 5
+- **Published (has DOI):** 251
+- **Draft (stub .zzz):** 4
 
 ## Validation Issues
 

@@ -1,0 +1,130 @@
+{
+  "created": "2026-12-15T05:55:59.258921+00:00",
+  "modified": "2026-12-15T05:55:59.371978+00:00",
+  "id": 25224431,
+  "conceptrecid": "25224430",
+  "metadata": {
+    "title": "The Toroidal Probe Limitation on the Fine-Structure Constant",
+    "publication_date": "2026-04",
+    "description": "Paternal Operationalism: A Philosophy Born from Necessity\n\nThe Five Pillars and Their Distinction from Established Frameworks\n\nPaternal Operationalism emerged from forty-three years of operational practice under a singular constraint: the immediate responsibility to provide for dependent children. Unlike most philosophical frameworks that begin with abstract principles and derive applications to reality, this philosophy inverts the traditional approach\u2014it starts with concrete necessity and extracts principles from what actually works.\n\nThe foundational axiom is deceptively simple: \"I am a man with children to feed.\" This statement establishes a unique philosophical position between two extremes. Kings, who control everything and have others provide for them, can afford the luxury of detachment from outcomes. Slaves, who control nothing and cannot change their circumstances, must accept powerlessness. A man with children occupies the middle ground\u2014he controls some things but not everything, cannot afford detachment because his children's hunger is physically real, and cannot accept powerlessness because he possesses the capability to provide. This is the position where philosophy must demonstrate practical efficacy rather than theoretical elegance.\n\nPackage Contents:\n* `manuscript.md`: Paper\n* `README.md`: Overview\n\n**Status:** Architectural Blueprint for Independent Implementation",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Howland, Geoffrey",
+        "affiliation": "Independent Researcher",
+        "orcid": "0009-0009-7752-341X"
+      }
+    ],
+    "contributors": [
+      {
+        "name": "Howland, Geoffrey",
+        "affiliation": "Independent Researcher",
+        "type": "ContactPerson"
+      },
+      {
+        "name": "Claude Opus 4.6",
+        "affiliation": "Anthropic PBC",
+        "type": "Researcher"
+      }
+    ],
+    "keywords": [
+      "HOWL framework",
+      "howland archive",
+      "physics"
+    ],
+    "subjects": [
+      {
+        "term": "Computer Science",
+        "identifier": "https://id.loc.gov/authorities/subjects/sh89003285",
+        "scheme": "url"
+      },
+      {
+        "term": "Information Theory",
+        "identifier": "https://id.loc.gov/authorities/subjects/sh85066288",
+        "scheme": "url"
+      },
+      {
+        "term": "Philosophy of Science",
+        "identifier": "https://id.loc.gov/authorities/subjects/sh85101258",
+        "scheme": "url"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/ghowland/papers/tree/main/papers/papers/papers/PHYS/HOWL-PHYS-71-2026",
+        "relation": "isSupplementedBy",
+        "resource_type": "software",
+        "scheme": "url"
+      }
+    ],
+    "version": "1.0",
+    "language": "eng",
+    "license": "cc-zero",
+    "imprint_publisher": "Zenodo",
+    "communities": [
+      {
+        "identifier": "howland-archive"
+      },
+      {
+        "identifier": "zenodo"
+      }
+    ],
+    "notes": "HOWL ARCHIVE PAPER - Registry ID: HOWL-PHYS-71-2026.\n\nDependencies: HOWL Foundation Only.",
+    "method": "Dependencies: HOWL Foundation Only.",
+    "upload_type": "publication",
+    "publication_type": "article",
+    "prereserve_doi": {
+      "doi": "10.5281/zenodo.25224431",
+      "recid": 25224431
+    }
+  },
+  "title": "The Toroidal Probe Limitation on the Fine-Structure Constant",
+  "links": {
+    "self": "https://zenodo.org/api/deposit/depositions/25224431",
+    "html": "https://zenodo.org/deposit/25224431",
+    "badge": "https://zenodo.org/badge/doi/.svg",
+    "files": "https://zenodo.org/api/deposit/depositions/25224431/files",
+    "bucket": "https://zenodo.org/api/files/8408156f-6215-42d6-823f-0ee139dcf3f0",
+    "thumb250": "https://zenodo.org/record/25224431/thumb250",
+    "thumbs": {
+      "10": "https://zenodo.org/record/25224431/thumb10",
+      "50": "https://zenodo.org/record/25224431/thumb50",
+      "100": "https://zenodo.org/record/25224431/thumb100",
+      "250": "https://zenodo.org/record/25224431/thumb250",
+      "750": "https://zenodo.org/record/25224431/thumb750",
+      "1200": "https://zenodo.org/record/25224431/thumb1200"
+    },
+    "latest_draft": "https://zenodo.org/api/deposit/depositions/25224431",
+    "latest_draft_html": "https://zenodo.org/deposit/25224431",
+    "publish": "https://zenodo.org/api/deposit/depositions/25224431/actions/publish",
+    "edit": "https://zenodo.org/api/deposit/depositions/25224431/actions/edit",
+    "discard": "https://zenodo.org/api/deposit/depositions/25224431/actions/discard",
+    "newversion": "https://zenodo.org/api/deposit/depositions/25224431/actions/newversion"
+  },
+  "record_id": 25224431,
+  "owner": 1539729,
+  "files": [
+    {
+      "id": "8377914c-95ec-45f5-87a2-1b254227a7e8",
+      "filename": "HOWL-PHYS-71-2026.zip",
+      "filesize": 479548,
+      "checksum": "00861beaccf59b830fd94f9407cd4c6e",
+      "links": {
+        "self": "https://zenodo.org/api/deposit/depositions/25224431/files/8377914c-95ec-45f5-87a2-1b254227a7e8",
+        "download": "https://zenodo.org/api/records/25224431/draft/files/HOWL-PHYS-71-2026.zip/content"
+      }
+    },
+    {
+      "id": "9e393eac-1eff-4ae5-a4be-ce257a0c9aba",
+      "filename": "!manuscript.pdf",
+      "filesize": 97846,
+      "checksum": "41a8d9d351198d2121016811b5ae94dc",
+      "links": {
+        "self": "https://zenodo.org/api/deposit/depositions/25224431/files/9e393eac-1eff-4ae5-a4be-ce257a0c9aba",
+        "download": "https://zenodo.org/api/records/25224431/draft/files/!manuscript.pdf/content"
+      }
+    }
+  ],
+  "state": "unsubmitted",
+  "submitted": false
+}
