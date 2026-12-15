@@ -193,6 +193,7 @@
 | **[HOWL-VDR-33-2026](papers/papers/VDR/HOWL-VDR-33-2026/manuscript.md)** | **VDR-LLM-Prolog: The Compound Architecture Performance Gains** | Exact Integer Arithmetic as Foundation for Complete LLM System Redesign. |
 | **[HOWL-VDR-34-2026](papers/papers/VDR/HOWL-VDR-34-2026/manuscript.md)** | **Why Exact Integer Arithmetic Changes Everything About LLM Systems** | A Mechanical Accounting of Compound Performance Gains from Arithmetic Through Silicon. |
 | **[HOWL-VDR-35-2026](papers/papers/VDR/HOWL-VDR-35-2026/manuscript.md)** | **VDR-LLM-Prolog Integer GPU Compute Stack: VDRProlog** | A GPU Compute Architecture for Exact Integer Inference, Knowledge Operations, and Autonomous Session Management. |
+| **[HOWL-VDR-36-2026](papers/papers/VDR/HOWL-VDR-36-2026/manuscript.md)** | **Integer GPU Architecture Using VDR** | Same Transistor Count, Superior Performance. |
 
 ---
 
