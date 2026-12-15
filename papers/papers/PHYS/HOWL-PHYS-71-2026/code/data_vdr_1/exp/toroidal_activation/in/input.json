@@ -1,0 +1,30 @@
+{
+  "data": {},
+  "import": {
+    "pi_num": {"exp": "codata", "type": "in", "name": "pi_num"},
+    "ceiling": {"exp": "codata", "type": "in", "name": "ceiling"},
+    "e_channel": {"exp": "codata", "type": "in", "name": "e_channel_num"},
+    "r_budget": {"exp": "codata", "type": "in", "name": "r_budget"},
+    "beta_squared": {"exp": "codata", "type": "in", "name": "beta_squared"},
+    "beta": {"exp": "codata", "type": "in", "name": "beta"},
+    "k81_extracted": {"exp": "codata", "type": "in", "name": "k81_extracted"},
+    "k83_extracted": {"exp": "codata", "type": "in", "name": "k83_extracted"},
+    "bandgap_si": {"exp": "codata", "type": "in", "name": "bandgap_si"},
+    "bandgap_ge": {"exp": "codata", "type": "in", "name": "bandgap_ge"},
+    "bandgap_gaas": {"exp": "codata", "type": "in", "name": "bandgap_gaas"},
+    "bandgap_gan": {"exp": "codata", "type": "in", "name": "bandgap_gan"},
+    "bandgap_diamond": {"exp": "codata", "type": "in", "name": "bandgap_diamond"},
+    "bandgap_inp": {"exp": "codata", "type": "in", "name": "bandgap_inp"},
+    "bandgap_sic4h": {"exp": "codata", "type": "in", "name": "bandgap_sic4h"},
+    "ea_si_p": {"exp": "codata", "type": "in", "name": "ea_si_p"},
+    "ea_si_as": {"exp": "codata", "type": "in", "name": "ea_si_as"},
+    "ea_si_sb": {"exp": "codata", "type": "in", "name": "ea_si_sb"},
+    "ea_si_bi": {"exp": "codata", "type": "in", "name": "ea_si_bi"},
+    "ea_si_b": {"exp": "codata", "type": "in", "name": "ea_si_b"},
+    "ea_si_al": {"exp": "codata", "type": "in", "name": "ea_si_al"},
+    "ea_si_ga": {"exp": "codata", "type": "in", "name": "ea_si_ga"},
+    "ea_si_in": {"exp": "codata", "type": "in", "name": "ea_si_in"},
+    "ea_si_n_shallow": {"exp": "codata", "type": "in", "name": "ea_si_n_shallow"},
+    "ea_si_se": {"exp": "codata", "type": "in", "name": "ea_si_se"}
+  }
+}

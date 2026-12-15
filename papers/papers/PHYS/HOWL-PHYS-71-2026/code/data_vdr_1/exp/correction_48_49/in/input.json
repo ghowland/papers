@@ -1,0 +1,17 @@
+{
+  "data": {},
+  "import": {
+    "pi_num": {"exp": "codata", "type": "in", "name": "pi_num"},
+    "alpha_tree_inv": {"exp": "codata", "type": "in", "name": "alpha_tree_inv_3_over_sin4"},
+    "alpha_inv_codata": {"exp": "codata", "type": "in", "name": "alpha_inv_codata"},
+    "correction_48_49": {"exp": "codata", "type": "in", "name": "correction_48_49"},
+    "ceiling": {"exp": "codata", "type": "in", "name": "ceiling"},
+    "ceiling_plus_one": {"exp": "codata", "type": "in", "name": "ceiling_plus_one"},
+    "beta": {"exp": "codata", "type": "in", "name": "beta"},
+    "beta_squared": {"exp": "codata", "type": "in", "name": "beta_squared"},
+    "sin2_pi8": {"exp": "codata", "type": "in", "name": "sin2_pi8_num"},
+    "k81_extracted": {"exp": "codata", "type": "in", "name": "k81_extracted"},
+    "k83_extracted": {"exp": "codata", "type": "in", "name": "k83_extracted"},
+    "a4_total": {"exp": "codata", "type": "in", "name": "a4_total"}
+  }
+}

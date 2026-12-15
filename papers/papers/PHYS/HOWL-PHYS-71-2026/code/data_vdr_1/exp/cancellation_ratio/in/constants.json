@@ -1,0 +1,12 @@
+{
+  "data": {},
+  "import": {
+    "leakage_pct_a2": {"exp": "a2_three_layer", "type": "out", "name": "leakage_pct"},
+    "leakage_pct_a3": {"exp": "a3_three_layer", "type": "out", "name": "leakage_pct"},
+    "ceiling": {"exp": "codata", "type": "out", "name": "ceiling"},
+    "ceiling_plus_one": {"exp": "codata", "type": "out", "name": "ceiling_plus_one"},
+    "beta": {"exp": "codata", "type": "out", "name": "beta"},
+    "sin2_pi8_num": {"exp": "codata", "type": "out", "name": "sin2_pi8_num"},
+    "pi_num": {"exp": "codata", "type": "out", "name": "pi_num"}
+  }
+}

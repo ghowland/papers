@@ -1,0 +1,19 @@
+{
+  "data": {
+    "ea_si_p": {"v": 45, "d": 1, "r": 0},
+    "ea_si_as": {"v": 54, "d": 1, "r": 0},
+    "ea_si_sb": {"v": 43, "d": 1, "r": 0},
+    "ea_si_bi": {"v": 69, "d": 1, "r": 0},
+    "ea_si_b": {"v": 45, "d": 1, "r": 0},
+    "ea_si_al": {"v": 67, "d": 1, "r": 0},
+    "ea_si_ga": {"v": 72, "d": 1, "r": 0},
+    "ea_si_in": {"v": 155, "d": 1, "r": 0},
+    "ea_si_n_shallow": {"v": 17, "d": 1, "r": 0},
+    "ea_si_n_deep": {"v": 189, "d": 1, "r": 0},
+    "ea_si_se": {"v": 250, "d": 1, "r": 0},
+    "ea_si_o_thermal": {"v": 70, "d": 1, "r": 0},
+    "effmass_si_cb_electron": {"v": 1080, "d": 1000, "r": 0},
+    "effmass_si_vb_heavy_hole": {"v": 537, "d": 1000, "r": 0}
+  }
+}
+

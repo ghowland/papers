@@ -1,0 +1,13 @@
+{
+  "data": {},
+  "import": {
+    "alpha_inv_tree": {"exp": "alpha_tree", "type": "out", "name": "alpha_inv_tree"},
+    "alpha_inv_codata": {"exp": "alpha_tree", "type": "out", "name": "alpha_inv_codata"},
+    "residual": {"exp": "alpha_48_49", "type": "out", "name": "residual"},
+    "pi_num": {"exp": "codata", "type": "out", "name": "pi_num"},
+    "a1_schwinger": {"exp": "codata", "type": "out", "name": "a1_schwinger"},
+    "net_a2": {"exp": "a2_three_layer", "type": "out", "name": "net_a2"},
+    "net_a3": {"exp": "a3_three_layer", "type": "out", "name": "net_a3"},
+    "a4_total": {"exp": "codata", "type": "out", "name": "a4_total"}
+  }
+}

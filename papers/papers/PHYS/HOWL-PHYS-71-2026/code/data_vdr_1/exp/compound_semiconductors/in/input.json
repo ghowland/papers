@@ -1,0 +1,23 @@
+{
+  "data": {
+    "gaas_site_ga_outer": {"v": 3, "d": 1, "r": 0},
+    "gaas_site_as_outer": {"v": 5, "d": 1, "r": 0},
+    "gan_site_ga_outer": {"v": 3, "d": 1, "r": 0},
+    "gan_site_n_outer": {"v": 5, "d": 1, "r": 0},
+    "inp_site_in_outer": {"v": 3, "d": 1, "r": 0},
+    "inp_site_p_outer": {"v": 5, "d": 1, "r": 0},
+    "znse_site_zn_outer": {"v": 2, "d": 1, "r": 0},
+    "znse_site_se_outer": {"v": 6, "d": 1, "r": 0},
+    "cdte_site_cd_outer": {"v": 2, "d": 1, "r": 0},
+    "cdte_site_te_outer": {"v": 6, "d": 1, "r": 0}
+  },
+  "import": {
+    "ceiling": {"exp": "codata", "type": "in", "name": "ceiling"},
+    "e_channel": {"exp": "codata", "type": "in", "name": "e_channel_num"},
+    "r_budget": {"exp": "codata", "type": "in", "name": "r_budget"},
+    "beta_squared": {"exp": "codata", "type": "in", "name": "beta_squared"},
+    "bandgap_gaas": {"exp": "codata", "type": "in", "name": "bandgap_gaas"},
+    "bandgap_gan": {"exp": "codata", "type": "in", "name": "bandgap_gan"},
+    "bandgap_inp": {"exp": "codata", "type": "in", "name": "bandgap_inp"}
+  }
+}

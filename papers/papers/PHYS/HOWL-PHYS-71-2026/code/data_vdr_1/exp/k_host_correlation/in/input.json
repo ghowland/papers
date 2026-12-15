@@ -1,0 +1,16 @@
+{
+  "data": {
+    "lattice_si": {"v": 5431, "d": 1000, "r": 0},
+    "lattice_ge": {"v": 5658, "d": 1000, "r": 0},
+    "lattice_gaas": {"v": 5653, "d": 1000, "r": 0},
+    "lattice_gan": {"v": 3189, "d": 1000, "r": 0},
+    "lattice_sic": {"v": 3073, "d": 1000, "r": 0},
+    "lattice_diamond": {"v": 3567, "d": 1000, "r": 0},
+    "lattice_inp": {"v": 5869, "d": 1000, "r": 0},
+    "k_host_si": {"v": 995, "d": 1000, "r": 0}
+  },
+  "import": {
+    "pi_num": {"exp": "codata", "type": "in", "name": "pi_num"}
+  }
+}
+

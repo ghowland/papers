@@ -1,0 +1,16 @@
+{
+  "data": {},
+  "import": {
+    "ceiling": {"exp": "codata", "type": "in", "name": "ceiling"},
+    "e_channel": {"exp": "codata", "type": "in", "name": "e_channel_num"},
+    "r_budget": {"exp": "codata", "type": "in", "name": "r_budget"},
+    "pi_num": {"exp": "codata", "type": "in", "name": "pi_num"},
+    "beta": {"exp": "codata", "type": "in", "name": "beta"},
+    "beta_squared": {"exp": "codata", "type": "in", "name": "beta_squared"},
+    "sin2_pi8": {"exp": "codata", "type": "in", "name": "sin2_pi8_num"},
+    "alpha_inv_codata": {"exp": "codata", "type": "in", "name": "alpha_inv_codata"},
+    "alpha_tree_inv": {"exp": "codata", "type": "in", "name": "alpha_tree_inv_3_over_sin4"},
+    "rydberg_ev": {"exp": "codata", "type": "in", "name": "rydberg_ev"},
+    "mass_electron": {"exp": "codata", "type": "in", "name": "mass_electron"}
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "title": "The Toroidal Probe Limitation on the Fine-Structure Constant",
+  "upload_type": "publication",
+  "publication_type": "article",
+  "description": "The Planck Cell-Tick Remainder Model (PCTRM) derives the tree-level inverse fine-structure constant as 1/\u03b1_tree = 3/sin\u2074(\u03c0/8) = 139.882, from the gauge index of SU(3) and the channel cost function at \u03b2 = \u03c0/4. The CODATA measured value is 1/\u03b1 = 137.036. The gap is 2.035%.\n\nThis paper identifies the physical mechanism behind the gap. Every measurement of \u03b1 uses photon-mediated processes. The photon resolves two spatial dimensions (D = 2), established by its gauge content U(1) with N_max = 1 and the rotation-plane equation C(D,2) = 1 ([@HOWL-PHYS-67-2026]). The electromagnetic coupling has both spherical and toroidal geometric components. The photon's flat (D = 2) resolution can encode the spherical component on its return path to the detector but cannot encode the toroidal component, which wraps in a direction the flat probe cannot resolve.\n\nThe toroidal fraction is predicted as 1/(C+1)\u00b2 = 1/49 = 2.041%, where C = 6 is the entanglement channel ceiling from the CKW tangle budget ([@HOWL-PHYS-63-2026]) and C+1 = 7 counts the six gauge channels plus the hierarchy channel (gravity). The measured K correction of 2.035% matches 1/49 to 0.30%. The structural identity 1 \u2212 1/(C+1)\u00b2 = 48/49 is exact.\n\nThe QED perturbative expansion decomposes into three layers at each loop order: spherical (factors of \u03c0), branching (\u03b6 values, ln(2), rationals from DAG adjacency shell counting), and toroidal (complete elliptic integrals at topology-specific moduli). At one through three loops, the toroidal layer is exactly zero. At four loops, the Laporta constants introduce the first toroidal content. The transition is not arbitrary \u2014 it is the depth at which the quiver perturbation exceeds the capacity of the spherical and branching storage mechanisms, forcing the channel cross-section to elongate.\n\nSeven VDR exact-arithmetic experiments confirm: the tree value, the 48/49 structural identity, the three-layer decomposition of A\u2082 and A\u2083, the A\u2084 toroidal prediction A\u2084 = \u2212(13/8)K(0.995)/\u03c0 at 0.0013%, the cancellation ratio C(C+1)/2 = 21 at 3.19%, and the self-consistency of the full decomposition through g-2 series inversion.",
+  "version": "1.0",
+  "publication_date": "2026-04",
+  "access_right": "open",
+  "license": "CC0-1.0",
+  "keywords": [
+    "HOWL framework",
+    "howland archive",
+    "physics"
+  ],
+  "notes": "HOWL ARCHIVE PAPER - Registry ID: HOWL-PHYS-71-2026.\n\nDependencies: HOWL Foundation Only.\n\n",
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/ghowland/papers/tree/main/papers/papers/papers/PHYS/HOWL-PHYS-71-2026",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Howland, Geoffrey",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0009-7752-341X"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Howland, Geoffrey",
+      "type": "ContactPerson",
+      "affiliation": "Independent Researcher"
+    },
+    {
+      "name": "Claude Opus 4.6",
+      "type": "Researcher",
+      "affiliation": "Anthropic PBC"
+    }
+  ],
+  "communities": [
+    {
+      "identifier": "zenodo"
+    },
+    {
+      "identifier": "howland-archive"
+    }
+  ],
+  "subjects": [
+    {
+      "term": "Computer Science",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh89003285",
+      "scheme": "url"
+    },
+    {
+      "term": "Information Theory",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh85066288",
+      "scheme": "url"
+    },
+    {
+      "term": "Philosophy of Science",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh85101258",
+      "scheme": "url"
+    }
+  ],
+  "language": "eng",
+  "method": "Dependencies: HOWL Foundation Only.\n\n"
+}

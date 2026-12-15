@@ -1,0 +1,14 @@
+{
+  "name": "Alpha Toroidal Probe Limitation",
+  "description": "Tests the PCTRM prediction that the 2.03% gap between tree-level and measured alpha is the toroidal sector invisible to the D=2 photon probe",
+  "experiments": [
+    "codata",
+    "alpha_tree",
+    "alpha_48_49",
+    "a2_three_layer",
+    "a3_three_layer",
+    "a4_toroidal",
+    "cancellation_ratio",
+    "visible_loop_residual"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "data": {},
+  "import": {
+    "laporta_c81a_magnitude": {"exp": "codata", "type": "in", "name": "laporta_c81a_magnitude"},
+    "laporta_c81b_magnitude": {"exp": "codata", "type": "in", "name": "laporta_c81b_magnitude"},
+    "laporta_c81c_magnitude": {"exp": "codata", "type": "in", "name": "laporta_c81c_magnitude"},
+    "laporta_c83a_magnitude": {"exp": "codata", "type": "in", "name": "laporta_c83a_magnitude"},
+    "laporta_c83b_magnitude": {"exp": "codata", "type": "in", "name": "laporta_c83b_magnitude"},
+    "laporta_c83c_magnitude": {"exp": "codata", "type": "in", "name": "laporta_c83c_magnitude"},
+    "ceiling": {"exp": "codata", "type": "in", "name": "ceiling"},
+    "ceiling_plus_one": {"exp": "codata", "type": "in", "name": "ceiling_plus_one"},
+    "beta": {"exp": "codata", "type": "in", "name": "beta"},
+    "sin2_pi8": {"exp": "codata", "type": "in", "name": "sin2_pi8_num"},
+    "pi_num": {"exp": "codata", "type": "in", "name": "pi_num"}
+  }
+}

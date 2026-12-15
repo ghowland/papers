@@ -1,0 +1,14 @@
+{
+  "data": {},
+  "import": {
+    "ceiling": {"exp": "codata", "type": "in", "name": "ceiling"},
+    "e_channel": {"exp": "codata", "type": "in", "name": "e_channel_num"},
+    "r_budget": {"exp": "codata", "type": "in", "name": "r_budget"},
+    "r2_filling": {"exp": "codata", "type": "in", "name": "r2_filling"},
+    "r3_filling": {"exp": "codata", "type": "in", "name": "r3_filling"},
+    "r4_filling": {"exp": "codata", "type": "in", "name": "r4_filling"},
+    "pi_num": {"exp": "codata", "type": "in", "name": "pi_num"},
+    "k81_extracted": {"exp": "codata", "type": "in", "name": "k81_extracted"},
+    "k83_extracted": {"exp": "codata", "type": "in", "name": "k83_extracted"}
+  }
+}

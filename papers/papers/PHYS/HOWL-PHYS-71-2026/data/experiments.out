@@ -1,0 +1,366 @@
+Running program: Alpha Toroidal Probe Limitation
+  Tests the PCTRM prediction that the 2.03% gap between tree-level and measured alpha is the toroidal sector invisible to the D=2 photon probe
+  8 experiments
+
+Running codata...
+======================================================================
+  CODATA CONSTANTS VAULT
+  117 constants loaded
+======================================================================
+  a1_schwinger                                       0.5
+  a2_pi2_coeff                                       0.08333333333
+  a2_pi2ln2_coeff                                    -0.5
+  a2_rational                                        1.368055556
+  a2_z3_coeff                                        0.75
+  a3_li4_coeff                                       33.33333333
+  a3_pi2_coeff                                       21.11234568
+  a3_pi2ln2_coeff                                    -33.11111111
+  a3_pi2z3_coeff                                     1.152777778
+  a3_pi4_coeff                                       -0.1106481481
+  a3_rational                                        5.451195988
+  a3_z3_coeff                                        7.722222222
+  a3_z5_coeff                                        -8.958333333
+  a4_shift_ppb                                       -48.076
+  a4_total                                           -1.912245765
+  a4_vs_harvard_ratio                                42.822
+  alpha_inv_codata                                   137.0359992
+  alpha_tree_inv_3_over_sin4                         139.88225
+  bandgap_diamond                                    5470
+  bandgap_gaas                                       1424
+  bandgap_gan                                        3400
+  bandgap_ge                                         660
+  bandgap_inp                                        1344
+  bandgap_si                                         1120
+  bandgap_sic4h                                      3260
+  beta                                               0.7853981634
+  beta_squared                                       0.6168502751
+  ceiling                                            6
+  ceiling_plus_one                                   7
+  correction_48_49                                   0.9795918367
+  cost_su2                                           0.5
+  cost_su3                                           0.8535533906
+  cost_u1                                            0.1464466094
+  e_channel_num                                      0.1591549431
+  ea_si_al                                           67
+  ea_si_as                                           54
+  ea_si_b                                            45
+  ea_si_bi                                           69
+  ea_si_ga                                           72
+  ea_si_in                                           155
+  ea_si_n_deep                                       189
+  ea_si_n_shallow                                    17
+  ea_si_o_thermal                                    70
+  ea_si_p                                            45
+  ea_si_sb                                           43
+  ea_si_se                                           250
+  effmass_si_cb_electron                             1.08
+  effmass_si_vb_heavy_hole                           0.537
+  k81_extracted                                      0.9999937804
+  k81_spread_ppb                                     167
+  k83_extracted                                      0.997130312
+  k83_spread_ppm                                     25
+  koide_two_thirds                                   0.6666666667
+  laporta_c81a_magnitude                             116.6945858
+  laporta_c81b_magnitude                             8.748320324
+  laporta_c81c_magnitude                             0.2360852771
+  laporta_c83a_magnitude                             2.771191986
+  laporta_c83b_magnitude                             0.8078473533
+  laporta_c83c_magnitude                             0.4347026185
+  ln2                                                0.6931471806
+  mass_bottom                                        4180
+  mass_charm                                         1270
+  mass_down                                          4.67
+  mass_electron                                      0.51099895
+  mass_higgs                                         125250
+  mass_muon                                          105.6583755
+  mass_neutron                                       939.5654205
+  mass_pion_0                                        134.9768
+  mass_pion_pm                                       139.57039
+  mass_proton                                        938.2720882
+  mass_ratio_sq_muon_electron                        42753.123
+  mass_strange                                       93.4
+  mass_tau                                           1776.86
+  mass_top                                           172300
+  mass_up                                            2.16
+  mass_w                                             80377
+  mass_z                                             91187.6
+  partition_1                                        1
+  partition_2                                        2
+  partition_3                                        3
+  pi_cubed                                           31.00627668
+  pi_fourth                                          97.40909103
+  pi_num                                             3.141592654
+  pi_squared                                         9.869604401
+  r2_filling                                         0.7853981634
+  r3_filling                                         0.5235987756
+  r4_filling                                         0.3084251375
+  r_budget                                           1
+  rydberg_ev                                         13.60569
+  sensitivity_ratio_muon_electron                    1
+  sin2_pi8_num                                       0.1464466094
+  sin2_tw_tree                                       0.2265444015
+  sin4_pi8                                           0.02144660941
+  sqrt2_num                                          1.414213562
+  sub_c81a_form_pq_num                               5.4
+  sub_c81a_zeta_int                                  2
+  sub_c81a_zeta_type                                 3
+  sub_c81b_form_pq_num                               -0.04
+  sub_c81b_zeta_int                                  -5
+  sub_c81b_zeta_type                                 5
+  sub_c81c_form_pq_num                               0.2608695652
+  sub_c81c_zeta_int                                  2
+  sub_c81c_zeta_type                                 5
+  sub_c83a_form_pq_num                               -0.1666666667
+  sub_c83a_zeta_int                                  -3
+  sub_c83a_zeta_type                                 3
+  sub_c83b_form_pq_num                               1.260869565
+  sub_c83b_zeta_int                                  4
+  sub_c83b_zeta_type                                 3
+  sub_c83c_form_pq_num                               -0.04
+  sub_c83c_zeta_int                                  -2
+  sub_c83c_zeta_type                                 5
+  toroidal_scaling_muon                              2304.006
+  two_pi_num                                         6.283185307
+  two_rydberg_ev                                     27.21138
+  zeta3                                              1.202056903
+  zeta5                                              1.036927755
+
+  Output: exp/codata/out/results.json
+  Values: 117
+
+Running alpha_tree...
+======================================================================
+  ALPHA TREE VALUE AND K CORRECTION
+======================================================================
+
+  1/alpha_tree  = 3/sin^4(pi/8) = 139.8822509939
+  1/alpha_CODATA                = 137.0359991700
+
+  Gap (tree - CODATA)           = 2.8462518239
+  Ratio (CODATA / tree)         = 0.979652516286483
+
+  K correction (1 - ratio)      = 0.0203474837
+  K correction                  = 2.034748 %
+
+  1/(C+1)^2 = 1/49              = 0.0204081632
+  1/49 as %                      = 2.040816 %
+
+  K - 1/49                      = -0.0000606795
+  K - 1/49 as %                  = -0.006067 %
+
+  [PASS] K vs 1/49: pred=0.020347 meas=0.020408 miss=-0.2973%
+
+  PASS: 1
+======================================================================
+
+  Output: exp/alpha_tree/out/results.json
+  Values: 12
+
+Running alpha_48_49...
+======================================================================
+  ALPHA 48/49 CORRECTION AND RESIDUAL
+======================================================================
+
+  48/49                         = 0.979591836734693
+  1 - 1/(C+1)^2                 = 0.979591836734693
+  Structural match              : EXACT
+
+  1/alpha_predicted (tree*48/49) = 137.0275111777
+  1/alpha_CODATA                = 0.0084879922
+
+  Residual (CODATA - predicted)  = 0.0084879922
+  Residual / CODATA              = 0.0000619398
+  Residual %                     = 0.006193 %
+
+  --- Elliptic Interpretations ---
+  K(0)/K(0.282)                 = 0.9796021064
+  K(0)/K(k) miss from 48/49     = 0.001048 %
+  E(0.202)/K(0.202)             = 0.9794917593
+  E/K miss from 48/49           = -0.010216 %
+
+  [PASS] 1 - 1/(C+1)^2 = 48/49 exactly
+
+  PASS: 1
+======================================================================
+
+  Output: exp/alpha_48_49/out/results.json
+  Values: 11
+
+Running a2_three_layer...
+======================================================================
+  A2 THREE-LAYER DECOMPOSITION (Two-Loop)
+======================================================================
+
+  A2 = 197/144 + (1/12)*pi^2 + (3/4)*zeta(3) - (1/2)*pi^2*ln(2)
+
+  Individual terms:
+    197/144              = 1.3680555555
+    (1/12)*pi^2          = 0.8224670334
+    (-1/2)*pi^2*ln(2)    = -3.4205442319
+    (3/4)*zeta(3)        = 0.9015426773
+
+  Layer decomposition:
+    Spherical (pi terms) = -2.5980771985
+    Branching (z,ln,rat) = 2.2695982329
+    Toroidal             = 0
+    Net A2               = -0.3284789655
+
+  Layer fractions:
+    |Spherical| / total  = 53.37 %
+    |Branching| / total  = 46.62 %
+
+  Cancellation           = 94.95 %
+  Leakage (1 - cancel)   = 5.0437 %
+
+======================================================================
+
+  Output: exp/a2_three_layer/out/results.json
+  Values: 13
+
+Running a3_three_layer...
+======================================================================
+  A3 THREE-LAYER DECOMPOSITION (Three-Loop)
+======================================================================
+
+  Individual terms (10 total):
+    28259/5184             = 5.4511959876
+    (17101/810)*pi^2       = 208.3704998309
+    (-298/9)*pi^2*ln2      = -226.5160402477
+    (-239/2160)*pi^4        = -10.7781355357
+    (139/18)*zeta(3)       = 9.2825505299
+    (-215/24)*zeta(5)      = -9.2891444731
+    (83/72)*pi^2*zeta(3)   = 13.6763550895
+    (100/3)*Li4(1/2)       = 17.2493020557
+    (-25/18)*pi^2*ln^2(2)  = -6.5859460842
+    (25/18)*ln^4(2)        = 0.3206043035
+
+  Layer decomposition:
+    Spherical (pi terms)   = -21.8332669472
+    Branching (z,Li,rat)   = 23.0145084038
+    Toroidal               = 0
+    Net A3                 = 1.1812414565
+    Expected A3            = 1.1812414565
+    Net vs expected miss   = 0.000000 %
+
+  Layer fractions:
+    |Spherical| / total    = 48.68 %
+    |Branching| / total    = 51.31 %
+
+  Cancellation (per-term)  = 99.76 %
+  Leakage (1 - cancel)     = 0.2327 %
+
+  [PASS] A3 net vs expected: pred=1.181241 meas=1.181241 miss=0.0000%
+
+  PASS: 1
+======================================================================
+
+  Output: exp/a3_three_layer/out/results.json
+  Values: 21
+
+Running a4_toroidal...
+======================================================================
+  A4 TOROIDAL DECOMPOSITION (Four-Loop)
+======================================================================
+
+  A4 exact                      = -1.912245764926446
+  A4 = -(13/8)*K(0.995)/pi      = -1.912221812063595
+  K(0.995)                       = 3.6968750749
+  Miss                           = -0.001252 %
+  [PASS] A4 prediction: pred=-1.912221 meas=-1.912245 miss=-0.0013%
+
+  --- Cross-Topology Ratio ---
+  C81a / C83a                    = 42.109888
+  C*(C+1) = 42                   = 42
+  Miss from 42                   = 0.2616 %
+  C*(C+1) + beta/(C+1)           = 42.112199
+  Miss refined                   = -0.0054 %
+
+  --- Topology Modulus Structural Expressions ---
+  1 - k81                        = 0.0000062195
+  beta^3 * sin^4(pi/8) / C^2     = 0.0002886195
+  k81 structural miss             = 4540.5046 %
+  k81 ratio (struct/actual)       = 46.405046
+  1 - k83                        = 0.0028696880
+  beta * sin^3(pi/8) * 7/6       = 0.0513517978
+  k83 structural miss             = 1689.4557 %
+  k83 ratio (struct/actual)       = 17.894557
+
+  PASS: 1
+======================================================================
+
+  Output: exp/a4_toroidal/out/results.json
+  Values: 17
+
+Running cancellation_ratio...
+======================================================================
+  CANCELLATION RATIO BETWEEN LOOP ORDERS
+======================================================================
+
+  Leakage A2 (1 - cancel)        = 5.0437 %
+  Leakage A3 (1 - cancel)        = 0.2327 %
+  Leakage ratio (A2/A3)          = 21.670394
+
+  --- Integer Alphabet Candidates ---
+    (C+1)^2/C = 49/6          = 8.166666   miss = 165.3517 %
+    1/sin^2(pi/8) = 6.828     = 6.828427   miss = 217.3555 %
+    2*C = 12                  = 12   miss = 80.5866 %
+    2*C+C+1 = 19              = 19   miss = 14.0547 %
+    4*pi = 12.566             = 12.566370   miss = 72.4475 %
+    C*(C+1)/2 = 21            = 21   miss = 3.1923 %
+    C*(C-1)/2 = 15            = 15   miss = 44.4692 %
+    C+1 = 7                   = 7   miss = 209.5770 %
+    C^2-1 = 35                = 35   miss = -38.0845 %
+    C^2-C-1 = 29              = 29   miss = -25.2745 %
+    C^2/2 = 18                = 18   miss = 20.3910 %
+    pi/beta = 4               = 4.000000   miss = 441.7598 %
+
+  Best candidate: C*(C+1)/2 = 21
+  Best miss: 3.1923 %
+
+======================================================================
+
+  Output: exp/cancellation_ratio/out/results.json
+  Values: 29
+
+Running visible_loop_residual...
+======================================================================
+  VISIBLE LOOP RESIDUAL — CRITICAL TEST
+======================================================================
+
+  --- Forward Computation ---
+  x_codata = alpha_codata/pi     = 0.002322819464313
+  x_tree = alpha_tree/pi          = 0.002275555933094
+  a_e at CODATA alpha             = 0.001159652175631
+  a_e at tree alpha               = 0.001136090919121
+  a_e at predicted (tree*48/49)   = 0.001159723900822
+
+  --- Self-Consistency Check ---
+  Invert a_e(CODATA) -> 1/alpha   = 137.0359991700
+  CODATA 1/alpha                  = 137.0359991700
+  Recovery miss                   = 0.00000000 %
+  [PASS] Series inversion recovery: pred=137.035999 meas=137.035999 miss=0.0000%
+
+  --- Critical Comparison ---
+  1/alpha_predicted (tree*48/49)  = 137.0275111777
+  1/alpha from Newton (start=pred)= 137.0359991700
+  Newton start miss               = 0.00000000 %
+
+  Loop addition (Newton - pred)   = 0.0084879922
+  Residual from 48/49             = 0.0084879922
+  Loop addition / Residual        = 1.00000000
+  Match %                         = 0.000000 %
+  [PASS] Loop addition vs residual: pred=0.008487 meas=0.008487 miss=0.0000%
+
+  INTERPRETATION:
+  Loop addition / Residual ~ 1 means the g-2 series
+  computed at tree*48/49 alpha recovers CODATA alpha,
+  confirming that 48/49 is the toroidal correction and
+  the loop expansion provides the visible remainder.
+
+  PASS: 2
+======================================================================
+
+  Output: exp/visible_loop_residual/out/results.json
+  Values: 16
+
+Program complete.

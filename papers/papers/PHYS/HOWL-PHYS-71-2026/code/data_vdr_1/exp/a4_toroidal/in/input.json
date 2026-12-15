@@ -1,0 +1,11 @@
+{
+  "data": {},
+  "import": {
+    "a4_total": {"exp": "codata", "type": "in", "name": "a4_total"},
+    "pi_num": {"exp": "codata", "type": "in", "name": "pi_num"},
+    "k81_extracted": {"exp": "codata", "type": "in", "name": "k81_extracted"},
+    "k83_extracted": {"exp": "codata", "type": "in", "name": "k83_extracted"},
+    "ceiling": {"exp": "codata", "type": "in", "name": "ceiling"},
+    "ceiling_plus_one": {"exp": "codata", "type": "in", "name": "ceiling_plus_one"}
+  }
+}

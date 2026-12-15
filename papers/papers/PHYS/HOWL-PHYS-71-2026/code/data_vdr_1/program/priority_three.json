@@ -1,0 +1,12 @@
+{
+  "name": "priority_three",
+  "description": "Three highest-value new computations + validation",
+  "experiments": [
+    "codata",
+    "spherical_surplus",
+    "toroidal_activation",
+    "correction_48_49",
+    "moduli_from_pctrm",
+    "validation"
+  ]
+}

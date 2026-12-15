@@ -1,0 +1,21 @@
+{
+  "data": {},
+  "import": {
+    "beta": {"exp": "codata", "type": "in", "name": "beta"},
+    "beta_squared": {"exp": "codata", "type": "in", "name": "beta_squared"},
+    "sin2_pi8": {"exp": "codata", "type": "in", "name": "sin2_pi8_num"},
+    "ceiling": {"exp": "codata", "type": "in", "name": "ceiling"},
+    "ceiling_plus_one": {"exp": "codata", "type": "in", "name": "ceiling_plus_one"},
+    "k81_extracted": {"exp": "codata", "type": "in", "name": "k81_extracted"},
+    "k83_extracted": {"exp": "codata", "type": "in", "name": "k83_extracted"},
+    "pi_num": {"exp": "codata", "type": "in", "name": "pi_num"},
+    "e_channel": {"exp": "codata", "type": "in", "name": "e_channel_num"},
+    "r_budget": {"exp": "codata", "type": "in", "name": "r_budget"},
+    "partition_3": {"exp": "codata", "type": "in", "name": "partition_3"},
+    "partition_2": {"exp": "codata", "type": "in", "name": "partition_2"},
+    "partition_1": {"exp": "codata", "type": "in", "name": "partition_1"},
+    "cost_u1": {"exp": "codata", "type": "in", "name": "cost_u1"},
+    "cost_su2": {"exp": "codata", "type": "in", "name": "cost_su2"},
+    "cost_su3": {"exp": "codata", "type": "in", "name": "cost_su3"}
+  }
+}
