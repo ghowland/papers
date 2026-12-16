@@ -1,0 +1,153 @@
+=== Experiment 42: Element Count Comparison ===
+
+  Bits   CMOS Trans   Sub Electrons  Sub Gates  Ratio    Max Budget  
+  ------ ------------ -------------- ---------- -------- ------------
+  1      14           4              3          3.5      0.586       
+  2      42           11             9          3.8      0.586       
+  4      98           25             21         3.9      0.586       
+  8      210          53             45         4.0      0.586       
+  16     434          109            93         4.0      0.586       
+  32     882          221            189        4.0      0.586       
+  64     1778         445            381        4.0      0.586       
+
+  Ratio = CMOS transistors per substrate electron
+  Higher ratio = more CMOS overhead per logical element
+
+=== Experiment 42 Complete ===
+
+=== Experiment 43: Area Comparison (8-bit adder) ===
+
+  8-bit ripple carry adder area comparison:
+
+  Node     CMOS area        Substrate area   Ratio   
+  (nm)     (μm²)            (μm²)            (×)     
+  -------- ---------------- ---------------- --------
+  180      26.8800          0.002634         10204   
+  90       7.1400           0.002634         2710    
+  45       1.6800           0.002634         638     
+  14       0.2688           0.002634         102     
+  7        0.1134           0.002634         43      
+  3        0.0617           0.002634         23      
+
+  Substrate area is constant (depends on lattice, not lithography)
+  CMOS area shrinks with node but substrate is already smaller at 3nm
+
+=== Experiment 43 Complete ===
+
+=== Experiment 44: Speed Comparison (8-bit adder) ===
+
+  8-bit ripple carry adder delay comparison:
+
+  Node     CMOS delay     Substrate delay    Ratio   
+  (nm)     (ns)           (fs)               (×)     
+  -------- -------------- ------------------ --------
+  180      3.200          52.9               60520   
+  90       1.067          52.9               20173   
+  45       0.640          52.9               12104   
+  14       0.457          52.9               8646    
+  7        0.400          52.9               7565    
+  3        0.320          52.9               6052    
+
+  Substrate operates at ballistic electron velocity (~1e6 m/s)
+  Gate delay ~1.2 fs per gate (transit through 1.2nm gate region)
+  No clock distribution, no synchronization overhead
+
+=== Experiment 44 Complete ===
+
+=== Experiment 45: Energy Per Operation (8-bit adder) ===
+
+  8-bit ripple carry adder energy comparison:
+
+  Node     CMOS energy      CMOS heat        Sub energy       Sub heat         Heat ratio
+  (nm)     (J/op)           (J/op)           (J/op)           (J/op)           (×)       
+  -------- ---------------- ---------------- ---------------- ---------------- ----------
+  180      2.10e-13         2.10e-13         2.42e-17         2.58e-20         8132858   
+  90       1.40e-14         1.40e-14         2.42e-17         2.58e-20         542191    
+  45       2.10e-15         2.10e-15         2.42e-17         2.58e-20         81329     
+  14       3.75e-16         3.75e-16         2.42e-17         2.58e-20         14523     
+  7        1.57e-16         1.57e-16         2.42e-17         2.58e-20         6100      
+  3        5.25e-17         5.25e-17         2.42e-17         2.58e-20         2033      
+
+  Energy breakdown per substrate operation:
+    Electron KE (recoverable): 2.41e-17 J (99.9%)
+    Readout heat (Landauer):    2.58e-20 J (0.1%)
+    Gate heat (reversible):     0 J
+    Total energy:               2.42e-17 J
+    Total heat:                 2.58e-20 J
+
+  CMOS 3nm dissipates 5.25e-17 J as heat per operation
+  Substrate dissipates 2.58e-20 J as heat per operation
+  Heat ratio: 2033x less waste heat from substrate
+
+  The electron KE is not lost. It exits the device.
+  Only the Landauer readout is thermodynamically irreversible.
+  At 300K: kT*ln(2) = 2.87e-21 J per bit
+  9 readout bits: 2.58e-20 J dissipated
+
+=== Experiment 45 Complete ===
+
+=== Experiment 46: Full Comparison Summary ===
+
+  SUBSTRATE COMPUTING vs CMOS at 3nm node
+  8-bit ripple carry adder
+
+  Metric                   CMOS (3nm)           Substrate            Advantage   
+  ------------------------ -------------------- -------------------- ------------
+  Active elements          210 transistors      53 electrons         4.0x
+  Area                     0.0617 μm²           0.002634 μm²         23x
+  Delay                    0.320 ns             52.9 fs              6052x
+  Energy/op                5.25e-17 J         2.42e-17 J         2.2x
+  Heat/op                  5.25e-17 J/op        2.58e-20 J/op        2033x
+
+  Additional substrate advantages:
+    No clock:          transit-time operation, no distribution network
+    No leakage:        saturated walls block all unwanted paths
+    No wiring:         paths ARE the wires, gates ARE the intersections
+    No power grid:     electrons carry their own energy from quiver
+    Budget headroom:   max electron at 0.586 of 1.0 ceiling
+    Deterministic:     exact VDR arithmetic, no thermal noise in gate
+    Scalable:          4N+2 electrons for N-bit adder, linear
+
+  Caveats:
+    Fabrication:       requires atomic-precision placement
+    Temperature:       ballistic transport assumes low scattering
+    Readout:           parity/majority readout adds output complexity
+    Toroidal model:    lattice geometry not yet experimentally validated
+    Error correction:  no error model in current simulation
+
+  Fabrication status:
+    STM lithography:   single-atom placement demonstrated (2023)
+    Directed assembly: sub-nm precision demonstrated (2024)
+    Si isotope purity: 99.995% available (for reduced scattering)
+    Required:          ~53 atoms placed precisely for 8-bit adder
+
+=== Experiment 46 Complete ===
+
+=== Experiment 47: Scaling Comparison ===
+
+  Bits   CMOS Trans   Sub Elec   CMOS area@3nm    Sub area       CMOS heat/op   Sub heat/op    Heat ×  
+  ------ ------------ ---------- ---------------- -------------- -------------- -------------- --------
+  1      14           4          0.0041           0.000013       3.5e-18        5.7e-21        610     
+  2      42           11         0.0123           0.000109       1.0e-17        8.6e-21        1220    
+  4      98           25         0.0288           0.000580       2.5e-17        1.4e-20        1708    
+  8      210          53         0.0617           0.002634       5.3e-17        2.6e-20        2033    
+  16     434          109        0.1276           0.011196       1.1e-16        4.9e-20        2225    
+  32     882          221        0.2593           0.046134       2.2e-16        9.5e-20        2329    
+  64     1778         445        0.5227           0.187262       4.4e-16        1.9e-19        2384    
+
+  Scaling laws:
+    CMOS transistors:   14 + 28*(N-1) = 28N - 14
+    Substrate electrons: 4 + 7*(N-1) = 7N - 3
+    Ratio converges to: 28/7 = 4.0 transistors per electron
+
+    CMOS area at 3nm:   scales as ~28N * 42nm * 28nm = ~33,000*N nm²
+    Substrate area:     scales as ~7N * 2.8nm * 0.47nm = ~9.2*N nm²
+    Area ratio:         ~3,600x at all N (geometry is fixed)
+
+    CMOS heat/op at 3nm:  all energy dissipated (capacitive switching)
+    Substrate heat/op:    Landauer readout only = (N+1) * 2.9e-21 J
+    Heat ratio:           ~2000x at all N (reversible gates vs dissipative)
+    Electron KE is recoverable, not dissipated
+
+=== Experiment 47 Complete ===
+
