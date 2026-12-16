@@ -10,10 +10,10 @@ from vdr.math.number_theory import vdr_pow
 from substrate_sim_01 import HexLattice, FLOOR, COST_U1, COST_SU2, COST_SU3
 
 # Exact trig
-SQRT2 = sqrt_newton(VDR(2), depth=7)
-COS_PI8 = sqrt_newton((VDR(2) + SQRT2) / VDR(4), depth=7)
-SIN_PI8 = sqrt_newton((VDR(2) - SQRT2) / VDR(4), depth=7)
-COS_PI4 = sqrt_newton(VDR(1, 2), depth=7)
+SQRT2 = sqrt_newton(VDR(2), depth=5)
+COS_PI8 = sqrt_newton((VDR(2) + SQRT2) / VDR(4), depth=5)
+SIN_PI8 = sqrt_newton((VDR(2) - SQRT2) / VDR(4), depth=5)
+COS_PI4 = sqrt_newton(VDR(1, 2), depth=5)
 SIN_PI4 = COS_PI4
 COS_3PI8 = SIN_PI8
 SIN_3PI8 = COS_PI8
@@ -350,4 +350,3 @@ if __name__ == "__main__":
     experiment_two_gate_hilbert()
     experiment_sequential_hilbert()
     experiment_three_strengths_hilbert()
-    

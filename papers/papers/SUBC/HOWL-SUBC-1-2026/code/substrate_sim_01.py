@@ -21,7 +21,7 @@ BETA = PI / VDR(4)                        # pi/4, L1/L2 conversion
 #
 # For VDR exact arithmetic, use sqrt(2) via Newton iteration.
 from vdr.math.transcendental import sqrt_newton
-SQRT2 = sqrt_newton(VDR(2), depth=15)
+SQRT2 = sqrt_newton(VDR(2), depth=5)
 
 COST_SU2 = VDR(1, 2)                                  # sin^2(pi/4) = 1/2 exact
 COST_U1 = (VDR(2) - SQRT2) / VDR(4)                   # sin^2(pi/8) = (2-sqrt2)/4

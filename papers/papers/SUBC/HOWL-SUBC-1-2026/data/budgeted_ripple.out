@@ -1,0 +1,89 @@
+=== Experiment 35: Budgeted 1-Bit Adder ===
+
+  Electrons: 7
+  Hilbert space: 2^7 = 128
+
+    0+0=0  S0=0 Cout=0 (0)  norm=1.000000  PASS
+    0+1=1  S0=1 Cout=0 (1)  norm=1.000000  PASS
+    1+0=1  S0=1 Cout=0 (1)  norm=1.000000  PASS
+    1+1=2  S0=0 Cout=1 (2)  norm=1.000000  PASS
+
+    Result: ALL PASS
+
+    Budget report:
+            A0: used=0.586 free=0.414 ok
+            B0: used=0.586 free=0.414 ok
+           FA0: used=1.000 free=0.000 ok
+           FB0: used=1.000 free=0.000 ok
+            C0: used=1.000 free=0.000 ok
+        ANC_A0: used=1.000 free=0.000 ok
+        ANC_B0: used=1.000 free=0.000 ok
+    All within budget
+
+=== Experiment 35 Complete ===
+
+=== Experiment 36: Budgeted 2-Bit Adder (Staged) ===
+
+    00+00=0   S=000 (0)  norm0=1.0000 norm1=1.0000  PASS
+    00+01=1   S=001 (1)  norm0=1.0000 norm1=1.0000  PASS
+    00+10=2   S=010 (2)  norm0=1.0000 norm1=1.0000  PASS
+    00+11=3   S=011 (3)  norm0=1.0000 norm1=1.0000  PASS
+    01+00=1   S=001 (1)  norm0=1.0000 norm1=1.0000  PASS
+    01+01=2   S=010 (2)  norm0=1.0000 norm1=1.0000  PASS
+    01+10=3   S=011 (3)  norm0=1.0000 norm1=1.0000  PASS
+    01+11=4   S=100 (4)  norm0=1.0000 norm1=1.0000  PASS
+    10+00=2   S=010 (2)  norm0=1.0000 norm1=1.0000  PASS
+    10+01=3   S=011 (3)  norm0=1.0000 norm1=1.0000  PASS
+    10+10=4   S=100 (4)  norm0=1.0000 norm1=1.0000  PASS
+    10+11=5   S=101 (5)  norm0=1.0000 norm1=1.0000  PASS
+    11+00=3   S=011 (3)  norm0=1.0000 norm1=1.0000  PASS
+    11+01=4   S=100 (4)  norm0=1.0000 norm1=1.0000  PASS
+    11+10=5   S=101 (5)  norm0=1.0000 norm1=1.0000  PASS
+    11+11=6   S=110 (6)  norm0=1.0000 norm1=1.0000  PASS
+
+    Result: ALL PASS
+
+    Budget report:
+            A0: used=0.879 free=0.121 ok
+            B0: used=0.879 free=0.121 ok
+            A1: used=0.879 free=0.121 ok
+            B1: used=0.879 free=0.121 ok
+           FA0: used=1.000 free=0.000 ok
+           FB0: used=1.000 free=0.000 ok
+            C0: used=1.000 free=0.000 ok
+        ANC_A0: used=1.000 free=0.000 ok
+        ANC_B0: used=1.000 free=0.000 ok
+       C0_CTRL: used=1.879 free=-0.879 OVER
+           FA1: used=1.000 free=0.000 ok
+           FB1: used=1.000 free=0.000 ok
+         FCin1: used=1.000 free=0.000 ok
+         C1_AB: used=1.000 free=0.000 ok
+       C1_ACin: used=1.000 free=0.000 ok
+       C1_BCin: used=1.000 free=0.000 ok
+        ANC_A1: used=1.000 free=0.000 ok
+        ANC_B1: used=1.000 free=0.000 ok
+      ANC_Cin1: used=1.000 free=0.000 ok
+    VIOLATIONS: C0_CTRL
+
+=== Experiment 36 Complete ===
+
+=== Experiment 37: Resource Scaling ===
+
+  Bits   Electrons    Hilbert          Gates
+  ------ ------------ ---------------- --------
+  1      7            128              3
+  2      19           524288           10
+  3      31           2147483648       16
+  4      43           8796093022208    22
+  5      55           36028797018963968 28
+  6      67           147573952589676412928 34
+  7      79           604462909807314587353088 40
+  8      91           2475880078570760549798248448 46
+
+  Scaling analysis:
+    1-bit: 7 electrons (7.0 per bit)
+    2-bit: 19 electrons (9.5 per bit)
+    4-bit: 43 electrons (10.8 per bit)
+    8-bit: 91 electrons (11.4 per bit)
+
+=== Experiment 37 Complete ===

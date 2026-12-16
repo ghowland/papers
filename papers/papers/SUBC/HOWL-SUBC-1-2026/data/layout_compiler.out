@@ -1,0 +1,191 @@
+=== Experiment 32: Gate Layouts ===
+
+  AND Gate Layout:
+    Schematic:
+
+      A---C-------
+          |
+      B---C-------
+          |
+      O---G-------
+
+    Layout summary:
+      Electrons: 3 (2 input, 1 output, 0 ancilla)
+      Gates: 1
+      Rows: 3
+      Columns: 12
+      Hilbert space: 2^3 = 8 dimensions
+
+    Budget report:
+               A (input   ): used=0.293 free=0.707 ok
+               B (input   ): used=0.293 free=0.707 ok
+             OUT (output  ): used=1.000 free=0.000 ok
+    All within budget
+
+  XOR Gate Layout:
+    Schematic:
+
+      A---C-------
+
+      B-----------
+          G
+      A-----------
+
+    Layout summary:
+      Electrons: 3 (2 input, 0 output, 1 ancilla)
+      Gates: 1
+      Rows: 3
+      Columns: 12
+      Hilbert space: 2^3 = 8 dimensions
+
+    Budget report:
+               A (input   ): used=0.293 free=0.707 ok
+               B (input   ): used=1.000 free=0.000 ok
+             ANC (ancilla ): used=1.000 free=0.000 ok
+    All within budget
+
+  Half Adder Gate Layout:
+    Schematic:
+
+      A---C---C-----------
+          |
+      B---C-------C-------
+          |
+      C---G---------------
+
+      F-------------------
+              |
+      F-------G-----------
+              |   |
+      A-----------G-------
+                  |
+      A-------------------
+
+    Layout summary:
+      Electrons: 7 (2 input, 3 output, 2 ancilla)
+      Gates: 3
+      Rows: 7
+      Columns: 20
+      Hilbert space: 2^7 = 128 dimensions
+
+    Budget report:
+               A (input   ): used=0.586 free=0.414 ok
+               B (input   ): used=0.586 free=0.414 ok
+           CARRY (output  ): used=1.000 free=0.000 ok
+              FA (output  ): used=1.000 free=0.000 ok
+              FB (output  ): used=1.000 free=0.000 ok
+           ANC_A (ancilla ): used=1.000 free=0.000 ok
+           ANC_B (ancilla ): used=1.000 free=0.000 ok
+    All within budget
+
+=== Experiment 32 Complete ===
+
+=== Experiment 33: Compile + Simulate Half Adder ===
+
+  Compiled layout:
+    Schematic:
+
+      A---C---C-----------
+          |
+      B---C-------C-------
+          |
+      C---G---------------
+
+      F-------------------
+              |
+      F-------G-----------
+              |   |
+      A-----------G-------
+                  |
+      A-------------------
+
+    Layout summary:
+      Electrons: 7 (2 input, 3 output, 2 ancilla)
+      Gates: 3
+      Rows: 7
+      Columns: 20
+      Hilbert space: 2^7 = 128 dimensions
+
+    Budget report:
+               A (input   ): used=0.586 free=0.414 ok
+               B (input   ): used=0.586 free=0.414 ok
+           CARRY (output  ): used=1.000 free=0.000 ok
+              FA (output  ): used=1.000 free=0.000 ok
+              FB (output  ): used=1.000 free=0.000 ok
+           ANC_A (ancilla ): used=1.000 free=0.000 ok
+           ANC_B (ancilla ): used=1.000 free=0.000 ok
+    All within budget
+
+  Simulation results:
+    0+0 = 00  norm=1.000000  PASS
+    0+1 = 01  norm=1.000000  PASS
+    1+0 = 01  norm=1.000000  PASS
+    1+1 = 10  norm=1.000000  PASS
+
+    Result: ALL PASS
+
+=== Experiment 33 Complete ===
+
+=== Experiment 34: Compiled Full Adder ===
+
+    Schematic:
+
+      A---C---C-------C---------------
+          |           |
+      B---C-------C-------C-----------
+          |           |   |
+      C---------------C---C---C-------
+          |           |   |
+      C---G---------------------------
+                      |   |
+      F-------------------------------
+              |       |   |
+      F-------G-----------------------
+              |   |   |   |
+      A-----------G-------------------
+                  |   |   |
+      A-------------------------------
+                      |   |
+      C---------------G---------------
+                          |
+      C-------------------G-----------
+
+      F-------------------------------
+                              G
+      A-------------------------------
+
+    Layout summary:
+      Electrons: 12 (3 input, 6 output, 3 ancilla)
+      Gates: 6
+      Rows: 12
+      Columns: 32
+      Hilbert space: 2^12 = 4096 dimensions
+
+    Budget report:
+               A (input   ): used=0.879 free=0.121 ok
+               B (input   ): used=0.879 free=0.121 ok
+             Cin (input   ): used=0.879 free=0.121 ok
+              C1 (output  ): used=1.000 free=0.000 ok
+              FA (output  ): used=1.000 free=0.000 ok
+              FB (output  ): used=1.000 free=0.000 ok
+           ANC_A (ancilla ): used=1.000 free=0.000 ok
+           ANC_B (ancilla ): used=1.000 free=0.000 ok
+              C2 (output  ): used=1.000 free=0.000 ok
+              C3 (output  ): used=1.000 free=0.000 ok
+            FCin (output  ): used=1.000 free=0.000 ok
+         ANC_Cin (ancilla ): used=1.000 free=0.000 ok
+    All within budget
+
+  Simulation:
+    0+0+0=0  SUM=0.000 Cout=0.000  norm=1.000000  PASS
+    0+0+1=1  SUM=1.000 Cout=0.000  norm=1.000000  PASS
+    0+1+0=1  SUM=1.000 Cout=0.000  norm=1.000000  PASS
+    0+1+1=2  SUM=0.000 Cout=1.000  norm=1.000000  PASS
+    1+0+0=1  SUM=1.000 Cout=0.000  norm=1.000000  PASS
+    1+0+1=2  SUM=0.000 Cout=1.000  norm=1.000000  PASS
+    1+1+0=2  SUM=0.000 Cout=1.000  norm=1.000000  PASS
+    1+1+1=3  SUM=1.000 Cout=1.000  norm=1.000000  PASS
+
+    Result: ALL PASS
+
+=== Experiment 34 Complete ===

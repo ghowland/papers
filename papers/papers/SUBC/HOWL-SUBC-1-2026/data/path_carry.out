@@ -1,0 +1,110 @@
+=== Experiment 38: Path-Routed CNOT ===
+
+    C=0 T=0 -> C=0 T=0  norm=1.000000  PASS
+    C=0 T=1 -> C=0 T=1  norm=1.000000  PASS
+    C=1 T=0 -> C=1 T=1  norm=1.000000  PASS
+    C=1 T=1 -> C=1 T=0  norm=1.000000  PASS
+
+    Result: ALL PASS
+
+    Budget: ctrl=U(1)=0.146, target=U(1)=0.146
+    Compare: controlled swap costs ctrl=2*U(1)=0.293, targets=2*SU(2)=1.000
+    Path-routed CNOT is 6.8x cheaper on target
+
+=== Experiment 38 Complete ===
+
+=== Experiment 39: Path-Routed Toffoli ===
+
+    C1=0 C2=0 T=0 -> C1=0 C2=0 T=0  norm=1.000000  PASS
+    C1=0 C2=0 T=1 -> C1=0 C2=0 T=1  norm=1.000000  PASS
+    C1=0 C2=1 T=0 -> C1=0 C2=1 T=0  norm=1.000000  PASS
+    C1=0 C2=1 T=1 -> C1=0 C2=1 T=1  norm=1.000000  PASS
+    C1=1 C2=0 T=0 -> C1=1 C2=0 T=0  norm=1.000000  PASS
+    C1=1 C2=0 T=1 -> C1=1 C2=0 T=1  norm=1.000000  PASS
+    C1=1 C2=1 T=0 -> C1=1 C2=1 T=1  norm=1.000000  PASS
+    C1=1 C2=1 T=1 -> C1=1 C2=1 T=0  norm=1.000000  PASS
+
+    Result: ALL PASS
+
+    Budget per CCNOT:
+      C1: U(1) = 0.146447
+      C2: U(1) = 0.146447
+      T:  U(1) = 0.146447
+      Total: 0.439340
+
+=== Experiment 39 Complete ===
+
+=== Experiment 40: Path-Routed 2-Bit Adder ===
+
+    00+00=0   S=000 (0)  norm=1.000000  PASS
+    00+01=1   S=001 (1)  norm=1.000000  PASS
+    00+10=2   S=010 (2)  norm=1.000000  PASS
+    00+11=3   S=011 (3)  norm=1.000000  PASS
+    01+00=1   S=001 (1)  norm=1.000000  PASS
+    01+01=2   S=010 (2)  norm=1.000000  PASS
+    01+10=3   S=011 (3)  norm=1.000000  PASS
+    01+11=4   S=100 (4)  norm=1.000000  PASS
+    10+00=2   S=010 (2)  norm=1.000000  PASS
+    10+01=3   S=011 (3)  norm=1.000000  PASS
+    10+10=4   S=100 (4)  norm=1.000000  PASS
+    10+11=5   S=101 (5)  norm=1.000000  PASS
+    11+00=3   S=011 (3)  norm=1.000000  PASS
+    11+01=4   S=100 (4)  norm=1.000000  PASS
+    11+10=5   S=101 (5)  norm=1.000000  PASS
+    11+11=6   S=110 (6)  norm=1.000000  PASS
+
+    Result: ALL PASS
+
+    Budget report:
+            A0: used=0.293 free=0.707 ok
+            B0: used=0.293 free=0.707 ok
+            A1: used=0.439 free=0.561 ok
+            B1: used=0.439 free=0.561 ok
+            S0: used=0.293 free=0.707 ok
+            C0: used=0.586 free=0.414 ok
+            S1: used=0.439 free=0.561 ok
+          Cout: used=0.000 free=1.000 ok
+         C1_AB: used=0.146 free=0.854 ok
+         C1_AC: used=0.146 free=0.854 ok
+         C1_BC: used=0.146 free=0.854 ok
+    All within budget
+
+    Cost comparison:
+      Path-routed: all gates cost U(1) = 0.146447 per electron
+      Swap-based:  targets cost SU(2) = 0.500000 per electron
+      Saving: 3.4x cheaper on targets
+
+    Most loaded electron: C0 at 0.586
+    Max operations per electron at U(1) cost: 6
+
+=== Experiment 40 Complete ===
+
+=== Experiment 41: Path-Routed Scaling ===
+
+  Per-bit costs (path-routed):
+    SUM: 2 CNOTs (bit 0) or 3 CNOTs (bit 1+)
+    CARRY: 1 CCNOT (bit 0) or 3 CCNOTs (bit 1+)
+    Cost per CNOT: 2 * U(1) = 0.293 total
+    Cost per CCNOT: 3 * U(1) = 0.439 total
+
+  Bits   Electrons    Gates    Max budget
+  ------ ------------ -------- ------------
+  1      4            3        0.293
+  2      10           9        0.586
+  3      14           15       0.586
+  4      18           21       0.586
+  5      22           27       0.586
+  6      26           33       0.586
+  7      30           39       0.586
+  8      34           45       0.586
+
+  Key result: max budget per electron = 4 * U(1) = 0.586
+  Well within ceiling of 1.0
+  Path-routed carry solves the budget violation
+
+  Comparison with swap-based:
+    Swap-based 2-bit: 19 electrons, C0_CTRL OVER at 1.879
+    Path-routed 2-bit: 11 electrons, max budget 0.586
+    Electron reduction: 8 fewer (42%)
+
+=== Experiment 41 Complete ===
