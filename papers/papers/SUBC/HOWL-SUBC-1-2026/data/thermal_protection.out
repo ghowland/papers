@@ -1,0 +1,197 @@
+=== Experiment 51: Operating Temperature ===
+
+  Gate length: 1.175 nm (5 atoms)
+  Gate spacing: 2.350 nm
+
+  Circuit                Gates    Path (nm)    Natural Si           Pure 28Si           
+                                               T for MFP>path       T for MFP>path      
+  ---------------------- -------- ------------ -------------------- --------------------
+  Single gate            1        1.2          400 K                400 K               
+  Half adder             3        3.5          400 K                400 K               
+  8-bit adder            45       52.9         56 K                 113 K               
+  64-bit adder           381      447.7        > 400K               26 K                
+  1000-gate circuit      1000     1175.0       > 400K               13 K                
+
+  Key finding: single gates and small circuits operate at room temperature.
+  The path length is shorter than the MFP even in natural Si at 300K.
+  Larger circuits need cooling OR isotopically pure silicon.
+
+=== Experiment 51 Complete ===
+
+=== Experiment 52: Mean Free Path vs Temperature ===
+
+  Temp (K)   Natural Si MFP       Pure 28Si MFP        Ratio     
+  ---------- -------------------- -------------------- ----------
+  300        10.0 nm              20.0 nm              2.0       
+  200        15.0 nm              30.0 nm              2.0       
+  150        20.0 nm              40.0 nm              2.0       
+  100        30.0 nm              60.0 nm              2.0       
+  77         39.0 nm              88.8 nm              2.3       
+  50         60.0 nm              169.7 nm             2.8       
+  30         60.0 nm              365.1 nm             6.1       
+  20         60.0 nm              670.8 nm             11.2      
+  10         60.0 nm              60.0 μm              1000.0    
+  4          60.0 nm              150.0 μm             2500.0    
+  1          60.0 nm              600.0 μm             10000.0   
+
+  Natural Si at 300K: MFP ~ 10 nm. Gate length is 1.2 nm. Fits.
+  Natural Si at 77K:  MFP ~ 40 nm. 8-bit adder path is 53 nm. Marginal.
+  Pure 28Si at 300K:  MFP ~ 20 nm. Small circuits work at room temp.
+  Pure 28Si at 77K:   MFP ~ 220 nm. 64-bit adder path is 448 nm. Marginal.
+  Pure 28Si at 4K:    MFP ~ 100 μm. Any practical circuit fits.
+
+=== Experiment 52 Complete ===
+
+=== Experiment 53: Shielding Design ===
+
+  Threat model:
+    1. Thermal phonons — scatter electrons off their paths
+    2. Electromagnetic noise — perturb electron phase
+    3. Vibration — shift lattice sites during transit
+    4. Cosmic rays — knock atoms out of position
+
+  THREAT 1: Thermal Phonons
+
+    8-bit adder path length: 53 nm
+
+    Natural Si:  MFP > 53 nm requires T < 57 K
+    Pure 28Si:   MFP > 53 nm requires T < 113 K
+
+    90% reliability (10x MFP=530 nm):
+      Natural Si: 5.7 K
+      Pure 28Si:  23 K
+    99% reliability (100x MFP=5300 nm):
+      Natural Si: 0.6 K
+      Pure 28Si:  10 K
+    99.9% reliability (1000x MFP=53000 nm):
+      Natural Si: 0.1 K
+      Pure 28Si:  10 K
+
+    SOLUTION:
+      Small circuits (< 20 gates): room temperature, natural Si
+      Medium circuits (< 100 gates): room temperature, pure 28Si
+      Large circuits (100+ gates): cool to 77K (liquid nitrogen)
+      Very large circuits: cool to 4K (closed-cycle cryocooler)
+
+      Liquid nitrogen: $0.10/liter, widely available, simple dewar
+      Closed-cycle 4K: $10-50k, maintenance-free, standard lab equipment
+      No dilution fridge needed. No sub-kelvin temperatures.
+
+  THREAT 2: Electromagnetic Noise
+
+    Silicon is transparent to EM below ~100 GHz.
+    The substrate provides no EM shielding.
+
+    SOLUTION: Faraday cage
+      Material: copper or aluminum
+      Thickness: 1 mm (500 skin depths at 1 GHz)
+      Attenuation: > 200 dB at all relevant frequencies
+      Cost: negligible (stamped metal box)
+
+  THREAT 3: Vibration
+
+    Gate transit time: 1.17e-15 s (1.18 fs)
+    Displacement limit: 0.1 nm (10% of bond length)
+
+    Debye frequency: 8.44e+13 rad/s
+    Si atom mass: 4.66e-26 kg
+
+     300 K: RMS displacement = 0.0035 nm, margin = 28x  OK
+      77 K: RMS displacement = 0.0018 nm, margin = 56x  OK
+       4 K: RMS displacement = 0.0004 nm, margin = 245x  OK
+       1 K: RMS displacement = 0.0002 nm, margin = 491x  OK
+
+    At all temperatures, thermal vibration is << bond length.
+    Silicon is a rigid lattice. Vibration is not a threat.
+
+    External mechanical vibration: the chip is nanometers across.
+    Any vibration that moves the whole chip moves all atoms equally.
+    The electron paths move with the lattice. No relative displacement.
+    Only vibration MODES that deform the lattice matter = phonons = Threat 1.
+
+    SOLUTION: Threat 3 reduces to Threat 1. Phonon control is sufficient.
+
+  THREAT 4: Cosmic Rays
+
+    Chip area: 3e-11 cm²
+    Cosmic ray flux (sea level): 1 per cm² per minute
+    Hit rate: 5e-13 per second
+    Mean time between hits: 63376 years
+
+    SOLUTION: not a concern. The chip area is too small.
+    For a full processor (~0.06 μm²): MTBH ~ 600 years. Still negligible.
+
+=== Experiment 53 Complete ===
+
+=== Experiment 54: Enclosure Specification ===
+
+  SUBSTRATE COMPUTING CHIP ENCLOSURE
+  For circuits up to 100 gates (8-bit adder class)
+
+  Option A: Room Temperature (pure 28Si, small circuits)
+  ─────────────────────────────────────────────────────
+    Chip material:    isotopically pure 28Si (99.995%)
+    Operating temp:   300 K (ambient)
+    Max circuit size: ~20 gates (MFP margin > 10x)
+    Enclosure:        copper Faraday cage, 1mm wall
+    Dimensions:       10mm × 10mm × 5mm (chip is nm-scale inside)
+    Cooling:          none
+    Power supply:     electron injector (nW scale)
+    Cost:             material cost only (~$10 for enclosure)
+    Maintenance:      none
+
+  Option B: Liquid Nitrogen (medium circuits)
+  ────────────────────────────────────────────
+    Chip material:    isotopically pure 28Si
+    Operating temp:   77 K
+    Max circuit size: ~100 gates (MFP margin > 10x)
+    Enclosure:        copper cage inside vacuum dewar
+    Cooling:          LN2 bath or cold finger
+    LN2 consumption:  < 1 liter/day (chip heat << dewar losses)
+    Power supply:     electron injector (nW scale)
+    Cost:             ~$500 (dewar) + $0.10/day (LN2)
+    Maintenance:      refill LN2
+
+  Option C: Cryocooler (large circuits)
+  ───────────────────────────────────────
+    Chip material:    isotopically pure 28Si
+    Operating temp:   4 K
+    Max circuit size: unlimited (MFP > 100 μm)
+    Enclosure:        copper cage on cryocooler cold head
+    Cooling:          closed-cycle Gifford-McMahon or pulse tube
+    Electrical power: 1-5 kW for cryocooler compressor
+    Power supply:     electron injector (nW scale)
+    Cost:             $10k-50k (cryocooler)
+    Maintenance:      compressor service every 2-3 years
+
+  Comparison with quantum computing enclosures:
+  ─────────────────────────────────────────────
+    Superconducting qubits:  10 mK (dilution fridge, $500k-2M)
+    Trapped ions:            vacuum + lasers ($1M+)
+    Substrate computing:     77K or 4K ($500-50k)
+    Substrate does NOT need sub-kelvin temperatures.
+    Substrate does NOT need vacuum (at 77K, dewar provides it).
+    Substrate does NOT need laser alignment.
+
+  Total system comparison (8-bit adder):
+  ──────────────────────────────────────
+
+  Component            CMOS 3nm                 Substrate (Option A)    
+  -------------------- ------------------------ ------------------------
+  Chip                 die on PCB               28Si chip in Cu box     
+  Cooling              heatsink + fan           none                    
+  Power delivery       regulated supply, VRM    nW injector             
+  Clock                PLL, distribution tree   none (transit time)     
+  I/O                  SerDes, PHY              electron in/out paths   
+  ESD protection       diode clamps             Faraday cage            
+  Heat output          milliwatts               picowatts               
+  Board area           cm² scale                mm² scale (mostly box)  
+  System cost          $1-10 (mass prod)        ~$10 (enclosure)        
+
+  The enclosure is larger than the chip by a factor of ~10^7.
+  The chip is nanometers. The enclosure is millimeters.
+  The enclosure exists to hold the chip and block EM noise.
+  It is a metal box. The simplest possible packaging.
+
+=== Experiment 54 Complete ===
+
