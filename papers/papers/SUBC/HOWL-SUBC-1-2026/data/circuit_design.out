@@ -1,0 +1,128 @@
+=== Experiment 10: SU(2) Swap ===
+
+  Single SU(2) gate:
+  Truth table (2 electrons, 1 gates) 1x SU(2)
+  Input | Output probabilities
+  -----+-----------------------------------------
+  00   | |00>:0.500, |11>:0.500
+  10   | |10>:0.500, |01>:0.500
+  01   | |10>:0.500, |01>:0.500
+  11   | |00>:0.500, |11>:0.500
+
+  Double SU(2) gate (swap):
+  Truth table (2 electrons, 2 gates) 2x SU(2)
+  Input | Output probabilities
+  -----+-----------------------------------------
+  00   | |11>:1.000
+  10   | |01>:1.000
+  01   | |10>:1.000
+  11   | |00>:1.000
+
+  Budget report:
+    A: used=1.000000, free=0.000000 OK
+      No more gates possible
+    B: used=1.000000, free=0.000000 OK
+      No more gates possible
+
+  |10> -> |01> probability: 1.000000
+  Full swap: True
+
+=== Experiment 10 Complete ===
+
+=== Experiment 11: Controlled Tangle ===
+
+  Uncontrolled A-B gate:
+  Truth table (2 electrons, 1 gates) uncontrolled
+  Input | Output probabilities
+  -----+-----------------------------------------
+  00   | |00>:0.500, |11>:0.500
+  10   | |10>:0.500, |01>:0.500
+  01   | |10>:0.500, |01>:0.500
+  11   | |00>:0.500, |11>:0.500
+
+  Controlled gate (C controls A-B):
+  Truth table (3 electrons, 3 gates) C-A, A-B, C-A
+  Input | Output probabilities
+  ------+-----------------------------------------
+  000   | |110>:0.500, |011>:0.500
+  100   | |010>:0.500, |111>:0.500
+  010   | |100>:0.500, |001>:0.500
+  110   | |000>:0.500, |101>:0.500
+  001   | |010>:0.500, |111>:0.500
+  101   | |110>:0.500, |011>:0.500
+  011   | |000>:0.500, |101>:0.500
+  111   | |100>:0.500, |001>:0.500
+
+  Budget report:
+    C: used=1.000000, free=0.000000 OK
+      No more gates possible
+    A: used=1.500000, free=-0.500000 OVER BUDGET
+      No more gates possible
+    B: used=0.500000, free=0.500000 OK
+      Can accept another U(1) gate
+
+=== Experiment 11 Complete ===
+
+=== Experiment 12: Gate Depth Cascade ===
+
+  1 U(1) gates: 2 basis states occupied, norm_diff=8.71e-46
+  2 U(1) gates: 4 basis states occupied, norm_diff=1.74e-45
+  3 U(1) gates: 8 basis states occupied, norm_diff=2.61e-45
+  4 U(1) gates: 16 basis states occupied, norm_diff=3.49e-45
+  5 U(1) gates: 32 basis states occupied, norm_diff=4.36e-45
+  6 U(1) gates: 64 basis states occupied, norm_diff=5.23e-45
+
+  Budget report:
+    A: used=0.878680, free=0.121320 OK
+      No more gates possible
+    B0: used=0.146447, free=0.853553 OK
+      Can accept another U(1) gate
+    B1: used=0.146447, free=0.853553 OK
+      Can accept another U(1) gate
+    B2: used=0.146447, free=0.853553 OK
+      Can accept another U(1) gate
+    B3: used=0.146447, free=0.853553 OK
+      Can accept another U(1) gate
+    B4: used=0.146447, free=0.853553 OK
+      Can accept another U(1) gate
+    B5: used=0.146447, free=0.853553 OK
+      Can accept another U(1) gate
+
+=== Experiment 12 Complete ===
+
+=== Experiment 13: Mixed Strengths and Budget Overflow ===
+
+  Budget report:
+    A: used=1.500000, free=-0.500000 OVER BUDGET
+      No more gates possible
+    B: used=0.146447, free=0.853553 OK
+      Can accept another U(1) gate
+    C: used=0.500000, free=0.500000 OK
+      Can accept another U(1) gate
+    D: used=0.853553, free=0.146447 OK
+      Can accept another U(1) gate
+
+  Hilbert space norm: 1.0000000000 (math works, physics doesn't)
+
+  Valid alternative (3x U(1)):
+  Budget report:
+    A: used=0.439340, free=0.560660 OK
+      Can accept another U(1) gate
+    B: used=0.146447, free=0.853553 OK
+      Can accept another U(1) gate
+    C: used=0.146447, free=0.853553 OK
+      Can accept another U(1) gate
+    D: used=0.146447, free=0.853553 OK
+      Can accept another U(1) gate
+
+  Output state:
+    |....> amp=(0.788581, 0.000000) prob=0.621859
+    |AB..> amp=(-0.326641, 0.000000) prob=0.106694
+    |A.C.> amp=(-0.326641, 0.000000) prob=0.106694
+    |.BC.> amp=(-0.135299, 0.000000) prob=0.018306
+    |A..D> amp=(-0.326641, 0.000000) prob=0.106694
+    |.B.D> amp=(-0.135299, 0.000000) prob=0.018306
+    |..CD> amp=(-0.135299, 0.000000) prob=0.018306
+    |ABCD> amp=(0.056043, 0.000000) prob=0.003141
+
+=== Experiment 13 Complete ===

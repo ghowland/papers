@@ -1,0 +1,103 @@
+=== Experiment 14: Path-Controlled SU(2) Gate ===
+
+  Truth table (3 electrons, 1 ops) C controls A-B SU(2)
+  C A B  | Output
+  ---------------
+  0 0 0  | |0 0 0>:1.000
+  1 0 0  | |1 0 0>:0.500, |1 1 1>:0.500
+  0 1 0  | |0 1 0>:1.000
+  1 1 0  | |1 1 0>:0.500, |1 0 1>:0.500
+  0 0 1  | |0 0 1>:1.000
+  1 0 1  | |1 1 0>:0.500, |1 0 1>:0.500
+  0 1 1  | |0 1 1>:1.000
+  1 1 1  | |1 0 0>:0.500, |1 1 1>:0.500
+
+  Budget report:
+    C: used=0.146447, free=0.853553 OK
+    A: used=0.500000, free=0.500000 OK
+    B: used=0.500000, free=0.500000 OK
+
+  |000> -> |000> prob: 1.000000 (expect 1.0)
+  |010> -> |010> prob: 1.000000 (expect 1.0)
+  |100> output:
+    |C..> amp=(0.707107, 0.000000) prob=0.500000
+    |CAB> amp=(-0.707107, 0.000000) prob=0.500000
+  |110> output:
+    |CA.> amp=(0.707107, 0.000000) prob=0.500000
+    |C.B> amp=(0.707107, 0.000000) prob=0.500000
+  All 8 inputs: norm conserved to <1e-30
+
+=== Experiment 14 Complete ===
+
+=== Experiment 15: Controlled NOT (Double Controlled SU(2)) ===
+
+  Truth table (2 electrons, 1 ops) Single controlled SU(2) C-T
+  C T  | Output
+  -------------
+  0 0  | |0 0>:1.000
+  1 0  | |1 0>:1.000
+  0 1  | |0 1>:1.000
+  1 1  | |1 1>:1.000
+
+  Truth table (2 electrons, 2 ops) Double controlled SU(2) C-T
+  C T  | Output
+  -------------
+  0 0  | |0 0>:1.000
+  1 0  | |1 0>:1.000
+  0 1  | |0 1>:1.000
+  1 1  | |1 1>:1.000
+
+  Budget report:
+    C: used=1.292893, free=-0.292893 OVER BUDGET
+    T: used=1.000000, free=0.000000 OK
+
+=== Experiment 15 Complete ===
+
+=== Experiment 16: Toffoli (Two Controls) ===
+
+  Doubly controlled gate: apply rotation on T only when C1=1 AND C2=1
+
+  0 0 0  | |0 0 0>:1.000
+  1 0 0  | |1 0 0>:1.000
+  0 1 0  | |0 1 0>:1.000
+  1 1 0  | |1 1 0>:0.500, |1 1 1>:0.500
+  0 0 1  | |0 0 1>:1.000
+  1 0 1  | |1 0 1>:1.000
+  0 1 1  | |0 1 1>:1.000
+  1 1 1  | |1 1 0>:0.500, |1 1 1>:0.500
+
+  Budget report (doubly controlled SU(2)):
+    C1: U(1) fork cost = 0.146447
+    C2: U(1) fork cost = 0.146447
+    T:  SU(2) gate cost = 0.500000
+    Total system cost: 0.792893
+
+=== Experiment 16 Complete ===
+
+=== Experiment 17: Path vs Algebra ===
+
+  Algebraic controlled SU(2) (experiment 14 replay):
+    C=0, A=0, B=0: |000>:1.000
+    C=1, A=0, B=0: |100>:0.500, |111>:0.500
+    C=0, A=1, B=0: |010>:1.000
+    C=1, A=1, B=0: |110>:0.500, |101>:0.500
+
+  Physical interpretation:
+    C=0: target path bypasses gate site. A,B unaffected. CORRECT.
+    C=1: target path goes through gate site. A,B tangle. CORRECT.
+    The control does not touch A or B. It selects the path.
+    Budget: C uses U(1) at fork. A,B use SU(2) at gate.
+    No three-body interaction. Two sequential two-body interactions
+    mediated by lattice geometry.
+
+  Path routing cost analysis:
+    Fork (C selects path):    0.146447 on C
+    Gate (A tangles B):       0.500000 on A and B
+    Total on C:               0.146447
+    Total on A:               0.500000
+    Total on B:               0.500000
+    System total:             1.146447
+    All within budget: True
+
+=== Experiment 17 Complete ===
+

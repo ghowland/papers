@@ -1,0 +1,121 @@
+=== Experiment 18: NOT Gate Constructions ===
+
+  NOT v2 (ancilla transfer + controlled swap):
+  Electrons: IN(0), ANC(1)=|1>, OUT(2)=|0>
+
+    IN=0: P(OUT=1)=1.000 expected=1 norm=1.000000
+    IN=1: P(OUT=1)=0.000 expected=0 norm=1.000000
+
+  NOT v3 (path inversion — no gate, just routing):
+  Physical: IN electron hits a fork.
+  IN=0 path leads to output wire labeled '1'.
+  IN=1 path leads to output wire labeled '0'.
+  The labeling of the output wires is the inversion.
+  Cost: 0 tangle budget. The NOT is free.
+  It is a wiring choice, not a computation.
+
+=== Experiment 18 Complete ===
+
+=== Experiment 19: AND Gate ===
+
+  AND (probabilistic) gate:
+    Electrons: ['A', 'B', 'OUT']
+    Inputs: ['A', 'B']
+    Output: OUT
+
+    (0,0) -> P(out=1)=0.000 expected=0.000 norm=1.000000 PASS
+    (1,0) -> P(out=1)=0.000 expected=0.000 norm=1.000000 PASS
+    (0,1) -> P(out=1)=0.000 expected=0.000 norm=1.000000 PASS
+    (1,1) -> P(out=1)=0.500 expected=0.500 norm=1.000000 PASS
+    Result: ALL PASS
+
+  AND (deterministic, double SU(2)) gate:
+    Electrons: ['A', 'B', 'OUT']
+    Inputs: ['A', 'B']
+    Output: OUT
+
+    (0,0) -> P(out=1)=0.000 expected=0.000 norm=1.000000 PASS
+    (1,0) -> P(out=1)=0.000 expected=0.000 norm=1.000000 PASS
+    (0,1) -> P(out=1)=0.000 expected=0.000 norm=1.000000 PASS
+    (1,1) -> P(out=1)=1.000 expected=1.000 norm=1.000000 PASS
+    Result: ALL PASS
+
+    Budget (deterministic AND):
+      A: 2 * U(1) fork = 0.292893
+      B: 2 * U(1) fork = 0.292893
+      OUT: 2 * SU(2) gate = 1.000000
+      All within budget: True
+
+=== Experiment 19 Complete ===
+
+=== Experiment 20: OR Gate ===
+
+  OR = NOT(AND(NOT(A), NOT(B))) — all NOTs are free (wiring)
+
+    A=0, B=0: OR=-0.000 expected=0.000 norm=1.000000 PASS
+    A=0, B=1: OR=1.000 expected=1.000 norm=1.000000 PASS
+    A=1, B=0: OR=1.000 expected=1.000 norm=1.000000 PASS
+    A=1, B=1: OR=1.000 expected=1.000 norm=1.000000 PASS
+    Result: ALL PASS
+
+    Budget: same as AND (NOTs are free)
+      A: 0.292893
+      B: 0.292893
+      OUT: 1.000000
+
+=== Experiment 20 Complete ===
+
+=== Experiment 21: XOR Gate ===
+
+  XOR via controlled swap with ancilla:
+  A controls B-ANC swap. ANC starts |1>.
+  A=0: B unchanged.
+  A=1: B swaps with ANC (B flips).
+
+    A=0, B=0: P(B=1)=0.000 expected=0.000 norm=1.000000 PASS
+    A=0, B=1: P(B=1)=1.000 expected=1.000 norm=1.000000 PASS
+    A=1, B=0: P(B=1)=1.000 expected=1.000 norm=1.000000 PASS
+    A=1, B=1: P(B=1)=0.000 expected=0.000 norm=1.000000 PASS
+    Result: ALL PASS
+
+    Budget:
+      A: 2 * U(1) control = 0.292893
+      B: 2 * SU(2) gate = 1.000000
+      ANC: 2 * SU(2) gate = 1.000000
+      All within budget: True
+
+=== Experiment 21 Complete ===
+
+=== Experiment 22: NAND Gate ===
+
+  NAND = AND with inverted output (NOT is free)
+
+    A=0, B=0: NAND=1.000 expected=1.000 norm=1.000000 PASS
+    A=0, B=1: NAND=1.000 expected=1.000 norm=1.000000 PASS
+    A=1, B=0: NAND=1.000 expected=1.000 norm=1.000000 PASS
+    A=1, B=1: NAND=-0.000 expected=0.000 norm=1.000000 PASS
+    Result: ALL PASS
+
+    NAND is universal. Any classical circuit can be built from NAND.
+    In substrate computing, NAND = doubly controlled double-SU(2) + wiring.
+    Cost per NAND: A=0.293, B=0.293, OUT=1.000
+
+=== Experiment 22 Complete ===
+
+=== Gate Cost Summary ===
+
+  Gate   Budget Cost                                   Method
+  ------ --------------------------------------------- ----------------------------------------
+  NOT    0 (wiring only)                               Path inversion at fork
+  AND    A:0.293 B:0.293 OUT:1.000                     Doubly controlled double-SU(2)
+  OR     A:0.293 B:0.293 OUT:1.000                     De Morgan: NOT(AND(NOT,NOT))
+  XOR    A:0.293 B:1.000 ANC:1.000                     Controlled swap with ancilla
+  NAND   A:0.293 B:0.293 OUT:1.000                     AND + inverted output
+
+  Key insight: NOT is free. It is geometry, not computation.
+  All other gates reduce to controlled tangle + path routing.
+  NAND is universal. Any classical circuit is buildable.
+  Every gate conserves norm. Every gate respects ceiling.
+
+=== Gate Cost Summary Complete ===
+

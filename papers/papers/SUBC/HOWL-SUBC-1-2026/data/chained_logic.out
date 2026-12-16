@@ -1,0 +1,82 @@
+=== Experiment 23: Half Adder ===
+
+  Electrons: ['A', 'B', 'SUM', 'CARRY', 'ANC']
+  Hilbert space: 2^5 = 32 dimensions
+
+    0+0 = 00  (SUM=0.000 CARRY=0.000)  norm=1.000000  PASS
+    0+1 = 01  (SUM=1.000 CARRY=0.000)  norm=1.000000  PASS
+    1+0 = 01  (SUM=1.000 CARRY=0.000)  norm=1.000000  PASS
+    1+1 = 10  (SUM=0.000 CARRY=1.000)  norm=1.000000  PASS
+
+    Result: ALL PASS
+
+    Budget per half adder:
+      A:     0.586
+      B:     0.586
+      SUM:   2.000
+      CARRY: 1.000
+      ANC:   2.000
+      OVER BUDGET: SUM=2.000, ANC=2.000
+
+=== Experiment 23 Complete ===
+
+=== Experiment 24: Full Adder ===
+
+  Electrons: 9 (['A', 'B', 'Cin', 'SUM', 'Cout', 'ps', 'ax1', 'ax2', 'tc'])
+  Hilbert space: 2^9 = 512 dimensions
+
+    0+0+0=0  SUM=0.000 Cout=0.000 (00)  norm=1.000000  PASS
+    0+0+1=1  SUM=1.000 Cout=0.000 (01)  norm=1.000000  PASS
+    0+1+0=1  SUM=1.000 Cout=0.000 (01)  norm=1.000000  PASS
+    0+1+1=2  SUM=0.000 Cout=1.000 (10)  norm=1.000000  PASS
+    1+0+0=1  SUM=1.000 Cout=0.000 (01)  norm=1.000000  PASS
+    1+0+1=2  SUM=0.000 Cout=1.000 (10)  norm=1.000000  PASS
+    1+1+0=2  SUM=0.000 Cout=1.000 (10)  norm=1.000000  PASS
+    1+1+1=3  SUM=1.000 Cout=1.000 (11)  norm=1.000000  PASS
+
+    Result: ALL PASS
+
+    Resource count:
+      Input electrons:   3 (A, B, Cin)
+      Output electrons:  2 (SUM, Cout)
+      Ancilla electrons: 4 (partial_sum, xor_anc1, xor_anc2, temp_carry)
+      Total electrons:   9
+      Hilbert space:     512 dimensions
+      Tangle gates:      10 (2 AND + 4 XOR swaps)
+
+=== Experiment 24 Complete ===
+
+=== Experiment 25: 2-Bit Ripple Carry Adder ===
+
+  Electrons: 13
+  Hilbert space: 2^13 = 8192 dimensions
+
+    00 + 00 = 000 (0+0=0)  norm=1.000000  PASS
+    00 + 01 = 001 (0+1=1)  norm=1.000000  PASS
+    00 + 10 = 010 (0+2=2)  norm=1.000000  PASS
+    00 + 11 = 011 (0+3=3)  norm=1.000000  PASS
+    01 + 00 = 001 (1+0=1)  norm=1.000000  PASS
+    01 + 01 = 010 (1+1=2)  norm=1.000000  PASS
+    01 + 10 = 011 (1+2=3)  norm=1.000000  PASS
+    01 + 11 = 100 (1+3=4)  norm=1.000000  PASS
+    10 + 00 = 010 (2+0=2)  norm=1.000000  PASS
+    10 + 01 = 011 (2+1=3)  norm=1.000000  PASS
+    10 + 10 = 100 (2+2=4)  norm=1.000000  PASS
+    10 + 11 = 101 (2+3=5)  norm=1.000000  PASS
+    11 + 00 = 011 (3+0=3)  norm=1.000000  PASS
+    11 + 01 = 100 (3+1=4)  norm=1.000000  PASS
+    11 + 10 = 101 (3+2=5)  norm=1.000000  PASS
+    11 + 11 = 110 (3+3=6)  norm=1.000000  PASS
+
+    Result: ALL PASS
+
+    Resource summary:
+      Input electrons:    4 (A0, A1, B0, B1)
+      Output electrons:   3 (S0, S1, Cout)
+      Ancilla electrons:  6
+      Total electrons:   13
+      Hilbert space:   8192 dimensions
+      Tangle gates:      16
+
+=== Experiment 25 Complete ===
+

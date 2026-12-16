@@ -1,0 +1,113 @@
+=== Experiment 4: Sequential Gates ===
+
+  Three gates at (-2,0), (0,0), (2,0)
+
+  Initial norm: 4.000000 (expect 4.0)
+
+  Propagating 4 electrons for 11 ticks
+
+  Tick 3: GATE at (-2, 0)
+    A: amp = (0.923880, 0.382683)
+    B: amp = (0.923880, -0.382683)
+  Tick 5: GATE at (0, 0)
+    A: amp = (0.853553, 0.736237)
+    C: amp = (1.070326, -0.353553)
+  Tick 7: GATE at (2, 0)
+    A: amp = (0.788581, 1.062878)
+    D: amp = (1.205625, -0.326641)
+
+  Final states:
+    A: amp=(0.788581, 1.062878), prob=1.751568
+      tangled_with=D, tangle=0.146447
+    B: amp=(0.923880, -0.382683), prob=1.000000
+      tangled_with=A, tangle=0.146447
+    C: amp=(1.070326, -0.353553), prob=1.270598
+      tangled_with=A, tangle=0.146447
+    D: amp=(1.205625, -0.326641), prob=1.560226
+      tangled_with=A, tangle=0.146447
+
+  Final norm: 5.5823922003
+  Norm difference: 1.58e+00
+  Norm conserved (<1e-30): False
+
+  Electron A amplitude evolution:
+    tick 0: (-5, 0) amp=(1.000000, 0.000000) prob=1.000000
+    tick 1: (-4, 0) amp=(1.000000, 0.000000) prob=1.000000
+    tick 2: (-3, 0) amp=(1.000000, 0.000000) prob=1.000000
+    tick 3: (-2, 0) amp=(0.923880, 0.382683) prob=1.000000
+    tick 4: (-1, 0) amp=(0.923880, 0.382683) prob=1.000000
+    tick 5: (0, 0) amp=(0.853553, 0.736237) prob=1.270598
+    tick 6: (1, 0) amp=(0.853553, 0.736237) prob=1.270598
+    tick 7: (2, 0) amp=(0.788581, 1.062878) prob=1.751568
+    tick 8: (3, 0) amp=(0.788581, 1.062878) prob=1.751568
+    tick 9: (4, 0) amp=(0.788581, 1.062878) prob=1.751568
+    tick 10: (5, 0) amp=(0.788581, 1.062878) prob=1.751568
+
+=== Experiment 4 Complete ===
+
+=== Experiment 5: Budget Exhaustion ===
+
+  Sequential gate budget tracking:
+    Gate 1: fired. Budget remaining: 0.853553
+    Gate 2: fired. Budget remaining: 0.707107
+    Gate 3: fired. Budget remaining: 0.560660
+    Gate 4: fired. Budget remaining: 0.414214
+    Gate 5: fired. Budget remaining: 0.267767
+    Gate 6: fired. Budget remaining: 0.121320
+    Gate 7: BLOCKED. Budget 0.121320 < floor 0.146447
+    Gate 8: BLOCKED. Budget 0.121320 < floor 0.146447
+
+  Total gates fired: 6
+  Ceiling: 6
+  Match: True
+
+  Mixed gate strengths:
+    Gate 1 (U(1), cost=0.146447): fired. Remaining: 0.853553
+    Gate 2 (SU(2), cost=0.500000): fired. Remaining: 0.353553
+    Gate 3 (U(1), cost=0.146447): fired. Remaining: 0.207107
+    Gate 4 (U(1), cost=0.146447): fired. Remaining: 0.060660
+    Gate (U(1), cost=0.146447): BLOCKED. Budget 0.060660 < cost
+
+  Total gates fired: 4
+
+  Budget used: 0.939340
+  Budget remaining: 0.060660
+  Remaining < U(1) cost: True
+  Remaining < SU(2) cost: True
+
+  Sub-floor remaining: 0.060660
+  Floor: 0.146447
+  Remaining / Floor: 0.4142
+  No gate possible: True
+
+=== Experiment 5 Complete ===
+
+=== Experiment 6: Variable Gate Strengths ===
+
+  U(1) gate (cost=0.146447):
+    X: amp=(0.923880, 0.382683), prob=1.000000
+    Y: amp=(0.923880, -0.382683), prob=1.000000
+    Tangle: 0.146447
+    Norm: 2.0000000000 (diff: 1.74e-45)
+
+  SU(2) gate (cost=0.500000):
+    X: amp=(0.707107, 0.707107), prob=1.000000
+    Y: amp=(0.707107, -0.707107), prob=1.000000
+    Tangle: 0.500000
+    Norm: 2.0000000000 (diff: 8.18e-98)
+
+  SU(3) gate (cost=0.853553):
+    X: amp=(0.382683, 0.923880), prob=1.000000
+    Y: amp=(0.382683, -0.923880), prob=1.000000
+    Tangle: 0.853553
+    Norm: 2.0000000000 (diff: 1.74e-45)
+
+  Tangle = channel cost verification:
+    U(1):  sin^2(pi/8)  = 0.146447
+    SU(2): sin^2(pi/4)  = 0.500000
+    SU(3): sin^2(3pi/8) = 0.853553
+    Sum: 1.500000
+    Sum == 3/2: True
+
+=== Experiment 6 Complete ===
+

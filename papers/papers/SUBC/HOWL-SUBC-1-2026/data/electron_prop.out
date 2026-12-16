@@ -1,0 +1,47 @@
+=== Experiment 3: Electron Propagation ===
+
+  cos(pi/8) = 0.923880
+  sin(pi/8) = 0.382683
+  cos^2 + sin^2 = 1.0000000000
+  sin^2(pi/8) = 0.146447
+  FLOOR = 0.146447
+
+  Initial norm: 2.000000 (expect 2.0)
+
+  Propagating 2 electrons for 7 ticks
+
+  Tick 3: GATE at (0, 0)
+    A: amp = (0.923880, 0.382683)
+    B: amp = (0.923880, -0.382683)
+
+  Final states:
+    A: coord=(3, 0), amp=(0.923880, 0.382683), prob=1.000000
+      tangled_with=B, tangle=0.146447
+    B: coord=(1, -1), amp=(0.923880, -0.382683), prob=1.000000
+      tangled_with=A, tangle=0.146447
+
+  Final norm: 2.0000000000
+  Norm difference: 1.74e-45
+  Norm conserved (exact): False
+  Norm conserved (<1e-30): True
+
+  Propagation history:
+    A:
+      tick 0: (-3, 0) amp=(1.000000, 0.000000)
+      tick 1: (-2, 0) amp=(1.000000, 0.000000)
+      tick 2: (-1, 0) amp=(1.000000, 0.000000)
+      tick 3: (0, 0) amp=(0.923880, 0.382683)
+      tick 4: (1, 0) amp=(0.923880, 0.382683)
+      tick 5: (2, 0) amp=(0.923880, 0.382683)
+      tick 6: (3, 0) amp=(0.923880, 0.382683)
+    B:
+      tick 0: (-1, 1) amp=(1.000000, 0.000000)
+      tick 1: (-1, 1) amp=(1.000000, 0.000000)
+      tick 2: (-1, 1) amp=(1.000000, 0.000000)
+      tick 3: (0, 0) amp=(0.923880, -0.382683)
+      tick 4: (1, -1) amp=(0.923880, -0.382683)
+      tick 5: (1, -1) amp=(0.923880, -0.382683)
+      tick 6: (1, -1) amp=(0.923880, -0.382683)
+
+=== Experiment 3 Complete ===
+

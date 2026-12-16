@@ -1,0 +1,73 @@
+=== Experiment 8: Two Electrons Single Gate (Hilbert Space) ===
+
+  Initial norm: 1.000000
+  Initial state:
+    |..> amp=(1.000000, 0.000000) prob=1.000000
+
+  Propagating 2 electrons for 7 ticks
+  Hilbert space dimension: 4
+
+  Tick 3: GATE at (0, 0) between A and B
+    Norm: 1.0000000000
+
+  Final state:
+    |..> amp=(0.923880, 0.000000) prob=0.853553
+    |AB> amp=(-0.382683, 0.000000) prob=0.146447
+
+  Final norm: 1.0000000000
+  Norm difference from 1: 8.71e-46
+  Norm conserved (<1e-30): True
+
+=== Experiment 8 Complete ===
+
+=== Experiment 7: Sequential Gates (Hilbert Space) ===
+
+  Initial norm: 1.000000
+  Initial state:
+    |....> amp=(1.000000, 0.000000) prob=1.000000
+
+  Propagating 4 electrons for 11 ticks
+  Hilbert space dimension: 16
+
+  Tick 3: GATE at (-2, 0) between A and B
+    Norm: 1.0000000000
+  Tick 5: GATE at (0, 0) between A and C
+    Norm: 1.0000000000
+  Tick 7: GATE at (2, 0) between A and D
+    Norm: 1.0000000000
+
+  Final state:
+    |....> amp=(0.788581, 0.000000) prob=0.621859
+    |AB..> amp=(-0.326641, 0.000000) prob=0.106694
+    |A.C.> amp=(-0.326641, 0.000000) prob=0.106694
+    |.BC.> amp=(-0.135299, 0.000000) prob=0.018306
+    |A..D> amp=(-0.326641, 0.000000) prob=0.106694
+    |.B.D> amp=(-0.135299, 0.000000) prob=0.018306
+    |..CD> amp=(-0.135299, 0.000000) prob=0.018306
+    |ABCD> amp=(0.056043, 0.000000) prob=0.003141
+
+  Final norm: 1.0000000000
+  Norm difference from 1: 2.61e-45
+  Norm conserved (<1e-30): True
+
+=== Experiment 7 Complete ===
+
+=== Experiment 9: Three Gate Strengths (Hilbert Space) ===
+
+  U(1) gate (cost=0.146447):
+    |..> amp=(0.923880, 0.000000) prob=0.853553
+    |AB> amp=(-0.382683, 0.000000) prob=0.146447
+    Norm: 1.0000000000 (diff: 8.71e-46)
+
+  SU(2) gate (cost=0.500000):
+    |..> amp=(0.707107, 0.000000) prob=0.500000
+    |AB> amp=(-0.707107, 0.000000) prob=0.500000
+    Norm: 1.0000000000 (diff: 4.09e-98)
+
+  SU(3) gate (cost=0.853553):
+    |..> amp=(0.382683, 0.000000) prob=0.146447
+    |AB> amp=(-0.923880, 0.000000) prob=0.853553
+    Norm: 1.0000000000 (diff: 8.71e-46)
+
+=== Experiment 9 Complete ===
+

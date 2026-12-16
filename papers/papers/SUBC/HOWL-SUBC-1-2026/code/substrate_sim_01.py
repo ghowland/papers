@@ -13,18 +13,19 @@ from vdr.math.number_theory import vdr_pow
 CEILING = VDR(6)                          # max simultaneous tangles
 BETA = PI / VDR(4)                        # pi/4, L1/L2 conversion
 
-def channel_cost(n):
-    """sin^2(n * pi / 8) — tangle cost at gauge index n."""
-    # sin(n*pi/8) via sin_series at rational argument n/8 * pi
-    # Use identity: sin^2(x) = (1 - cos(2x)) / 2
-    angle = VDR(n) * PI / VDR(8)          # n*pi/8
-    double_angle = VDR(2) * angle         # 2n*pi/8 = n*pi/4
-    cos_2x = cos_series(double_angle, depth=20)
-    return (VDR(1) - cos_2x) / VDR(2)
+# Exact channel costs from algebraic identities:
+#   sin^2(pi/4) = 1/2
+#   sin^2(pi/8) = (2 - sqrt(2)) / 4
+#   sin^2(3pi/8) = (2 + sqrt(2)) / 4
+#   sin^2(pi/8) + sin^2(3pi/8) = 1 (complementary angles)
+#
+# For VDR exact arithmetic, use sqrt(2) via Newton iteration.
+from vdr.math.transcendental import sqrt_newton
+SQRT2 = sqrt_newton(VDR(2), depth=15)
 
-COST_U1 = channel_cost(1)                # sin^2(pi/8) = 0.14645
-COST_SU2 = channel_cost(2)               # sin^2(pi/4) = 0.5
-COST_SU3 = channel_cost(3)               # sin^2(3pi/8) = 0.85355
+COST_SU2 = VDR(1, 2)                                  # sin^2(pi/4) = 1/2 exact
+COST_U1 = (VDR(2) - SQRT2) / VDR(4)                   # sin^2(pi/8) = (2-sqrt2)/4
+COST_SU3 = (VDR(2) + SQRT2) / VDR(4)                  # sin^2(3pi/8) = (2+sqrt2)/4
 FLOOR = COST_U1                           # minimum tangle per gate
 
 # --- Hex Lattice ---
@@ -212,7 +213,7 @@ def experiment_two_path_gate():
     print(f"  SU(2) N=2: {COST_SU2.to_float():.6f}")
     print(f"  SU(3) N=3: {COST_SU3.to_float():.6f}")
     print(f"  Sum 3+2+1: {(COST_U1 + COST_SU2 + COST_SU3).to_float():.6f}")
-    print(f"  Sum == 1.5: {COST_U1 + COST_SU2 + COST_SU3}")
+    print(f"  Sum == 3/2: {COST_U1 + COST_SU2 + COST_SU3 == VDR(3, 2)}")
     print()
 
     # Verify saturation
