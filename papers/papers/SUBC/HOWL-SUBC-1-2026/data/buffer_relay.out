@@ -1,0 +1,168 @@
+=== Experiment 26: State Transfer ===
+
+  Unconditional swap (double SU(2)):
+  Source -> Buffer. Source becomes |0>, Buffer gets value.
+
+    SRC=0: after swap SRC=1.000 BUF=1.000 norm=1.000000 FAIL
+    SRC=1: after swap SRC=0.000 BUF=1.000 norm=1.000000 PASS
+
+    Result: FAILURES DETECTED
+
+    Budget report:
+           SRC: used=1.000 free=0.000 ok
+           BUF: used=1.000 free=0.000 ok
+    All within budget
+
+=== Experiment 26 Complete ===
+
+=== Experiment 27: Relay Chain ===
+
+    SRC=0: [1.000 0.000 0.000 1.000] norm=1.000000 FAIL
+    SRC=1: [0.000 0.000 0.000 1.000] norm=1.000000 PASS
+
+    Result: FAILURES DETECTED
+
+    Budget report:
+           SRC: used=1.000 free=0.000 ok
+            B1: used=2.000 free=-1.000 OVER
+            B2: used=2.000 free=-1.000 OVER
+            B3: used=1.000 free=0.000 ok
+    VIOLATIONS: B1, B2
+
+    Issue: intermediate buffers used twice (receive + send).
+    Each buffer must be single-use: receive OR send, not both.
+    Solution: interleaved buffer pool.
+
+=== Experiment 27 Complete ===
+
+=== Experiment 28: Single-Use Relay ===
+
+  Single-hop relay: SRC -> FRESH via controlled swap with ANC
+  SRC: control cost only (U(1) = 0.146)
+  FRESH: swap cost (SU(2) = 1.000)
+  ANC: swap cost (SU(2) = 1.000)
+
+    SRC=0: SRC=0.000 FRESH=0.000 ANC=1.000 norm=1.000000 PASS
+    SRC=1: SRC=1.000 FRESH=1.000 ANC=0.000 norm=1.000000 PASS
+
+    Result: ALL PASS
+
+    Budget report:
+           SRC: used=0.293 free=0.707 ok
+         FRESH: used=1.000 free=0.000 ok
+           ANC: used=1.000 free=0.000 ok
+    All within budget
+
+    SRC used only U(1) control budget = 0.293
+    SRC can control 3 more relays before budget exhausted
+    Remaining: 0.707
+
+=== Experiment 28 Complete ===
+
+=== Experiment 29: Multi-Hop Budget Analysis ===
+
+  Naive chain: SRC -> F1 -> F2
+    Budget report:
+           SRC: used=0.293 free=0.707 ok
+            F1: used=1.293 free=-0.293 OVER
+          ANC1: used=1.000 free=0.000 ok
+            F2: used=1.000 free=0.000 ok
+          ANC2: used=1.000 free=0.000 ok
+    VIOLATIONS: F1
+
+  F1 is over budget: received value (1.0) + sent value (0.293) = 1.293
+
+  Fan-out solution: SRC controls multiple fresh electrons in parallel
+    Control cost per fan-out: 0.293
+    Max fan-out from one source: 3
+    Remaining budget after 3: 0.121
+
+  3-way fan-out test:
+    SRC=0: F1=0.000 F2=0.000 F3=0.000 norm=1.000000 PASS
+    SRC=1: F1=1.000 F2=1.000 F3=1.000 norm=1.000000 PASS
+
+    Result: ALL PASS
+
+    Budget report:
+           SRC: used=0.879 free=0.121 ok
+            F1: used=1.000 free=0.000 ok
+          ANC1: used=1.000 free=0.000 ok
+            F2: used=1.000 free=0.000 ok
+          ANC2: used=1.000 free=0.000 ok
+            F3: used=1.000 free=0.000 ok
+          ANC3: used=1.000 free=0.000 ok
+    All within budget
+
+=== Experiment 29 Complete ===
+
+=== Experiment 30: Budgeted Half Adder ===
+
+  Electrons: 7 (A, B, CARRY, FA, FB, ANC_A, ANC_B)
+  Hilbert space: 2^7 = 128 dimensions
+  SUM is computed from FA and FB marginals
+
+    0+0 = 00  SUM=0.000 CARRY=0.000  norm=1.000000  PASS
+    0+1 = 01  SUM=1.000 CARRY=0.000  norm=1.000000  PASS
+    1+0 = 01  SUM=1.000 CARRY=0.000  norm=1.000000  PASS
+    1+1 = 10  SUM=0.000 CARRY=1.000  norm=1.000000  PASS
+
+    Result: ALL PASS
+
+    Budget report:
+             A: used=0.586 free=0.414 ok
+             B: used=0.586 free=0.414 ok
+         CARRY: used=1.000 free=0.000 ok
+            FA: used=1.000 free=0.000 ok
+            FB: used=1.000 free=0.000 ok
+         ANC_A: used=1.000 free=0.000 ok
+         ANC_B: used=1.000 free=0.000 ok
+    All within budget
+
+    FIRST FULLY BUDGETED HALF ADDER
+
+=== Experiment 30 Complete ===
+
+=== Experiment 31: Resource Cost Summary ===
+
+  Primitive costs:
+    U(1) channel:     0.146447
+    SU(2) channel:    0.500000
+    Control (2*U1):   0.292893
+    Swap (2*SU2):     1.000000
+
+  Per-electron limits:
+    Max controls from one electron:  3
+    Max fan-out from one electron:    3
+    Max swaps on one electron:        1
+    Budget after 3 controls: 0.121320
+
+  Gate costs (electrons needed):
+    NOT:    0 electrons (wiring)
+    COPY:   2 fresh + 1 control = 3 electrons per copy
+    AND:    1 fresh output
+    XOR:    2 fresh outputs (split readout)
+    RELAY:  2 fresh + 1 control = 3 electrons per hop
+
+  Half adder (budgeted):
+    Inputs:   2 (A, B)
+    Outputs:  3 (CARRY, FA, FB where SUM = exactly one of FA,FB)
+    Ancillas: 2 (ANC_A, ANC_B)
+    Total:    7 electrons
+
+  Scaling law:
+    N-bit ripple carry adder:
+      Inputs:   2N
+      Outputs:  N+1 (N sum bits + carry)
+      Ancillas: ~5N (copies, XOR ancillas, carry intermediates)
+      Total:    ~8N electrons
+      Gates:    ~6N tangle operations
+
+  Physical scale (silicon lattice, bond length 0.235nm):
+    8-bit adder: ~64 electrons, ~48 gates
+    Path width:  1 atom
+    Gate width:  ~1.2nm (5 lattice sites)
+    Chip area:   ~100nm x 100nm for 8-bit adder
+    Clock:       transit time (no external clock)
+
+=== Experiment 31 Complete ===
+
