@@ -3,7 +3,7 @@
     "title": "The Human Goal Layer: Completing the Translator Architecture",
     "registry_id": "HOWL-LLM-15-2026",
     "series_path": "[@HOWL-LLM-14-2026] \u2192 [@HOWL-LLM-15-2026]",
-    "doi": "10.5281/zenodo.zzz",
+    "doi": "10.5281/zenodo.25269537",
     "abstract": "The companion paper [@HOWL-LLM-14-2026] proposed the Translator Architecture (V2): a system where large language models serve as format converters between humans and deterministic constraint engines. That paper described the LLM layer and the Prolog layer. It did not formalise the third layer: the human.\n\nThis paper completes the architecture by defining the human's role as the Goal Layer \u2014 the only component that determines what should exist, whether the output achieved it, and when the constraints themselves are wrong. Without the Goal Layer, the constraint engine enforces rules toward no purpose. Without the Goal Layer, the LLM translates intent that does not exist. The Goal Layer is not optional. It is the reason the system runs.\n\nThis paper defines the three-layer architecture formally, describes the data flow between layers, analyses the failure modes when the Goal Layer is removed or attenuated, examines agentic operation where human oversight is deferred, and recommends boundaries for autonomous operation based on the structural inability of any non-human layer to verify goal achievement.",
     "dependencies": [],
     "raw_content_preview": "# The Human Goal Layer: Completing the Translator Architecture ## Answers Require Intent, Constraints Require Answers, Translation Requires Both  **Registry:** [@HOWL-LLM-15-2026]  **Series Path:** [@..."

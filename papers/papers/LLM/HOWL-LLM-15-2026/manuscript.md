@@ -5,7 +5,7 @@
 
 **Series Path:** [@HOWL-LLM-14-2026] → [@HOWL-LLM-15-2026]
 
-**DOI:** 10.5281/zenodo.zzz
+**DOI:** 10.5281/zenodo.25269537
 
 **Date:** December 2026
 
