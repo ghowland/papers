@@ -1,0 +1,174 @@
+=== Experiment 82: vdr_ln Accuracy Check ===
+
+  Function   VDR result             Expected               Error
+  ---------- ---------------------- ---------------------- ------------
+  ln(2)      0.693147180559945      0.693147180559945      3.33e-16
+  ln(4)      1.386294361119891      1.386294361119891      4.44e-16
+  ln(8)      2.079441541679836      2.079441541679836      4.44e-16
+  ln(16)     2.772588722239781      2.772588722239781      0.00e+00
+  ln(10)     2.302585092994046      2.302585092994046      0.00e+00
+  ln(1.5)    0.405465108108164      0.405465108108164      3.89e-16
+
+  SNR recalculation with corrected ln:
+    SNR linear = 1000
+    Old method: 60.0000 dB
+    New method: 60.0000 dB
+    Expected:   60.0000 dB
+
+    √2 in dB: 3.0103 (expected 3.0103)
+    √16 in dB: 12.0412 (expected 12.0412)
+
+=== Experiment 82 Complete ===
+
+=== Experiment 83: Window × Stages Sweep for INT8 ===
+
+  300K, pure ²⁸Si, MFP = 20 nm
+  Injection: 1 mA, gate atten: 0.942942
+  Target: effective bits ≥ 8 (SNR ≥ 48.2 dB)
+
+  Window(ns)   Stages   Gates/stg  SNR/stg(dB)  Combined(dB)  Bits   TOPS     Power(mW)  Amps
+  ------------ -------- ---------- ------------ ------------- ------ -------- ---------- ------
+  1            1        17         40.1         40.1          6      32.8     12.8000    0
+  1            2        8          40.1         43.1          7      32.8     25.6001    128
+  1            4        4          40.1         46.1          7      32.8     51.2004    384
+  1            8        2          40.1         49.1          8      32.8     102.4009   896    ◄ INT8
+  1            16       1          40.1         52.1          8      32.8     204.8019   1920   ◄ INT8
+
+  10           1        17         50.1         50.1          8      3.3      12.8000    0      ◄ INT8
+  10           2        8          50.1         53.1          8      3.3      25.6001    128    ◄ INT8
+  10           4        4          50.1         56.1          9      3.3      51.2004    384    ◄ INT8
+  10           8        2          50.1         59.1          9      3.3      102.4009   896    ◄ INT8
+  10           16       1          50.1         62.1          10     3.3      204.8019   1920   ◄ INT8
+
+  100          1        17         60.1         60.1          9      0.3      12.8000    0      ◄ INT8
+  100          2        8          60.1         63.1          10     0.3      25.6001    128    ◄ INT8
+  100          4        4          60.1         66.1          10     0.3      51.2004    384    ◄ INT8
+  100          8        2          60.1         69.1          11     0.3      102.4009   896    ◄ INT8
+  100          16       1          60.1         72.1          11     0.3      204.8019   1920   ◄ INT8
+
+  1000         1        17         69.6         69.6          11     0.0      12.8000    0      ◄ INT8
+  1000         2        8          69.6         72.6          12     0.0      25.6001    128    ◄ INT8
+  1000         4        4          69.6         75.6          12     0.0      51.2004    384    ◄ INT8
+  1000         8        2          69.6         78.6          13     0.0      102.4009   896    ◄ INT8
+  1000         16       1          69.6         81.6          13     0.0      204.8019   1920   ◄ INT8
+
+  10000        1        17         80.1         80.1          13     0.0      12.8000    0      ◄ INT8
+  10000        2        8          80.1         83.1          13     0.0      25.6001    128    ◄ INT8
+  10000        4        4          80.1         86.1          14     0.0      51.2004    384    ◄ INT8
+  10000        8        2          80.1         89.1          14     0.0      102.4009   896    ◄ INT8
+  10000        16       1          80.1         92.1          15     0.0      204.8019   1920   ◄ INT8
+
+  BEST INT8: 8 stages, 1 ns window
+    8-bit at 32.8 TOPS, 102.4009 mW, 896 amplifiers
+
+=== Experiment 83 Complete ===
+
+=== Experiment 84: Current × Stages for INT8 ===
+
+  300K, 1 ns window, sweeping current × stages
+  Target: effective bits ≥ 8
+
+  Current      Stages   SNR/stg(dB)  Combined(dB)  Bits   TOPS     Power(mW)
+  ------------ -------- ------------ ------------- ------ -------- ----------
+  1 mA         1        40.1         40.1          6      32.8     12.8000
+  1 mA         2        40.1         43.1          7      32.8     25.6001
+  1 mA         4        40.1         46.1          7      32.8     51.2004
+  1 mA         8        40.1         49.1          8      32.8     102.4009   ◄ INT8
+  1 mA         16       40.1         52.1          8      32.8     204.8019   ◄ INT8
+  1 mA         32       40.1         55.1          9      32.8     409.6040   ◄ INT8
+
+  10 mA        1        50.1         50.1          8      32.8     128.0000   ◄ INT8
+  10 mA        2        50.1         53.1          8      32.8     256.0001   ◄ INT8
+  10 mA        4        50.1         56.1          9      32.8     512.0004   ◄ INT8
+  10 mA        8        50.1         59.1          9      32.8     1024.0009  ◄ INT8
+  10 mA        16       50.1         62.1          10     32.8     2048.0019  ◄ INT8
+  10 mA        32       50.1         65.1          10     32.8     4096.0040  ◄ INT8
+
+  100 mA       1        60.1         60.1          9      32.8     1280.0000  ◄ INT8
+  100 mA       2        60.1         63.1          10     32.8     2560.0001  ◄ INT8
+  100 mA       4        60.1         66.1          10     32.8     5120.0004  ◄ INT8
+  100 mA       8        60.1         69.1          11     32.8     10240.0009 ◄ INT8
+  100 mA       16       60.1         72.1          11     32.8     20480.0019 ◄ INT8
+  100 mA       32       60.1         75.1          12     32.8     40960.0040 ◄ INT8
+
+  INT8 configurations found:
+    1 mA, 8 stages: 8-bit, 32.8 TOPS, 102.40 mW
+    1 mA, 16 stages: 8-bit, 32.8 TOPS, 204.80 mW
+    1 mA, 32 stages: 9-bit, 32.8 TOPS, 409.60 mW
+    10 mA, 1 stages: 8-bit, 32.8 TOPS, 128.00 mW
+    10 mA, 2 stages: 8-bit, 32.8 TOPS, 256.00 mW
+    10 mA, 4 stages: 9-bit, 32.8 TOPS, 512.00 mW
+    10 mA, 8 stages: 9-bit, 32.8 TOPS, 1024.00 mW
+    10 mA, 16 stages: 10-bit, 32.8 TOPS, 2048.00 mW
+    10 mA, 32 stages: 10-bit, 32.8 TOPS, 4096.00 mW
+    100 mA, 1 stages: 9-bit, 32.8 TOPS, 1280.00 mW
+    100 mA, 2 stages: 10-bit, 32.8 TOPS, 2560.00 mW
+    100 mA, 4 stages: 10-bit, 32.8 TOPS, 5120.00 mW
+    100 mA, 8 stages: 11-bit, 32.8 TOPS, 10240.00 mW
+    100 mA, 16 stages: 11-bit, 32.8 TOPS, 20480.00 mW
+    100 mA, 32 stages: 12-bit, 32.8 TOPS, 40960.00 mW
+
+=== Experiment 84 Complete ===
+
+=== Experiment 85: Optimal INT8 Operating Points ===
+
+  Searching: current × window × stages
+  Constraint: effective bits ≥ 8
+  Optimize: TOPS/mW (efficiency)
+
+  Current    Window(ns)   Stages   SNR(dB)    Bits   TOPS     Power(mW)  TOPS/mW    Amps
+  ---------- ------------ -------- ---------- ------ -------- ---------- ---------- ------
+  1 mA       1            8        49.1       8      32.8     102.4009   0.32       896
+  100 μA     10           8        49.1       8      3.3      10.2409    0.32       896
+  100 μA     100          1        49.6       8      0.3      1.2800     0.26       0
+  1 mA       10           1        50.1       8      3.3      12.8000    0.26       0
+  10 mA      1            1        50.1       8      32.8     128.0000   0.26       0
+  1 mA       1            16       52.1       8      32.8     204.8019   0.16       1920
+  100 μA     10           16       52.1       8      3.3      20.4819    0.16       1920
+  10 mA      1            2        53.1       8      32.8     256.0001   0.13       128
+  1 mA       10           2        53.1       8      3.3      25.6001    0.13       128
+  100 μA     100          2        52.6       8      0.3      2.5601     0.13       128
+  10 mA      1            4        56.1       9      32.8     512.0004   0.06       384
+  1 mA       10           4        56.1       9      3.3      51.2004    0.06       384
+  100 μA     100          4        55.6       9      0.3      5.1204     0.06       384
+  10 mA      1            8        59.1       9      32.8     1024.0009  0.03       896
+  1 mA       10           8        59.1       9      3.3      102.4009   0.03       896
+
+  BEST EFFICIENCY INT8:
+    1 mA, 1 ns window, 8 stages
+    8-bit at 32.8 TOPS
+    102.4009 mW, 0.32 TOPS/mW
+    896 amplifiers
+
+  H100 TOPS parity:
+    Arrays: 61
+    Power:  6246.45 mW = 6.2465 W
+    Temperature: 300 K, no cooling
+
+=== Experiment 85 Complete ===
+
+=== Experiment 86: Precision Tier Summary ===
+
+  Config     Current    Window     Stages   SNR(dB)    Bits   TOPS     Power(mW)  TOPS/mW
+  ---------- ---------- ---------- -------- ---------- ------ -------- ---------- ----------
+  INT4       100 μA     1 ns       1        30.1       4      32.8     1.2800     25.60
+  INT6       1 mA       1 ns       1        40.1       6      32.8     12.8000    2.56
+  INT7       1 mA       1 ns       2        43.1       7      32.8     25.6001    1.28
+  INT8-A     1 mA       100 ns     2        63.1       10     0.3      25.6001    0.01
+  INT8-B     1 mA       10 ns      4        56.1       9      3.3      51.2004    0.06
+  INT8-C     10 mA      1 ns       16       62.1       10     32.8     2048.0019  0.02
+  INT8-D     10 mA      10 ns      4        66.1       10     3.3      512.0004   0.01
+  INT8-E     100 mA     1 ns       4        66.1       10     32.8     5120.0004  0.01
+
+  The design space has three regimes:
+  1. High TOPS, low precision: INT4-6, single stage, 1 ns window
+  2. Medium TOPS, INT8: multi-stage or longer window
+  3. Low TOPS, high precision: long window, few stages
+
+  For LLM inference (INT4): 1 stage, 100μA, 1ns → 32.8 TOPS at 1.28 mW
+  For INT8 (simplest): 1 stage, 1mA, 10ns → 3.3 TOPS at 12.8 mW, zero CMOS
+  For INT8 (fastest):  8 stages, 1mA, 1ns → 32.8 TOPS at 102.4 mW, 896 amps
+  H100 parity (INT8): 61 arrays, 6.25 W, 300K, no cooling
+
+=== Experiment 86 Complete ===
+
