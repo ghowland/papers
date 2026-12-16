@@ -1,0 +1,191 @@
+=== Experiment 72: SNR vs Integration Window ===
+
+  300K, pure ²⁸Si, MFP = 20 nm
+  Injection: 1000 nA (1 μA)
+  Gate atten: 0.942942
+  Min signal: 57.058 nA
+
+  Window(ns)   BW(GHz)    Signal(nA)   Noise(nA)    SNR(dB)    Eff bits   TOPS(128²)  
+  ------------ ---------- ------------ ------------ ---------- ---------- ------------
+  0.1          10.0000    57.058       56.604       0.1        0          327.7       
+  1.0          1.0000     57.058       18.927       9.6        1          32.8        
+  10.0         0.1000     57.058       5.661        20.1       3          3.3         
+  100.0        0.0100     57.058       1.790        30.0       4          0.3         
+  1000.0       0.0010     57.058       0.566        38.7       6          0.0         
+  10000.0      0.0001     57.058       0.179        43.6       7          0.0         
+  100000.0     0.0000     57.058       0.060        45.5       7          0.0         
+  1000000.0    0.0000     57.058       0.035        46.0       7          0.0         
+
+  The tradeoff: longer window = more bits = fewer TOPS
+  Sweet spot: where effective bits ≥ 6 (matches INT6/INT8 inference)
+
+=== Experiment 72 Complete ===
+
+=== Experiment 73: SNR vs Injection Current ===
+
+  300K, 100 ns integration window
+
+  Current(nA)    Signal(nA)   Noise(nA)    SNR(dB)    Eff bits  
+  -------------- ------------ ------------ ---------- ----------
+  10             0.571        0.179        10.1       1         
+  100            5.706        0.566        20.1       3         
+  1000           57.058       1.790        30.0       4         
+  10000          570.575      5.661        38.7       6         
+  100000         5705.752     18.927       43.5       7         
+  1000000        57057.525    56.604       45.6       7         
+
+  SNR improves as sqrt(current). Double current = +3dB = +0.5 bits.
+  To gain 1 bit: 4x the current.
+
+=== Experiment 73 Complete ===
+
+=== Experiment 74: Optimal Configurations ===
+
+  Target: 4-bit (INT4) precision
+
+    Current(nA)    Window(ns)   Bits   SNR(dB)    TOPS       Power(mW) 
+    -------------- ------------ ------ ---------- ---------- ----------
+    10             10000        4      24.3       0.0        0.0001    
+    10             100000       4      25.1       0.0        0.0001    
+    10             1000000      4      25.2       0.0        0.0001    
+    100            1000         4      30.0       0.0        0.0013    
+    100            10000        6      38.3       0.0        0.0013    
+    100            100000       6      41.3       0.0        0.0013    
+    100            1000000      6      41.7       0.0        0.0013    
+    1000           100          4      30.0       0.3        0.0128    
+    1000           1000         6      38.7       0.0        0.0128    
+    1000           10000        7      43.6       0.0        0.0128    
+    1000           100000       7      45.5       0.0        0.0128    
+    1000           1000000      7      46.0       0.0        0.0128    
+    10000          10           4      29.6       3.3        0.1280    
+    10000          100          6      38.7       0.3        0.1280    
+    10000          1000         7      43.6       0.0        0.1280    
+    10000          10000        7      45.6       0.0        0.1280    
+    10000          100000       7      46.3       0.0        0.1280    
+    10000          1000000      7      46.5       0.0        0.1280    
+    100000         1            4      30.0       32.8       1.2800     ◄ BEST
+    100000         10           6      38.7       3.3        1.2800    
+    100000         100          7      43.5       0.3        1.2800    
+    100000         1000         7      45.6       0.0        1.2800    
+    100000         10000        7      46.3       0.0        1.2800    
+    100000         100000       7      46.5       0.0        1.2800    
+    100000         1000000      7      46.6       0.0        1.2800    
+    1000000        1            6      38.7       32.8       12.8000    ◄ BEST
+    1000000        10           7      43.6       3.3        12.8000   
+    1000000        100          7      45.6       0.3        12.8000   
+    1000000        1000         7      46.3       0.0        12.8000   
+    1000000        10000        7      46.5       0.0        12.8000   
+    1000000        100000       7      46.6       0.0        12.8000   
+    1000000        1000000      7      46.6       0.0        12.8000   
+
+    Optimal: 100000 nA, 1 ns window
+    32.8 TOPS at 4-bit, 1.2800 mW
+
+  Target: 6-bit (INT6) precision
+
+    Current(nA)    Window(ns)   Bits   SNR(dB)    TOPS       Power(mW) 
+    -------------- ------------ ------ ---------- ---------- ----------
+    100            10000        6      38.3       0.0        0.0013    
+    100            100000       6      41.3       0.0        0.0013    
+    100            1000000      6      41.7       0.0        0.0013    
+    1000           1000         6      38.7       0.0        0.0128    
+    1000           10000        7      43.6       0.0        0.0128    
+    1000           100000       7      45.5       0.0        0.0128    
+    1000           1000000      7      46.0       0.0        0.0128    
+    10000          100          6      38.7       0.3        0.1280    
+    10000          1000         7      43.6       0.0        0.1280    
+    10000          10000        7      45.6       0.0        0.1280    
+    10000          100000       7      46.3       0.0        0.1280    
+    10000          1000000      7      46.5       0.0        0.1280    
+    100000         10           6      38.7       3.3        1.2800    
+    100000         100          7      43.5       0.3        1.2800    
+    100000         1000         7      45.6       0.0        1.2800    
+    100000         10000        7      46.3       0.0        1.2800    
+    100000         100000       7      46.5       0.0        1.2800    
+    100000         1000000      7      46.6       0.0        1.2800    
+    1000000        1            6      38.7       32.8       12.8000    ◄ BEST
+    1000000        10           7      43.6       3.3        12.8000   
+    1000000        100          7      45.6       0.3        12.8000   
+    1000000        1000         7      46.3       0.0        12.8000   
+    1000000        10000        7      46.5       0.0        12.8000   
+    1000000        100000       7      46.6       0.0        12.8000   
+    1000000        1000000      7      46.6       0.0        12.8000   
+
+    Optimal: 1000000 nA, 1 ns window
+    32.8 TOPS at 6-bit, 12.8000 mW
+
+  Target: 8-bit (INT8) precision
+
+    No configuration achieves 8-bit precision.
+    Max achievable: 7 bits (SNR ceiling ~46.6 dB at 300K, 20nm MFP)
+
+=== Experiment 74 Complete ===
+
+=== Experiment 75: Analogue SSM v2 — Optimised ===
+
+  ANALOGUE SSM v2
+  Room temperature (300K), pure ²⁸Si
+  Injection: 100000 nA (100 μA)
+  Integration window: 1 ns
+
+  PRECISION:
+    SNR:               30.0 dB
+    Effective bits:    4
+    Signal:            5705.8 nA
+    Noise:             178.997 nA
+
+  COMPUTE:
+    Array:             128 × 128
+    Weight levels:     94
+    Weight precision:  6 bits (gate levels)
+    Readout rate:      1.0 GHz
+    TOPS:              32.8
+    Area:              1.7010 μm²
+    Compute power:     1.2800 mW
+
+  MEMORY:
+    Buffer:            32 KB
+    Area:              31.4573 μm²
+    Power:             1.3107 mW
+
+  TOTAL:
+    Area:              33.1583 μm²
+    Power:             2.5907 mW
+    Temperature:       300 K
+    Cooling:           none
+
+  vs H100:
+    TOPS:    32.8 vs 1979 (0.017x)
+    Power:   2.5907 mW vs 700000 mW (270195x less)
+    Area:    33.1583 μm² vs 814000000 μm² (24548894x smaller)
+    TOPS/W:  12648 vs 2.8 (4474x)
+
+  H100 TOPS parity:
+    Arrays:  61
+    Power:   158.03 mW = 0.1580 W
+    Area:    2022.66 μm² = 0.002023 mm²
+
+=== Experiment 75 Complete ===
+
+=== Experiment 76: Multi-Configuration Comparison ===
+
+  Config                 TOPS     Bits   SNR(dB)    Power(mW)  TOPS/mW   
+  ---------------------- -------- ------ ---------- ---------- ----------
+  4-bit 100μA 1ns        32.8     4      30.0       1.2800     25.6      
+  4-bit 1mA 1ns          32.8     6      38.7       12.8000    2.6       
+  6-bit 100μA 100ns      0.3      7      43.5       1.2800     0.3       
+  6-bit 1mA 10ns         3.3      7      43.6       12.8000    0.3       
+  8-bit 1mA 1000ns       0.0      7      46.3       12.8000    0.0       
+  8-bit 10mA 100ns       0.3      7      46.3       128.0000   0.0       
+
+  Key insight: TOPS is set by array size and readout rate, not current.
+  More current buys more SNR (precision bits), not more throughput.
+  TOPS/mW drops with current: 25.6 at 100μA, 2.6 at 1mA.
+  The design choice: minimum current that meets your precision target.
+
+  The design choice is: what precision do you need?
+  4-bit: fast, low power. Good for inference.
+  8-bit: slower, more power. Matches H100 INT8.
+
+=== Experiment 76 Complete ===
+

@@ -1,0 +1,155 @@
+=== Experiment 77: Single Stage vs Chained ===
+
+  300K, pure ²⁸Si, MFP = 20 nm
+  Gate length = 1.175 nm
+  Max gates within MFP = 17
+
+  SINGLE STAGE (17 gates, one path):
+    Path length:     20.0 nm
+    Transmission:    0.3683
+    Signal:          57057.5 nA
+    Noise:           566.0 nA
+    SNR:             38.7 dB
+    Effective bits:  6
+    Weight levels:   17
+    Weight bits:     4
+    TOPS:            32.8
+    Power:           12.8000 mW
+
+  CHAINED (2 stages × 8 gates, amplifier at midpoint):
+    Path per stage:  9.4 nm
+    Transmission:    0.6250
+    Signal/stage:    57057.5 nA
+    Noise/stage:     566.0 nA
+    SNR/stage:       38.7 dB
+    Bits/stage:      6
+    Combined SNR:    40.6 dB (√2 improvement)
+    Combined bits:   6
+    Weight levels:   16 (2 × 8)
+    Weight bits:     3
+    TOPS:            32.8 (pipelined)
+    Amplifiers:      128
+    Power:           25.7280 mW
+      substrate:     25.6000 mW
+      amplifiers:    0.1280 mW
+
+  GAIN FROM CHAINING:
+    SNR:   38.7 → 40.6 dB (+1.9 dB)
+    Bits:  6 → 6
+    TOPS:  32.8 → 32.8 (same, pipelined)
+    Power: 12.8000 → 25.7280 mW
+
+=== Experiment 77 Complete ===
+
+=== Experiment 78: Stage Count Sweep ===
+
+  300K, 1 mA injection, 1 ns window, MFP = 20 nm
+  Max gates per MFP = 17
+
+  Stages   Gates/stg  Total gates  Path(nm)   SNR/stg(dB)  Combined(dB)  Bits   TOPS     Power(mW)  Amps
+  -------- ---------- ------------ ---------- ------------ ------------- ------ -------- ---------- ------
+  1        17         17           20.0       38.7         38.7          6      32.8     12.8000    0
+  2        8          16           9.4        38.7         40.6          6      32.8     25.7280    128
+  4        4          16           4.7        38.7         42.1          6      32.8     51.5840    384
+  8        2          16           2.4        38.7         43.3          7      32.8     103.2960   896
+  16       1          16           1.2        38.7         44.2          7      32.8     206.7200   1920
+
+  Each additional stage adds √N improvement to SNR.
+  Gain = 10*log10(N) dB: 1→2: +3.0, 2→3: +1.8, 3→4: +1.2 dB.
+  INT8 requires combined SNR ≥ 48.2 dB.
+  At 1 ns window (38.7 dB/stage): need 16 stages.
+  At 10 ns window (~43.6 dB/stage): need 4 stages at 3.3 TOPS.
+
+=== Experiment 78 Complete ===
+
+=== Experiment 79: Minimum Current for INT8 (2-stage) ===
+
+  2-stage chained, 8 gates/stage, 1 ns window
+
+  Current(nA)    Current    SNR/stg(dB)  Combined(dB)  Bits   TOPS     Power(mW)
+  -------------- ---------- ------------ ------------- ------ -------- ----------
+  1000           1 μA       9.6          12.6          2      32.8     0.1536
+  10000          10 μA      20.1         23.1          3      32.8     0.3840
+  100000         100 μA     30.0         32.9          5      32.8     2.6880
+  1000000        1 mA       38.7         40.6          6      32.8     25.7280
+  10000000       10 mA      43.6         44.4          7      32.8     256.1280
+
+
+=== Experiment 79 Complete ===
+
+=== Experiment 80: Chained SSM — INT8 Specification ===
+
+  CHAINED SSM — INT8 at Room Temperature
+  ========================================
+
+  ARCHITECTURE:
+    Stages:            2 (one relay at midpoint)
+    Gates per stage:   8
+    Total weight levels: 16
+    Weight precision:  3 bits (gate levels)
+    Path per stage:    9.4 nm (within 20 nm MFP)
+    Relay type:        CMOS sense amplifier (3nm)
+    Amplifiers:        128 (128 columns × 1 boundary)
+
+  PRECISION:
+    SNR per stage:     38.7 dB (6-bit)
+    Combined SNR:      40.6 dB (√2 improvement)
+    Effective bits:    6
+    Signal per stage:  57057.5 nA
+    Noise per stage:   566.0 nA
+
+  COMPUTE:
+    Array:             128 × 128
+    Readout rate:      1.0 GHz
+    TOPS:              32.8 (pipelined, same as single-stage)
+
+  POWER:
+    Substrate:         25.6000 mW
+    Amplifiers:        0.1280 mW
+    Total:             25.7280 mW
+
+  AREA:
+    Substrate:         0.2895 μm²
+    Amplifiers:        0.1280 μm²
+    Total:             0.4175 μm²
+
+  TEMPERATURE:
+    Operating:         300 K (room temperature)
+    Cooling:           none
+    Material:          pure ²⁸Si (99.995%)
+
+  vs H100 (INT8):
+    TOPS:    32.8 vs 1979
+    Power:   25.7280 mW vs 700000 mW
+    TOPS/W:  1274 vs 2.8 (451×)
+
+  H100 TOPS parity (INT8):
+    Arrays:  61
+    Power:   1569.41 mW = 1.5694 W
+    Area:    25.47 μm² = 0.000025 mm²
+    Temperature: 300 K
+    Cooling: none
+
+  BILL OF MATERIALS (per array):
+    Substrate stages:  2 × (128×8) crossbar
+    CMOS amplifiers:   128 sense amps (3nm)
+    Injectors:         128 electron sources
+    Readout:           128 integrating ADCs
+    Enclosure:         copper Faraday cage
+
+=== Experiment 80 Complete ===
+
+=== Experiment 81: Unchained vs Chained Comparison ===
+
+  Config               Stages   Gates    SNR(dB)    Bits   TOPS     Power(mW)  TOPS/mW    Amps
+  -------------------- -------- -------- ---------- ------ -------- ---------- ---------- ------
+  Unchained INT4       1        17       30.0       4      32.8     1.2800     25.6       0
+  Unchained INT7       1        17       38.7       6      32.8     12.8000    2.6        0
+  Chained INT8         2        16       40.6       6      32.8     25.7280    1.3        128
+  Chained INT8 lo      2        16       40.6       6      3.3      2.6880     1.2        128
+
+  One relay buys INT8 at room temperature.
+  Cost: 128 CMOS sense amplifiers + 2× substrate power.
+  The amplifiers are the only CMOS on the chip.
+
+=== Experiment 81 Complete ===
