@@ -1,0 +1,59 @@
+=== Experiment 1: Two-Path Gate ===
+
+Lattice layout:
+            X X X X X 
+         X X X X X X 
+      X X X X O X X 
+   X X X X O X X X 
+X O O O G O O O X 
+ X X X O X X X X   
+  X X O X X X X     
+   X X X X X X       
+    X X X X X         
+
+Gate site (0,0):
+  Budget used:  0.853553
+  Budget free:  0.146447
+  Floor (min tangle): 0.146447
+  Budget free == Floor: True
+
+  Path site (-2, 0): budget_free = 1.000000
+  Path site (1, 0): budget_free = 1.000000
+  Path site (-1, 1): budget_free = 1.000000
+
+  Wall site (-4, 0): budget_free = 0.000000
+
+Channel costs (sin^2(N*pi/8)):
+  U(1)  N=1: 0.146447
+  SU(2) N=2: 0.500000
+  SU(3) N=3: 0.853553
+  Sum 3+2+1: 1.500000
+  Sum == 1.5: [104988034789584572369880106901645858605922184417210493894566428847367091760627402208314161679314579477, 69992023193056381579920071267763883691301421788582797965624659405118495974380029543152421664737722368, 1]
+
+  Total gauge cost: 1.500000
+  Ceiling = 6 channels at floor cost: 0.878680
+
+  Shortest path (-3,0) to (3,0): [6, 1, 0]
+  Shortest path (-2,2) to (2,-2): [4, 1, 0]
+
+=== Experiment 1 Complete ===
+
+=== Experiment 2: Tangle Budget Ceiling ===
+
+  Gate 1: budget_free = 0.853553
+  Gate 2: budget_free = 0.707107
+  Gate 3: budget_free = 0.560660
+  Gate 4: budget_free = 0.414214
+  Gate 5: budget_free = 0.267767
+  Gate 6: budget_free = 0.121320
+
+  Total gates at floor cost: 6
+  Ceiling: [6, 1, 0]
+  Budget remaining: 0.121320
+  Budget remaining >= floor: False
+
+  6 * floor = 0.878680 (< 1: True)
+  7 * floor = 1.025126 (> 1: True)
+
+=== Experiment 2 Complete ===
+
