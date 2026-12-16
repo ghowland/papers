@@ -1,0 +1,152 @@
+=== Experiment 62: Stream-Refresh RAM ===
+
+   77K,   1KB: scatter=0.000ns refresh=112612.0GHz current=147.787mA reliability=97.3883% power=4.20e-01W
+   77K,   4KB: scatter=0.000ns refresh=112612.0GHz current=591.149mA reliability=97.3883% power=1.68e+00W
+   77K,  16KB: scatter=0.000ns refresh=112612.0GHz current=2364.598mA reliability=97.3883% power=6.72e+00W
+   77K,  32KB: scatter=0.000ns refresh=112612.0GHz current=4729.196mA reliability=97.3883% power=1.34e+01W
+   20K,   1KB: scatter=0.001ns refresh=14907.1GHz current=19.563mA reliability=99.6503% power=5.56e-02W
+   20K,   4KB: scatter=0.001ns refresh=14907.1GHz current=78.254mA reliability=99.6503% power=2.22e-01W
+   20K,  16KB: scatter=0.001ns refresh=14907.1GHz current=313.016mA reliability=99.6503% power=8.90e-01W
+   20K,  32KB: scatter=0.001ns refresh=14907.1GHz current=626.031mA reliability=99.6503% power=1.78e+00W
+   10K,   1KB: scatter=0.060ns refresh=166.7GHz current=0.219mA reliability=99.9961% power=6.22e-04W
+   10K,   4KB: scatter=0.060ns refresh=166.7GHz current=0.875mA reliability=99.9961% power=2.49e-03W
+   10K,  16KB: scatter=0.060ns refresh=166.7GHz current=3.500mA reliability=99.9961% power=9.95e-03W
+   10K,  32KB: scatter=0.060ns refresh=166.7GHz current=6.999mA reliability=99.9961% power=1.99e-02W
+    4K,   1KB: scatter=0.150ns refresh=66.7GHz current=0.087mA reliability=99.9984% power=2.49e-04W
+    4K,   4KB: scatter=0.150ns refresh=66.7GHz current=0.350mA reliability=99.9984% power=9.95e-04W
+    4K,  16KB: scatter=0.150ns refresh=66.7GHz current=1.400mA reliability=99.9984% power=3.98e-03W
+    4K,  32KB: scatter=0.150ns refresh=66.7GHz current=2.800mA reliability=99.9984% power=7.96e-03W
+    1K,   1KB: scatter=0.600ns refresh=16.7GHz current=0.022mA reliability=99.9996% power=6.22e-05W
+    1K,   4KB: scatter=0.600ns refresh=16.7GHz current=0.087mA reliability=99.9996% power=2.49e-04W
+    1K,  16KB: scatter=0.600ns refresh=16.7GHz current=0.350mA reliability=99.9996% power=9.95e-04W
+    1K,  32KB: scatter=0.600ns refresh=16.7GHz current=0.700mA reliability=99.9996% power=1.99e-03W
+
+  Detailed: 32 KB at 4K
+    Bits:            262,144
+    MFP:             150000 nm
+    Scatter time:    0.150 ns
+    Refresh period:  0.0150 ns
+    Refresh rate:    66.7 GHz
+    Current/bit:     1.07e-08 A
+    Total current:   2.800 mA
+    Scatter/refresh: 0.000016
+    Reliability:     99.9984%
+    Area:            0.0000 mm²
+    Refresh power:   7.96e-03 W
+    Budget/electron: 0.293
+
+=== Experiment 62 Complete ===
+
+=== Experiment 63: SSM v2 Specification ===
+
+  SSM v2 — 128×128 INT8 Systolic Array
+  Operating temperature: 4K
+  Batch rate: 1.0 GHz
+
+  COMPUTE:
+    Units:           16,384
+    Electrons/unit:  700
+    Gates/unit:      496
+    Critical path:   41 gates, 48.2 nm
+    Latency/unit:    48.2 fs
+    MFP margin:      3114x
+    Compute area:    0.0005 mm²
+
+  MEMORY (stream-refresh):
+    Capacity:        32 KB (tile buffer)
+    Refresh rate:    66.7 GHz
+    Refresh current: 2.800 mA
+    Memory area:     0.0000 mm²
+    Refresh power:   7.96e-03 W
+
+  I/O:
+    A input:         1024 channels
+    B input:         1024 channels
+    C output:        2048 channels
+    Total:           4096 channels
+    Host bandwidth:  0.26 TB/s
+
+  DIE:
+    Compute elec:    11,468,800
+    Memory bits:     262,144
+    I/O elec:        40,960
+    Total:           11,771,904
+    Total area:      0.0005 mm²
+    Die side:        0.03 mm
+
+  PERFORMANCE:
+    MACs/batch:      16,384
+    INT8 TOPS:       32.8 (NVIDIA counting: mul+add = 2 ops)
+    Pipeline depth:  128 batches
+    Pipeline fill:   128 ns
+    Sustained rate:  32.8 TOPS after fill
+
+  POWER:
+    Readout heat:    7.84e-11 W
+    Compute KE:      5.22e-03 W (recoverable)
+    RAM refresh:     7.96e-03 W (recoverable)
+    Chip total:      1.32e-02 W
+
+=== Experiment 63 Complete ===
+
+=== Experiment 64: SSM v2 vs H100 ===
+
+  Parameter                      H100                 SSM v2               Ratio     
+  ------------------------------ -------------------- -------------------- ----------
+  INT8 TOPS                      1979                 32.8                 0.02      x
+  Die area (mm²)                 814                  0.0005               1748157   x
+  Chip power (W)                 700                  0.0132               53099     x
+  System power (W)               700                  2050                 0.34      x
+  TOPS/W (system)                2.8                  0.0160               0.006     x
+  TOPS/W (chip)                  2.8                  2486                 879       x
+  TOPS/mm²                       2.4                  70373                28946     x
+  Memory bandwidth (TB/s)        3.35                 0.26                
+  On-chip buffer                 80MB L2+reg          32KB tile buf       
+  Precision                      INT8 rounded         INT8 exact (VDR)    
+  Temperature                    358K (85°C)          4K                  
+
+  ASSESSMENT:
+    SSM v2 at 1 GHz batch delivers 32.8 TOPS.
+    H100 delivers 1979 TOPS.
+    SSM v2 is 60x slower in raw throughput.
+
+    SSM v2 wins on:
+      Chip power:    53099x less
+      Die area:      1748157x smaller
+      TOPS/mm²:      28946x denser
+      Precision:     exact (zero accumulation error)
+      Determinism:   identical results every run
+
+    SSM v2 loses on:
+      Raw TOPS:      60x slower
+      System power:  2.9x more (cryocooler)
+      TOPS/W system: 177x worse
+      Fabrication:   not yet manufacturable
+
+  PATH TO H100 PARITY:
+    Need 0 GHz batch rate for TOPS parity.
+    Current single-electron sources: ~1-10 GHz.
+    At 10 GHz batch rate: 328 TOPS = 0.2x H100.
+    At 60 GHz batch rate: 1966 TOPS = 1.0x H100.
+
+=== Experiment 64 Complete ===
+
+=== Experiment 65: SSM v2 Scaling ===
+
+  Config               Array      TOPS     Die(mm²)   Chip(W)    RAM(mA)   
+  -------------------- ---------- -------- ---------- ---------- ----------
+  SSM-S 1GHz           32×32     2        0.0000     0.0083     2.800     
+  SSM-M 1GHz           64×64     8        0.0001     0.0093     2.800     
+  SSM-1 1GHz           128×128    33       0.0005     0.0132     2.800     
+  SSM-L 1GHz           256×256    131      0.0018     0.0289     2.800     
+  SSM-1 10GHz          128×128    328      0.0005     0.0602     2.800     
+  SSM-1 100GHz         128×128    3277     0.0005     0.5303     2.800     
+  SSM-L 10GHz          256×256    1311     0.0018     0.2169     2.800     
+
+  H100 parity: 128×128 at 100 GHz = 3277 TOPS
+    Die: 0.0005 mm²
+    Chip power: 0.53 W
+    RAM current: 2.8 mA
+
+=== Experiment 65 Complete ===
+

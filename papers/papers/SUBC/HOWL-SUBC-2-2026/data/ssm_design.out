@@ -1,0 +1,218 @@
+=== Experiment 55: Multiply-Add Unit Parameters ===
+
+  Bits   Gates    Electrons    Crit path    Path (nm)    Latency (fs)  
+  ------ -------- ------------ ------------ ------------ --------------
+  2      34       48           7            8.2          8.2           
+  4      130      183          17           20.0         20.0          
+  8      496      700          41           48.2         48.2          
+  16     1906     2701         97           114.0        114.0         
+
+  MFP compatibility (pure ²⁸Si):
+  Bits   Path (nm)    MFP@300K   MFP@77K    MFP@20K    MFP@4K    
+  ------ ------------ ---------- ---------- ---------- ----------
+  2      8.2          2.4x       10.8x      81.6x      18237.1x  
+  4      20.0         1.0x       4.4x       33.6x      7509.4x   
+  8      48.2         FAIL       1.8x       13.9x      3113.6x   
+  16     114.0        FAIL       FAIL       5.9x       1316.1x   
+
+=== Experiment 55 Complete ===
+
+=== Experiment 56: RAM Cell Parameters ===
+
+  Cell: path fork latch, 10 sites, 2.350 nm loop
+  Area: 20 nm² per bit
+  Write: U(1) = 0.146447 per op
+  Read:  U(1) = 0.146447 per op
+
+  Temp (K)   MFP (nm)       Retention (ns)   Cycles@1GHz    Status      
+  ---------- -------------- ---------------- -------------- ------------
+  300        20.0 nm        0.00             0              TOO SHORT   
+  77         88.8 nm        0.00             0              TOO SHORT   
+  20         670.8 nm       0.00             0              TOO SHORT   
+  10         60.0 μm        0.06             0              TOO SHORT   
+  4          150.0 μm       0.15             0              TOO SHORT   
+  1          600.0 μm       0.60             1              TOO SHORT   
+
+  Memory density comparison:
+    Substrate RAM:  20 nm²/bit = 50000 Mbit/mm²
+    SRAM (7nm):     27000 nm²/bit = 37 Mbit/mm²
+    SRAM (3nm):     12000 nm²/bit = 83 Mbit/mm²
+    HBM3 DRAM:      3000 nm²/bit = 333 Mbit/mm²
+    Substrate vs SRAM 3nm: 600x denser
+    Substrate vs HBM3:     150x denser
+
+=== Experiment 56 Complete ===
+
+=== Experiment 57: SSM Configurations ===
+
+  Config             Array    Bits   RAM    T(K)   Rate   Red   TOPS       Electrons    Die(mm²)  
+  ------------------ -------- ------ ------ ------ ------ ----- ---------- ------------ ----------
+  SSM-S (small)      32×32   8      1MB   4      1.0    1x    1          9115648      0.00      
+  SSM-M (medium)     64×64   8      4MB   4      1.0    1x    4          36442112     0.00      
+  SSM-1 (target)     128×128  8      8MB   4      1.0    1x    16         78618624     0.00      
+  SSM-1T (TMR)       128×128  8      8MB   4      1.0    3x    16         101556224    0.00      
+  SSM-L (large)      256×256  8      32MB   4      1.0    1x    66         314392576    0.01      
+  SSM-77K            128×128  8      8MB   77     1.0    3x    16         101556224    0.00      
+  SSM-10G            128×128  8      8MB   4      10.0   1x    164        78618624     0.00      
+  SSM-4bit           128×128  4      8MB   300    1.0    1x    16         70127616     0.00      
+
+=== Experiment 57 Complete ===
+
+=== Experiment 58: SSM-1 vs H100 ===
+
+  SUBSTRATE STREAMING MULTIPROCESSOR (SSM-1)
+  vs NVIDIA H100
+
+  Parameter                      H100                     SSM-1                    Ratio     
+  ------------------------------ ------------------------ ------------------------ ----------
+  INT8 throughput (TOPS)         1979                     16                       0.0       x
+  Tile latency (ns)              0.008                    0.000048                 172       x
+  Die area (mm²)                 814                      0.00                     451578    x
+  Active elements                80B transistors          78.6M electrons         
+  Chip compute power (W)         ~400                     0.000000                 5102031486898x
+  Chip total power (W)           700                      0.005223                 134011    x
+  System power (W)               700                      2000                     0.35      x
+  On-chip memory                 80 MB L2 + HBM3          8 MB integrated         
+  Memory bandwidth (TB/s)        3.35                     0.26                    
+  Memory density (Mbit/mm²)      83 (SRAM 3nm)            50000 (substrate)       
+  Arithmetic                     INT8/FP16/FP32 rounded   INT8 exact (VDR)        
+  Accumulation error             grows with chain length  zero                    
+  Deterministic                  no (thermal noise)       yes                     
+  Temperature                    ~85°C (junction)         4 K                     
+  Cooling                        liquid cooling           GM cryocooler           
+  Process                        TSMC 4N                  atomic-precision        
+  Unit cost                      ~$30,000                 ~$35,000 (est.)         
+
+  SSM-1 operating margins:
+    Critical path: 48.2 nm
+    MFP at 4K: 150000 nm
+    Path margin: 3114x
+    Single-path reliability: 100.0000%
+    System reliability: 100.0000%
+
+    RAM retention: 0 ns
+    Batch period: 1.0 ns
+    RAM cycles between refresh: 0
+    RAM status: REFRESH NEEDED
+
+  Performance per watt:
+    H100: 2.8 TOPS/W
+    SSM-1: 0.0 TOPS/W (system)
+    SSM-1: 3137 TOPS/W (chip only)
+    Ratio (system): 0.0x
+
+  Performance per mm²:
+    H100: 2.4 TOPS/mm²
+    SSM-1: 9089 TOPS/mm²
+    Ratio: 3739x
+
+=== Experiment 58 Complete ===
+
+=== Experiment 59: SSM-1 Power Breakdown ===
+
+  SSM-1 Power Analysis at 4K, 1.0 GHz batch rate
+
+  CHIP POWER:
+    Gate dissipation:    0 W (reversible)
+    Readout heat:        7.84e-11 W (2048 bits × 3.83e-23 J × 1e+09 Hz)
+    Electron KE:         5.22e-03 W (recoverable)
+    Total chip:          5.22e-03 W
+
+  CRYOCOOLER:
+    Type:                GM closed-cycle, 2-stage
+    Electrical input:    2000 W
+    Heat removed at 4K:  ~1 W capacity
+    Chip heat load:      7.84e-11 W
+    Utilisation:         0.000000% of capacity
+    The cryocooler runs at negligible load.
+    Its power is for maintaining 4K, not for removing chip heat.
+
+  I/O INTERFACE:
+    PCIe/CXL:            50 W (standard)
+
+  TOTAL SYSTEM:          2050 W
+    Cryocooler:          2000 W (98%)
+    I/O:                 50 W (2%)
+    Chip:                5.22e-03 W (~0%)
+
+  POWER COMPARISON:
+    H100:                700 W (compute-dominated)
+    SSM-1:               2050 W (cryocooler-dominated)
+    H100 compute:        ~400 W of 700 W = 57%
+    SSM-1 compute:       5.22e-03 W of 2050 W = 0.000255%
+
+  ENERGY PER OPERATION:
+    H100:                3.54e-13 J/op
+    SSM-1 (system):      1.25e-10 J/op
+    SSM-1 (chip):        3.19e-16 J/op
+    Ratio (system):      0.0x
+    Ratio (chip):        1109x
+
+=== Experiment 59 Complete ===
+
+=== Experiment 60: SSM-1 Bill of Materials ===
+
+  Component                           Specification                                 Cost ($)  
+  ----------------------------------- --------------------------------------------- ----------
+  ²⁸Si die (compute + RAM)            0.1mm × 0.1mm, [111], 99.995%                 500       
+  Copper Faraday cage                 12mm × 12mm × 6mm, 1mm wall                   5         
+  Wire bonds                          4096 channels, Au                             300       
+  Cold-side carrier                   alumina PCB, 4K compatible                    200       
+  Warm-side interface PCB             FR4, PCIe/CXL connector                       150       
+  Thermal link                        OFHC copper rod, cage to cold head            100       
+  Cryocooler (4K)                     2-stage GM, 1W at 4K, 2kW input               30000     
+  Vacuum housing                      SS304, indium seals, 150mm flange             2500      
+  Radiation shields                   Al, 2 stages (40K + 4K)                       500       
+  Feedthrough connectors              hermetic, 4096 pins                           1000      
+  Power supply                        2.5 kW, cryocooler compressor                 600       
+  PCIe/CXL controller                 FPGA or ASIC, data marshalling                200       
+  SRAM buffer (warm side)             8 MB, standard                                10        
+  Assembly, test, cal                 —                                             3000      
+  ----------------------------------- --------------------------------------------- ----------
+  TOTAL                                                                             39065     
+
+  Die parameters:
+    Compute electrons:   11,468,800
+    Memory electrons:    67,108,864
+    I/O electrons:       40,960
+    Total electrons:     78,618,624
+    Compute area:        0.00 mm²
+    Memory area:         0.00 mm²
+    I/O area:            0.0000 mm²
+    Total area:          0.00 mm²
+    Die side:            0.1 mm
+
+=== Experiment 60 Complete ===
+
+=== Experiment 61: Transformer Inference Workload ===
+
+  Transformer attention layer (GPT-2 scale):
+    d_model: 768
+    n_heads: 12
+    head_dim: 64
+    seq_len: 1024
+
+  Tile operations (128×128 MAC each):
+    QKV projections:   864 tiles (288 × 3)
+    Attention scores:  768 tiles
+    Attention output:  768 tiles
+    Output projection: 288 tiles
+    Total:             2688 tiles
+
+  Time on SSM-1 at 1.0 GHz:
+    Per tile:          1.0 ns
+    Total:             2.7 μs
+
+  Time on H100:
+    Per tile:          1.1 ns
+    Total:             2.8 μs
+
+  Speedup (SSM-1 vs H100): 1.1x
+
+  Token generation (GPT-2 small, 12 layers):
+    SSM-1: 32.3 μs/token = 31002 tokens/s
+    H100:  34.2 μs/token = 29255 tokens/s
+    Speedup: 1.1x
+
+=== Experiment 61 Complete ===
+

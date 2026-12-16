@@ -1,0 +1,70 @@
+{
+  "title": "Substrate Computing Architecture",
+  "upload_type": "publication",
+  "publication_type": "article",
+  "description": "This paper presents a computing architecture derived from the Planck Cell-Tick Remainder Model (PCTRM), a sub-Standard-Model theory that derives particle physics from a discrete substrate. The architecture uses single electrons as data carriers, lattice adjacency as wires, and tangle interactions as gates. All operations obey the CKW entanglement ceiling of 6 simultaneous channels and the sub-quantum floor of sin\u00b2(\u03c0/8) = 0.146 per gate operation. These constraints are not engineering limits \u2014 they are properties of the substrate.\n\nThe architecture is validated by 54 experiments using VDR (Value, Denominator, Remainder) exact-arithmetic simulation in the full Hilbert space. No floating-point operations are used at any stage. All gate operations conserve norm to better than 10\u207b\u00b3\u2070. All electrons remain within tangle budget.\n\nA complete set of classical logic gates is demonstrated: NOT (zero cost, path inversion), AND, OR, XOR, NAND (all via path-routed controlled gates). Arithmetic circuits are built and verified: half adder, full adder, 2-bit ripple carry adder (all 16 input combinations correct). A path-routed carry chain solves the tangle budget problem that prevents conventional gate chaining.\n\nComparison with CMOS at 3nm node for an 8-bit adder: 4x fewer active elements (53 electrons vs 210 transistors), 23x smaller area (0.003 \u03bcm\u00b2 vs 0.062 \u03bcm\u00b2), 6,000x faster (53 fs vs 320 ps), and 2,000x less waste heat per operation (Landauer readout only vs full capacitive dissipation). The chip requires a copper Faraday cage for EM shielding and isotopically pure \u00b2\u2078Si for circuits above 20 gates. No cooling is needed for small circuits. Larger circuits operate at 77K (liquid nitrogen) or 4K (closed-cycle cryocooler).",
+  "version": "1.0",
+  "publication_date": "2026-04",
+  "access_right": "open",
+  "license": "CC0-1.0",
+  "keywords": [
+    "HOWL framework",
+    "howland archive",
+    "subc"
+  ],
+  "notes": "HOWL ARCHIVE PAPER - Registry ID: HOWL-SUBC-1-2026.\n\nDependencies: HOWL Foundation Only.\n\n",
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/ghowland/papers/tree/main/papers/papers/papers/SUBC/HOWL-SUBC-1-2026",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Howland, Geoffrey",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0009-7752-341X"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Howland, Geoffrey",
+      "type": "ContactPerson",
+      "affiliation": "Independent Researcher"
+    },
+    {
+      "name": "Claude Opus 4.6",
+      "type": "Researcher",
+      "affiliation": "Anthropic PBC"
+    }
+  ],
+  "communities": [
+    {
+      "identifier": "zenodo"
+    },
+    {
+      "identifier": "howland-archive"
+    }
+  ],
+  "subjects": [
+    {
+      "term": "Computer Science",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh89003285",
+      "scheme": "url"
+    },
+    {
+      "term": "Information Theory",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh85066288",
+      "scheme": "url"
+    },
+    {
+      "term": "Philosophy of Science",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh85101258",
+      "scheme": "url"
+    }
+  ],
+  "language": "eng",
+  "method": "Dependencies: HOWL Foundation Only.\n\n"
+}
