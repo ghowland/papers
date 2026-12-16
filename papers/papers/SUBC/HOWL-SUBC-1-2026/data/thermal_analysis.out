@@ -1,0 +1,140 @@
+=== Experiment 48: Thermal Budget — 8-Bit Adder ===
+
+  ENERGY IN (per operation):
+    Electrons injected:     53
+    KE per electron:        4.55e-19 J
+    Total KE injected:      2.41e-17 J
+    Gate energy cost:        0 J (reversible path routing)
+    Total energy in:        2.41e-17 J
+
+  ENERGY OUT (per operation):
+    Electrons exiting:      53
+    KE per electron:        4.55e-19 J (unchanged)
+    Total KE exiting:       2.41e-17 J
+    Readout bits:           9
+    Heat per readout bit:   2.87e-21 J (Landauer limit)
+    Total readout heat:     2.58e-20 J
+
+  ENERGY BALANCE:
+    In:                     2.41e-17 J
+    Out (KE, recoverable):  2.41e-17 J
+    Out (heat, Landauer):   2.58e-20 J
+    Balance:                -2.58e-20 J
+    KE recovery:            100.0%
+    Heat fraction:          0.1070%
+
+  THERMAL OUTPUT AT OPERATING RATES:
+
+           1 kHz: heat = 2.58e-17 W  (below thermal noise)
+           1 MHz: heat = 2.58e-14 W  (picowatts)
+           1 GHz: heat = 2.58e-11 W  (picowatts)
+           5 GHz: heat = 1.29e-10 W  (picowatts)
+           1 THz: heat = 2.58e-08 W  (nanowatts)
+    19 THz (max): heat = 4.91e-07 W  (nanowatts)
+
+  COMPARISON WITH CMOS 3nm AT 5 GHz:
+
+    CMOS 3nm heat:          2.63e-07 W = 0.00 mW
+    Substrate heat:         1.29e-10 W = 0.1291 nW
+    Ratio:                  2033x
+
+  REAL CHIP THERMAL ANALYSIS:
+
+    1000 adders at 5 GHz:
+      Substrate heat:       1.29e-07 W = 0.1291 μW
+      CMOS 3nm heat:        2.63e-04 W = 0.3 mW
+
+    Full processor equivalent (357M adder-equivalents at 5 GHz):
+      Substrate heat:       4.61e-02 W = 46.0908 mW
+      CMOS 3nm heat:        9.37e+01 W = 93.7 W
+
+  ELECTRON RECIRCULATION:
+
+    Electrons exit the device with 4.55e-19 J KE each.
+    Three options:
+
+    1. FEED NEXT STAGE:
+       Electron enters next circuit with existing velocity.
+       No energy cost at the boundary.
+       Total system KE is injected once at the first stage.
+       KE cost amortized over pipeline depth.
+
+       10-stage pipeline: 2.41e-18 J KE per stage
+       Effective energy per op: 2.44e-18 J
+
+    2. RECIRCULATE:
+       Collect exiting electrons, return to input.
+       Steering cost: ~U(1) per electron = 0.146 of budget
+       Energy for steering: negligible (path routing)
+       Net energy cost: readout only = 2.58e-20 J/op
+
+    3. DUMP TO COLLECTOR:
+       Worst case. All KE becomes heat.
+       Heat per op: 2.42e-17 J
+       At 5 GHz: 1.21e-07 W = 0.0001 mW
+       Still 2x less than CMOS
+
+=== Experiment 48 Complete ===
+
+=== Experiment 49: Thermal Comparison Table ===
+
+  8-bit adder at 5 GHz — heat dissipated per operation and per second
+
+  Scenario                   Heat/op (J)    Heat/s (W)     vs CMOS    Note
+  -------------------------- -------------- -------------- ---------- -----------------------------------
+  Recirculated (best)        2.58e-20       1.29e-10       2033x less Electrons returned to input
+  Pipelined (typical)        2.44e-18       1.22e-08       22x less   KE amortized over 10 stages
+  Dumped (worst)             2.42e-17       1.21e-07       2x less    All KE becomes heat
+  CMOS 3nm                   5.25e-17       2.63e-07       baseline   All energy dissipated
+
+  Physical context:
+    Human body heat:         ~100 W
+    LED indicator:           ~0.05 W
+    Quartz watch:            ~0.000001 W
+
+    Substrate (recirculated): 1.29e-10 W
+    That is 8e+11x less than body heat
+    The chip does not need cooling. It needs insulation from ambient.
+
+=== Experiment 49 Complete ===
+
+=== Experiment 50: Temperature Rise Estimate ===
+
+  Chip parameters:
+    Active atoms:           ~200
+    Silicon mass:           9.32e-24 kg
+    Specific heat (Si):     700 J/(kg·K)
+    Thermal mass:           6.53e-21 J/K
+
+  Temperature rise per operation:
+    Heat per op:            2.58e-20 J
+    ΔT per op:              3.96e+00 K
+    That is 4.0e+00 degrees per addition.
+
+  Adiabatic temperature rise at 5 GHz (no cooling):
+    Heat per second:        1.29e-10 W
+    ΔT per second:          1.98e+10 K/s
+
+    Time to rise 1 K:       5.06e-11 seconds
+
+  Heat dissipation into substrate:
+    Silicon thermal conductivity: 150 W/(m·K)
+    Heat generated: 1.29e-10 W
+    Required ΔT to conduct heat away:
+    Chip area:              3e-15 m²
+    Conduction path:        1e-09 m
+    Steady-state ΔT:        2.87e-07 K
+    The temperature rise is unmeasurable.
+
+  Contrast — CMOS 3nm at 5 GHz:
+    Heat: 2.63e-07 W
+    Steady-state ΔT: 2.84e-05 K
+    Also negligible for a single adder.
+
+  The thermal question is not about the adder.
+  It is about 10 billion transistors on one die.
+  CMOS at scale: ~100 W (needs heatsink, fan, thermal paste)
+  Substrate at scale: ~4.61e-02 W (needs nothing)
+
+=== Experiment 50 Complete ===
+

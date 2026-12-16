@@ -318,6 +318,16 @@
 | **[HOWL-DATA-5-2026](papers/papers/DATA/HOWL-DATA-5-2026/manuscript.md)** | **The Object-Oriented Platform** | 222 Objects, One Integer Set. |
 | **[HOWL-DATA-6-2026](papers/papers/DATA/HOWL-DATA-6-2026/manuscript.md)** | **A Versioned Node System for Integer Fraction Physics** | Physics Database and Experiment System. |
 
+
+---
+
+## Substrate Computing
+*CPU design using substrate properties of Planck Cell-Tick Remainder Momentum Model (PCTRM).*
+
+| ID | Title | Description |
+| :--- | :--- | :--- |
+| **[HOWL-SUBC-1-2026](papers/papers/SUBC/HOWL-SUBC-1-2026/manuscript.md)** | **Substrate Computing Architecture** | From Discrete Physics to Single-Electron Logic. |
+
 ---
 
 ## Discovery
