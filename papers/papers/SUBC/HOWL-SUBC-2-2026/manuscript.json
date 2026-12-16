@@ -1,10 +1,10 @@
 {
     "file_name": "manuscript.md",
-    "title": "Substrate Computing Architecture",
-    "registry_id": "HOWL-SUBC-1-2026",
-    "series_path": "[@HOWL-MATH-1-2026] \u2192 [@HOWL-MATH-11-2026] \u2192 [@HOWL-PHYS-63-2026] \u2192 [@HOWL-PHYS-64-2026] \u2192 [@HOWL-PHYS-66-2026] \u2192 [@HOWL-PHYS-71-2026] \u2192 [@HOWL-SUBC-1-2026]",
-    "doi": "10.5281/zenodo.25283134",
-    "abstract": "This paper presents a computing architecture derived from the Planck Cell-Tick Remainder Model (PCTRM), a sub-Standard-Model theory that derives particle physics from a discrete substrate. The architecture uses single electrons as data carriers, lattice adjacency as wires, and tangle interactions as gates. All operations obey the CKW entanglement ceiling of 6 simultaneous channels and the sub-quantum floor of sin\u00b2(\u03c0/8) = 0.146 per gate operation. These constraints are not engineering limits \u2014 they are properties of the substrate.\n\nThe architecture is validated by 54 experiments using VDR (Value, Denominator, Remainder) exact-arithmetic simulation in the full Hilbert space. No floating-point operations are used at any stage. All gate operations conserve norm to better than 10\u207b\u00b3\u2070. All electrons remain within tangle budget.\n\nA complete set of classical logic gates is demonstrated: NOT (zero cost, path inversion), AND, OR, XOR, NAND (all via path-routed controlled gates). Arithmetic circuits are built and verified: half adder, full adder, 2-bit ripple carry adder (all 16 input combinations correct). A path-routed carry chain solves the tangle budget problem that prevents conventional gate chaining.\n\nComparison with CMOS at 3nm node for an 8-bit adder: 4x fewer active elements (53 electrons vs 210 transistors), 23x smaller area (0.003 \u03bcm\u00b2 vs 0.062 \u03bcm\u00b2), 6,000x faster (53 fs vs 320 ps), and 2,000x less waste heat per operation (Landauer readout only vs full capacitive dissipation). The chip requires a copper Faraday cage for EM shielding and isotopically pure \u00b2\u2078Si for circuits above 20 gates. No cooling is needed for small circuits. Larger circuits operate at 77K (liquid nitrogen) or 4K (closed-cycle cryocooler).",
+    "title": "Substrate Streaming Multiprocessor",
+    "registry_id": "HOWL-SUBC-2-2026",
+    "series_path": "[@HOWL-MATH-1-2026] \u2192 [@HOWL-MATH-11-2026] \u2192 [@HOWL-PHYS-63-2026] \u2192 [@HOWL-PHYS-64-2026] \u2192 [@HOWL-PHYS-66-2026] \u2192 [@HOWL-PHYS-71-2026] \u2192 [@HOWL-SUBC-1-2026] \u2192 [@HOWL-SUBC-2-2026]",
+    "doi": "10.5281/zenodo.25287115",
+    "abstract": "",
     "dependencies": [],
-    "raw_content_preview": "# Substrate Computing Architecture ## From Discrete Physics to Single-Electron Logic  **Registry:** [@HOWL-SUBC-1-2026]  **Series Path:** [@HOWL-MATH-1-2026] \u2192 [@HOWL-MATH-11-2026] \u2192 [@HOWL-PHYS-63-20..."
+    "raw_content_preview": "# Substrate Streaming Multiprocessor ## Room-Temperature Analogue Architecture  **Registry:** [@HOWL-SUBC-2-2026]  **Series Path:** [@HOWL-MATH-1-2026] \u2192 [@HOWL-MATH-11-2026] \u2192 [@HOWL-PHYS-63-2026] \u2192 ..."
 }

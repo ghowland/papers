@@ -327,6 +327,7 @@
 | ID | Title | Description |
 | :--- | :--- | :--- |
 | **[HOWL-SUBC-1-2026](papers/papers/SUBC/HOWL-SUBC-1-2026/manuscript.md)** | **Substrate Computing Architecture** | From Discrete Physics to Single-Electron Logic. |
+| **[HOWL-SUBC-2-2026](papers/papers/SUBC/HOWL-SUBC-2-2026/manuscript.md)** | **Substrate Streaming Multiprocessor** | Room-Temperature Analogue Architecture. |
 
 ---
 
