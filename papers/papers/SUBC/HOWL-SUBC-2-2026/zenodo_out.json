@@ -1,0 +1,130 @@
+{
+  "created": "2026-12-16T11:23:59.749107+00:00",
+  "modified": "2026-12-16T11:23:59.878742+00:00",
+  "id": 25287115,
+  "conceptrecid": "25287114",
+  "metadata": {
+    "title": "Substrate Streaming Multiprocessor",
+    "publication_date": "2026-04",
+    "description": "Paternal Operationalism: A Philosophy Born from Necessity\n\nThe Five Pillars and Their Distinction from Established Frameworks\n\nPaternal Operationalism emerged from forty-three years of operational practice under a singular constraint: the immediate responsibility to provide for dependent children. Unlike most philosophical frameworks that begin with abstract principles and derive applications to reality, this philosophy inverts the traditional approach\u2014it starts with concrete necessity and extracts principles from what actually works.\n\nThe foundational axiom is deceptively simple: \"I am a man with children to feed.\" This statement establishes a unique philosophical position between two extremes. Kings, who control everything and have others provide for them, can afford the luxury of detachment from outcomes. Slaves, who control nothing and cannot change their circumstances, must accept powerlessness. A man with children occupies the middle ground\u2014he controls some things but not everything, cannot afford detachment because his children's hunger is physically real, and cannot accept powerlessness because he possesses the capability to provide. This is the position where philosophy must demonstrate practical efficacy rather than theoretical elegance.\n\nPackage Contents:\n* `manuscript.md`: Paper\n* `README.md`: Overview\n\n**Status:** Architectural Blueprint for Independent Implementation",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Howland, Geoffrey",
+        "affiliation": "Independent Researcher",
+        "orcid": "0009-0009-7752-341X"
+      }
+    ],
+    "contributors": [
+      {
+        "name": "Howland, Geoffrey",
+        "affiliation": "Independent Researcher",
+        "type": "ContactPerson"
+      },
+      {
+        "name": "Claude Opus 4.6",
+        "affiliation": "Anthropic PBC",
+        "type": "Researcher"
+      }
+    ],
+    "keywords": [
+      "HOWL framework",
+      "howland archive",
+      "subc"
+    ],
+    "subjects": [
+      {
+        "term": "Computer Science",
+        "identifier": "https://id.loc.gov/authorities/subjects/sh89003285",
+        "scheme": "url"
+      },
+      {
+        "term": "Information Theory",
+        "identifier": "https://id.loc.gov/authorities/subjects/sh85066288",
+        "scheme": "url"
+      },
+      {
+        "term": "Philosophy of Science",
+        "identifier": "https://id.loc.gov/authorities/subjects/sh85101258",
+        "scheme": "url"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/ghowland/papers/tree/main/papers/papers/papers/SUBC/HOWL-SUBC-2-2026",
+        "relation": "isSupplementedBy",
+        "resource_type": "software",
+        "scheme": "url"
+      }
+    ],
+    "version": "1.0",
+    "language": "eng",
+    "license": "cc-zero",
+    "imprint_publisher": "Zenodo",
+    "communities": [
+      {
+        "identifier": "howland-archive"
+      },
+      {
+        "identifier": "zenodo"
+      }
+    ],
+    "notes": "HOWL ARCHIVE PAPER - Registry ID: HOWL-SUBC-2-2026.\n\nDependencies: HOWL Foundation Only.",
+    "method": "Dependencies: HOWL Foundation Only.",
+    "upload_type": "publication",
+    "publication_type": "article",
+    "prereserve_doi": {
+      "doi": "10.5281/zenodo.25287115",
+      "recid": 25287115
+    }
+  },
+  "title": "Substrate Streaming Multiprocessor",
+  "links": {
+    "self": "https://zenodo.org/api/deposit/depositions/25287115",
+    "html": "https://zenodo.org/deposit/25287115",
+    "badge": "https://zenodo.org/badge/doi/.svg",
+    "files": "https://zenodo.org/api/deposit/depositions/25287115/files",
+    "bucket": "https://zenodo.org/api/files/49e7f2c3-01fd-48c2-9183-5f760b20d196",
+    "thumb250": "https://zenodo.org/record/25287115/thumb250",
+    "thumbs": {
+      "10": "https://zenodo.org/record/25287115/thumb10",
+      "50": "https://zenodo.org/record/25287115/thumb50",
+      "100": "https://zenodo.org/record/25287115/thumb100",
+      "250": "https://zenodo.org/record/25287115/thumb250",
+      "750": "https://zenodo.org/record/25287115/thumb750",
+      "1200": "https://zenodo.org/record/25287115/thumb1200"
+    },
+    "latest_draft": "https://zenodo.org/api/deposit/depositions/25287115",
+    "latest_draft_html": "https://zenodo.org/deposit/25287115",
+    "publish": "https://zenodo.org/api/deposit/depositions/25287115/actions/publish",
+    "edit": "https://zenodo.org/api/deposit/depositions/25287115/actions/edit",
+    "discard": "https://zenodo.org/api/deposit/depositions/25287115/actions/discard",
+    "newversion": "https://zenodo.org/api/deposit/depositions/25287115/actions/newversion"
+  },
+  "record_id": 25287115,
+  "owner": 1539729,
+  "files": [
+    {
+      "id": "61a05500-e735-40b6-bbdb-bc04e7c8e3cd",
+      "filename": "HOWL-SUBC-2-2026.zip",
+      "filesize": 326221,
+      "checksum": "59791915445b23cd31c25778adbc7b3b",
+      "links": {
+        "self": "https://zenodo.org/api/deposit/depositions/25287115/files/61a05500-e735-40b6-bbdb-bc04e7c8e3cd",
+        "download": "https://zenodo.org/api/records/25287115/draft/files/HOWL-SUBC-2-2026.zip/content"
+      }
+    },
+    {
+      "id": "d95550e0-8329-4f2d-a380-34b40ca5b25c",
+      "filename": "!manuscript.pdf",
+      "filesize": 123892,
+      "checksum": "7ff3ccaf845ce2681f9298fe9a2949e3",
+      "links": {
+        "self": "https://zenodo.org/api/deposit/depositions/25287115/files/d95550e0-8329-4f2d-a380-34b40ca5b25c",
+        "download": "https://zenodo.org/api/records/25287115/draft/files/!manuscript.pdf/content"
+      }
+    }
+  ],
+  "state": "unsubmitted",
+  "submitted": false
+}

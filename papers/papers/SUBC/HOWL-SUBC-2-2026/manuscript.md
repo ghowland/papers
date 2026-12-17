@@ -723,3 +723,469 @@ The primary barrier to realisation is fabrication throughput: placing ~650,000 a
 
 ---
 
+## Appendix F: Tangle Budget Exhaustion Sequences
+
+All sequences verified in experiments 5 and 12. Budget starts at 1.000000.
+
+### F.1 Uniform U(1) Chain
+
+| Gate | Cost | Remaining | Status |
+|------|------|-----------|--------|
+| 1 | 0.146447 | 0.853553 | fired |
+| 2 | 0.146447 | 0.707107 | fired |
+| 3 | 0.146447 | 0.560660 | fired |
+| 4 | 0.146447 | 0.414214 | fired |
+| 5 | 0.146447 | 0.267767 | fired |
+| 6 | 0.146447 | 0.121320 | fired |
+| 7 | 0.146447 | — | BLOCKED (0.121 < 0.146) |
+
+Remainder 0.121320 = √2 − 1 − 5×sin²(π/8). No gate of any strength can fire. The budget is exhausted but not zero — the remainder is an algebraic consequence of the channel geometry.
+
+### F.2 Mixed Gate Sequence
+
+| Gate | Strength | Cost | Remaining | Status |
+|------|----------|------|-----------|--------|
+| 1 | U(1) | 0.146447 | 0.853553 | fired |
+| 2 | SU(2) | 0.500000 | 0.353553 | fired |
+| 3 | U(1) | 0.146447 | 0.207107 | fired |
+| 4 | U(1) | 0.146447 | 0.060660 | fired |
+| 5 | U(1) | 0.146447 | — | BLOCKED (0.061 < 0.146) |
+
+4 gates fired. Remaining 0.060660 < floor. One SU(2) gate costs the same budget as 3.4 U(1) gates, so inserting one SU(2) reduces the total gate count from 6 to 4.
+
+### F.3 Maximum Budget per Electron in N-bit Adder
+
+From experiment 41. The carry electron C0 accumulates the most budget across all bit widths.
+
+| Bit width | C0 budget used | C0 gates | Gate types |
+|-----------|---------------|----------|------------|
+| 1 | 0.293 | 2 CNOT | 2×U(1) |
+| 2 | 0.586 | 2 CNOT + 1 CCNOT | 4×U(1) |
+| 3 | 0.586 | 2 CNOT + 1 CCNOT | 4×U(1) |
+| 8 | 0.586 | 2 CNOT + 1 CCNOT | 4×U(1) |
+| N | 0.586 | 2 CNOT + 1 CCNOT | 4×U(1) |
+
+The carry electron participates in its own generation (2 CNOTs at bit 0) then controls 1 CCNOT at bit 1. After bit 1, a fresh carry electron takes over. The budget is bounded at 4×U(1) = 0.586 regardless of adder width.
+
+---
+
+## Appendix G: Norm Conservation Record
+
+Every gate operation was verified for norm conservation in the full Hilbert space. The norm difference from unity is caused by VDR sqrt_newton approximation at depth 5, not by the physics.
+
+| Experiment | Electrons | Hilbert dim | Gates | Max norm error |
+|------------|-----------|-------------|-------|----------------|
+| 3 | 2 | 4 | 1 | 1.74e-45 |
+| 7 | 4 | 16 | 3 | 2.61e-45 |
+| 8 | 2 | 4 | 1 | 8.71e-46 |
+| 9 (U1) | 2 | 4 | 1 | 8.71e-46 |
+| 9 (SU2) | 2 | 4 | 1 | 4.09e-98 |
+| 9 (SU3) | 2 | 4 | 1 | 8.71e-46 |
+| 12 | 7 | 128 | 6 | 5.23e-45 |
+| 30 | 7 | 128 | 3 | <1e-30 |
+| 33 | 7 | 128 | 3 | <1e-30 |
+| 34 | 12 | 4096 | 6 | <1e-30 |
+| 35 | 7 | 128 | 3 | <1e-30 |
+| 40 | 11 | 2048 | 9 | <1e-30 |
+
+The SU(2) gate at experiment 9 produces 4.09e-98 error because sin²(π/4) = 1/2 is exactly representable in VDR with zero remainder, requiring no Newton approximation. All other gates use sin²(Nπ/8) which involves √2 and carries Newton residual.
+
+The error scales linearly with gate count (each gate adds one Newton residual). At depth=5, each residual is ~8.7e-46. For the largest simulation (12 electrons, 6 gates), the accumulated error is 5.2e-45 — 15 orders of magnitude below any physically meaningful threshold.
+
+---
+
+## Appendix H: Hilbert Space Scaling
+
+From experiment 37. The exponential growth of Hilbert space dimension constrains simulation but not the physical device.
+
+| Bit width | Electrons | Hilbert dimension | Simulation feasibility |
+|-----------|-----------|-------------------|----------------------|
+| 1 | 7 | 128 | Instant |
+| 2 | 19 | 524,288 | Seconds |
+| 3 | 31 | 2.1 × 10⁹ | Minutes |
+| 4 | 43 | 8.8 × 10¹² | Impractical |
+| 8 | 91 | 2.5 × 10²⁷ | Impossible |
+
+The 2-bit adder was simulated by staging: two separate simulations (2⁸ + 2¹² dimensions) with classical carry passing between stages. This staging is a simulation technique, not a physical constraint. The physical device operates on individual electrons, not on exponential state vectors.
+
+The path-routed architecture (experiments 38-41) was verified on the 2-bit adder in full Hilbert space (2¹¹ = 2048 dimensions, 11 electrons) without staging, confirming that the path-routed gates produce identical results to the staged simulation.
+
+---
+
+## Appendix I: Swap-Based vs Path-Routed Gate Costs
+
+The transition from swap-based to path-routed gates (experiments 23-41) eliminated all budget violations. This table compares the two approaches for the same logical operation.
+
+### I.1 CNOT (Controlled NOT)
+
+| Property | Swap-based | Path-routed |
+|----------|-----------|-------------|
+| Control cost | 2×U(1) = 0.293 | U(1) = 0.146 |
+| Target cost | 2×SU(2) = 1.000 | U(1) = 0.146 |
+| Ancilla required | 1 (swap partner) | 0 |
+| Total electrons | 3 | 2 |
+| Total budget spent | 1.293 | 0.293 |
+| Target saving | — | 6.8× cheaper |
+
+### I.2 CCNOT (Toffoli)
+
+| Property | Swap-based | Path-routed |
+|----------|-----------|-------------|
+| C1 cost | 2×U(1) = 0.293 | U(1) = 0.146 |
+| C2 cost | 2×U(1) = 0.293 | U(1) = 0.146 |
+| Target cost | 2×SU(2) = 1.000 | U(1) = 0.146 |
+| Total electrons | 3 | 3 |
+| Total budget spent | 1.586 | 0.439 |
+| Target saving | — | 3.6× cheaper |
+
+### I.3 Impact on Carry Chain
+
+The 2-bit adder carry electron (C0_CTRL) in the swap-based design:
+- Born as swap target: budget used = 1.000
+- Controls 3 subsequent gates: 3 × 0.293 = 0.879
+- Total: 1.879 — OVER BUDGET by 0.879
+
+The same carry electron in the path-routed design:
+- Born as CNOT output: budget used = 0.146
+- Controls via path routing: 3 × 0.146 = 0.440
+- Total: 0.586 — within budget with 0.414 remaining
+
+---
+
+## Appendix J: Electron Scaling Laws
+
+### J.1 Digital Architecture (from experiments 31, 37, 41, 47)
+
+| Resource | Formula | 8-bit value |
+|----------|---------|-------------|
+| Input electrons | 2N | 16 |
+| Sum output electrons | N | 8 |
+| Carry output electron | 1 | 1 |
+| Carry intermediates (path-routed) | 3(N−1) | 21 |
+| XOR ancillas | N | 8 |
+| Total electrons (path-routed) | 7N − 3 | 53 |
+| Total electrons (swap-based) | 12N − 5 | 91 |
+| Gates (path-routed) | 6N − 3 | 45 |
+| CMOS transistors (equivalent) | 28N − 14 | 210 |
+| Transistors per electron | converges to 4.0 | 3.96 |
+
+### J.2 Analogue Architecture (from experiments 75, 80, 85)
+
+| Resource | Formula | 128×128 value |
+|----------|---------|---------------|
+| Input electron streams | rows | 128 |
+| Weight gate sites per column | gates_per_stage × stages | 8–17 |
+| Output integrators | cols | 128 |
+| Stage amplifiers (if chained) | cols × (stages − 1) | 0–896 |
+| Crosspoint operations per window | rows × cols × 2 | 32,768 |
+| TOPS at 1 GHz readout | 32,768 / 10¹² × 10⁹ | 32.8 |
+
+### J.3 Stream Buffer
+
+| Resource | Formula | 32 KB value |
+|----------|---------|-------------|
+| Bits | capacity × 8 | 262,144 |
+| Area per bit | 120 nm² | — |
+| Total area | bits × 120 nm² | 31.46 μm² |
+| Power per bit | injection / 20 | — |
+| Total power at 100 nA | bits × 5 nA | 1.31 mW |
+
+---
+
+## Appendix K: MFP and Operating Temperature Reference
+
+From experiments 51-52. All values for isotopically pure ²⁸Si (99.995%).
+
+| Temp (K) | MFP (nm) | Max gates in MFP | Max path (nm) | Regime |
+|----------|----------|-----------------|---------------|--------|
+| 300 | 20 | 17 | 20.0 | Room temp, analogue only |
+| 200 | 30 | 25 | 29.4 | Mild cooling, small digital |
+| 150 | 40 | 34 | 40.0 | Peltier, medium digital |
+| 100 | 60 | 51 | 59.9 | Peltier, 8-bit digital |
+| 77 | 89 | 76 | 89.3 | LN₂, 16-bit digital |
+| 50 | 170 | 145 | 170.4 | LN₂, 32-bit digital |
+| 20 | 671 | 571 | 671.0 | Cryo, 64-bit digital |
+| 4 | 150,000 | 127,659 | 150,000 | Cryo, unlimited digital |
+
+For natural silicon, divide MFP by 2.0 above 100 K. Below 30 K, natural Si MFP saturates at 60 nm due to isotopic mass disorder scattering, while pure ²⁸Si continues to increase as 1/T.
+
+The analogue architecture operates exclusively at 300 K. Each stage path is 9.4 nm (8 gates), providing 2.1× MFP margin. The digital architecture from SUBC-1 requires cooling proportional to circuit depth.
+
+---
+
+## Appendix L: Energy Accounting
+
+From experiments 45 and 48. Per-operation energy for an 8-bit ripple carry adder.
+
+### L.1 Energy Flow
+
+| Component | Energy (J) | Category | Recoverable |
+|-----------|-----------|----------|-------------|
+| Electron KE in (53 electrons) | 2.41e-17 | Input | — |
+| Gate interactions | 0 | Reversible | N/A |
+| Electron KE out (53 electrons) | 2.41e-17 | Output | Yes |
+| Readout (9 bits × Landauer) | 2.58e-20 | Heat | No |
+
+KE recovery: 100.0%. Heat fraction: 0.107%.
+
+### L.2 Three Recovery Scenarios
+
+| Scenario | Heat per op (J) | Heat at 5 GHz (W) | vs CMOS 3nm |
+|----------|----------------|--------------------|-------------|
+| Recirculated (electrons returned) | 2.58e-20 | 1.29e-10 | 2,033× less |
+| Pipelined (10-stage, KE amortised) | 2.44e-18 | 1.22e-08 | 22× less |
+| Dumped (all KE → heat) | 2.42e-17 | 1.21e-07 | 2× less |
+| CMOS 3nm (baseline) | 5.25e-17 | 2.63e-07 | — |
+
+### L.3 Analogue Array Energy (per readout window)
+
+| Component | INT4 (100μA, 1ns) | INT8 simple (1mA, 10ns) | INT8 fast (1mA, 1ns, 8 stg) |
+|-----------|-------------------|------------------------|----------------------------|
+| Injection KE | 128 × I × 0.1mV × window | 1.28e-12 J | 1.28e-10 J | 1.02e-10 J |
+| Readout (Landauer) | 128 × 8 × kT·ln2 | 2.94e-19 J | 2.94e-19 J | 2.94e-19 J |
+| Amplifiers | — | 0 | 0 | 896 × ~1e-15 J |
+| Ops per window | 32,768 | 32,768 | 32,768 |
+| Energy per op | 3.9e-17 J | 3.9e-15 J | 3.1e-15 J |
+| Landauer per op | 9.0e-24 J | 9.0e-24 J | 9.0e-24 J |
+
+The Landauer component is 8-12 orders of magnitude below the injection KE. The KE dominates the energy budget but is recoverable. The thermodynamically irreversible cost is negligible at all operating points.
+
+---
+
+## Appendix M: Shot Noise Derivation
+
+The analogue precision is limited by shot noise in the readout current. This appendix derives the SNR formula used throughout experiments 72-86.
+
+### M.1 Shot Noise Current
+
+For a DC current I, the shot noise spectral density is:
+
+S_i = 2 × e × I (A²/Hz)
+
+where e = 1.602 × 10⁻¹⁹ C. The RMS noise current in bandwidth BW:
+
+i_noise = √(2 × e × I × BW)
+
+### M.2 Unit Conversion for VDR
+
+Working in nanoamps and gigahertz:
+
+i_noise(nA) = √(0.3204 × I(nA) × BW(GHz))
+
+Derivation:
+- I in A = I(nA) × 10⁻⁹
+- BW in Hz = BW(GHz) × 10⁹
+- i_noise(A) = √(2 × 1.602e-19 × I(nA) × 10⁻⁹ × BW(GHz) × 10⁹)
+- i_noise(A) = √(3.204e-19 × I(nA) × BW(GHz))
+- i_noise(nA) = 10⁹ × i_noise(A) = √(10¹⁸ × 3.204e-19 × I(nA) × BW(GHz))
+- i_noise(nA) = √(0.3204 × I(nA) × BW(GHz))
+
+In VDR: noise² = VDR(3204, 10000) × injection_na × readout_rate_ghz
+
+### M.3 Signal Definition
+
+The minimum distinguishable signal is the current change from toggling one gate:
+
+signal = I × (1 − exp(−gate_length / MFP))
+
+At 300K in pure ²⁸Si: gate_length = 1.175 nm, MFP = 20 nm.
+exp(−1.175/20) = 0.942942.
+signal = I × 0.057058.
+
+### M.4 SNR to Effective Bits
+
+SNR(dB) = 20 × log₁₀(signal / noise)
+
+Effective bits = floor(SNR(dB) / 6.02)
+
+The 6.02 dB per bit comes from the dynamic range of a binary representation: each bit doubles the number of distinguishable levels, adding 20 × log₁₀(2) = 6.02 dB.
+
+### M.5 Chained Stage SNR
+
+N independent measurements of the same quantity, each with SNR_1, produce a combined SNR when averaged:
+
+SNR_N = SNR_1 × √N
+
+In dB: SNR_N(dB) = SNR_1(dB) + 10 × log₁₀(N)
+
+This is the standard result for incoherent averaging of independent samples. Each stage provides an independent sample because the amplifier at the stage boundary resets the electron stream, eliminating correlation between stages.
+
+---
+
+## Appendix N: Threat Model Detail
+
+From experiments 53-54. Quantitative threat assessment for the substrate compute element.
+
+### N.1 Phonon Scattering
+
+The dominant failure mode. An electron scattered by a phonon exits its intended path and produces a computation error.
+
+| Metric | Value |
+|--------|-------|
+| Error probability per gate | 1 − exp(−gate/MFP) = 0.057 |
+| Error probability per 8-gate stage | 1 − exp(−stage/MFP) = 0.375 |
+| Error probability per 17-gate path | 1 − exp(−path/MFP) = 0.632 |
+
+The analogue architecture tolerates scattering because the output is a current average, not a single-electron event. A scattered electron reduces the output current, which appears as additional noise. The SNR calculation already accounts for this through the transmission factor exp(−path/MFP).
+
+For the digital architecture, scattering is a hard error. The path-length constraint (path < MFP) keeps the per-gate error below 5.7%. The analogue architecture relaxes this to a soft constraint (scattering reduces SNR but does not corrupt results).
+
+### N.2 Electromagnetic Interference
+
+| Metric | Value |
+|--------|-------|
+| Si transparency band | DC to ~100 GHz |
+| Required attenuation | >80 dB (below shot noise floor) |
+| Cu cage thickness | 1 mm |
+| Skin depth at 1 GHz | ~2 μm |
+| Skin depths in 1 mm | 500 |
+| Attenuation | >200 dB |
+| Margin over requirement | 120 dB |
+
+### N.3 Thermal Vibration
+
+| Temp (K) | RMS displacement (nm) | Margin (×bond length) |
+|----------|----------------------|----------------------|
+| 300 | 0.0035 | 28× |
+| 77 | 0.0018 | 56× |
+| 4 | 0.0004 | 245× |
+
+The displacement limit is 0.1 nm (10% of bond length). At all temperatures, thermal vibration is at least 28× below this limit. External mechanical vibration moves the entire chip uniformly and does not produce relative displacement between lattice sites. Vibration reduces to the phonon threat (N.1).
+
+### N.4 Cosmic Ray Exposure
+
+| Metric | Value |
+|--------|-------|
+| Chip active area | 3 × 10⁻¹¹ cm² |
+| Sea-level flux | 1 cm⁻² min⁻¹ |
+| Hit rate | 5 × 10⁻¹³ s⁻¹ |
+| Mean time between hits | 63,376 years |
+
+For an H100-parity system (61 arrays): MTBH = 63,376 / 61 = 1,039 years. Not a design concern.
+
+### N.5 Electromigration
+
+Conventional CMOS suffers electromigration at high current densities through metal interconnects. The substrate architecture has no metal interconnects in the compute path. Electron transport is through the silicon lattice. Silicon does not suffer electromigration at the current densities used (100 μA through a 0.235 nm × 0.235 nm lattice cross-section = 1.8 × 10¹² A/cm², which exceeds typical metal electromigration thresholds but silicon lattice transport is fundamentally different from metal wire conduction — the electrons travel ballistically through covalent bonds, not through a polycrystalline grain structure). This requires experimental validation.
+
+---
+
+## Appendix O: vdr_ln Argument Reduction
+
+The original `vdr_ln` implementation (ssm_analogue_v2.py) used a direct arctanh series:
+
+ln(x) = 2 × arctanh((x−1)/(x+1))
+
+For x = 16, the argument z = 15/17 = 0.882. The arctanh series (z + z³/3 + z⁵/5 + ...) converges slowly for |z| near 1. At 30 terms, the residual error produced SNR values 1.4 dB below correct.
+
+The corrected implementation (ssm_int8_search.py) uses argument reduction:
+
+1. Factor x = 2ᵏ × r where r ∈ [1, 2)
+2. Compute ln(2) = 2 × arctanh(1/3) with z = 1/3 (fast convergence, 60 terms)
+3. Compute ln(r) = 2 × arctanh((r−1)/(r+1)) with |z| < 1/3 (fast convergence)
+4. Combine: ln(x) = k × ln(2) + ln(r)
+
+| Input | Old z | New z | Old error | New error |
+|-------|-------|-------|-----------|-----------|
+| ln(2) | 1/3 | 1/3 | 3.3e-16 | 3.3e-16 |
+| ln(4) | 3/5 | 1/3 | ~1e-10 | 4.4e-16 |
+| ln(8) | 7/9 | 1/3 | ~1e-6 | 4.4e-16 |
+| ln(16) | 15/17 | 1/3 | ~1e-3 | 0.0 |
+
+The argument reduction ensures |z| ≤ 1/3 for all inputs, guaranteeing convergence to float64 precision in 60 terms. The accumulated impact on SNR calculations was 1.4 dB at 1 mA / 1 ns (38.7 dB old vs 40.1 dB corrected), which shifted the INT8 boundary from "unreachable" to "8 stages at 1 ns or 1 stage at 10 ns."
+
+---
+
+## Appendix P: Experiment Failure Record
+
+Experiments that produced incorrect or unexpected results, the root cause, and the fix applied. These failures drove design improvements.
+
+| Exp | Failure | Root Cause | Fix | Script |
+|-----|---------|-----------|-----|--------|
+| 1 (original) | Sum ≠ 3/2 | cos_series approximation | Exact algebraic forms for costs | substrate_sim_01.py |
+| 3 (original) | Norm exact = False | Newton sqrt ≠ exact VDR(2) | Magnitude check (<1e-30) | electron_prop.py |
+| 4 | Norm = 5.58 (expect 4.0) | Pairwise model breaks for sequential gates | Full Hilbert space (hilbert_prop.py) | multi_gate.py |
+| 11 | A OVER at 1.5 | Naive controlled gate costs C + gate | Path routing insight (experiment 14) | circuit_design.py |
+| 15 | Self-controlled = identity | Using electron as both control and target | Control is path selection, not gate modification | path_control.py |
+| 23 | SUM=2.0, ANC=2.0 | Swap targets spend full budget then participate in second swap | Budgeted half adder with single-use electrons (experiment 30) | chained_logic.py |
+| 26 | SRC=0 not transferred | Unconditional swap maps 0→1 | Controlled swap preserves source (experiment 28) | buffer_relay.py |
+| 27 | B1, B2 OVER at 2.0 | Intermediate buffers receive then send | Single-use relay, fan-out model | buffer_relay.py |
+| 36 | C0_CTRL OVER at 1.879 | Carry born as swap target (1.0) then controls gates | Path-routed CNOT/CCNOT at U(1) cost (experiment 38) | budgeted_ripple.py |
+| 44 (original) | Speed wrong by 10⁹ | Missing nm-to-m conversion | gate_width_nm × 1e-9 / velocity | cmos_comparison.py |
+| 45 (original) | Substrate worse than CMOS | Total energy × max frequency | Separate energy vs heat; KE is recoverable | cmos_comparison.py |
+| 72-76 (original) | SNR saturates at 46.6 dB | vdr_ln arctanh series slow convergence at large z | Argument reduction to |z| < 1/3 | ssm_analogue_v2.py → ssm_int8_search.py |
+
+Each failure led to a deeper understanding of the physics. Experiment 4 established that substrate computing requires a full Hilbert space treatment. Experiment 15 revealed that control is geometry. Experiment 36 drove the invention of path-routed gates. The vdr_ln error shifted the INT8 boundary by 1.4 dB.
+
+---
+
+## Appendix Q: Fabrication Technology Comparison
+
+| Technology | Placement precision | Rate | Demonstrated scale | Reference year |
+|------------|-------------------|------|-------------------|----------------|
+| STM lithography (UNSW) | ±1 lattice site | ~1 atom/min | 10s of atoms | 2023 |
+| Directed self-assembly | <1 nm | varies | thin films, nanostructures | 2024 |
+| Hydrogen depassivation | ±1 site on H-Si(100) | ~1 atom/min | functional devices | 2020 |
+| MBE (molecular beam epitaxy) | monolayer | wafer scale | ²⁸Si isotope layers | 2014 |
+| Ion implantation | ~10 nm | wafer scale | conventional CMOS | production |
+| EUV lithography (TSMC) | ~3 nm half-pitch | wafer scale | 80B transistors/die | production |
+
+The substrate architecture requires STM-class precision (±1 lattice site) but at MBE-class scale (~650,000 atoms per array). No existing technology combines both. The gap is 4-5 orders of magnitude in placement rate.
+
+Parallelised STM systems (multiple tips on one wafer) could close this gap. A 1000-tip system at 1 atom/min/tip would fabricate one array in 11 hours. A 100,000-tip system would do it in 7 minutes. These are engineering targets, not physics barriers.
+
+---
+
+## Appendix R: Cross-Reference to PCTRM Specification
+
+Mapping between PCTRM primitives (HOWL-PHYS-66-2026) and substrate computing implementation.
+
+| PCTRM Primitive | PCTRM Role | Substrate Implementation |
+|----------------|-----------|------------------------|
+| Cell | Discrete spatial position | Si lattice site on [111] surface |
+| Tick | Discrete time step | Electron transit time per gate (1.18 fs) |
+| Direction-conditional adjacency | Cells connect based on travel direction | Hex connectivity of [111] surface (3 directions) |
+| Remainder | Exact tracking of sub-grid content | VDR remainder field on all computed values |
+| Channel | Interaction pathway at shared cell | Gate site where two electron paths intersect |
+| U(1) channel | Electromagnetic interaction | Minimum-cost gate, sin²(π/8) = 0.146447 |
+| SU(2) channel | Weak interaction | Medium-cost gate, sin²(π/4) = 0.500000 |
+| SU(3) channel | Strong interaction | Maximum-cost gate, sin²(3π/8) = 0.853553 |
+| Channel ceiling = 6 | CKW tangle inequality | Max 6 U(1) gates per electron |
+| Budget floor | Minimum tangle cost | 0.146447, below which no gate fires |
+| Soliton | Holding pattern (mass = inertia of pattern) | Electron in ballistic transit (KE = pattern energy) |
+| D/K separation | Frozen geometry vs tick dynamics | Lattice structure (D) vs electron flow (K) |
+| β = π/4 | L1/L2 metric conversion | Gate rotation angle for SU(2) channel |
+
+### R.1 What SUBC-2 Uses from PCTRM
+
+The analogue architecture uses a subset of PCTRM:
+
+- **Cells and adjacency** define the crossbar geometry
+- **Channels** define the gate attenuation (exp(−gate/MFP) is the transmission analogue of the tangle cost)
+- **Remainder** is carried by VDR throughout all calculations
+- **D/K separation** is the foundation: the lattice (D) is fabricated once, electrons (K) flow continuously
+
+The analogue architecture does NOT use:
+- Budget tracking per electron (the continuous current averages over many electrons)
+- Ceiling enforcement (paths are short enough that no electron exceeds budget)
+- Discrete gate counting (attenuation is continuous, not stepped)
+
+The digital architecture from SUBC-1 uses the full PCTRM primitive set.
+
+---
+
+## Appendix S: SNR Sensitivity Analysis
+
+How SNR at the INT8 operating point (1 mA, 1 ns, 8 stages) responds to parameter variation.
+
+| Parameter | Nominal | -10% | +10% | SNR change |
+|-----------|---------|------|------|------------|
+| Injection current | 1 mA | 0.9 mA | 1.1 mA | ±0.46 dB |
+| Integration window | 1 ns | 0.9 ns | 1.1 ns | ±0.46 dB |
+| MFP (temperature) | 20 nm | 18 nm (315K) | 22 nm (285K) | ±0.26 dB |
+| Gate length | 1.175 nm | 1.058 nm | 1.293 nm | ±0.26 dB |
+| Number of stages | 8 | 7 | 9 | -0.58 / +0.51 dB |
+
+The INT8 operating point is at 49.1 dB with a threshold of 48.2 dB. The margin is 0.9 dB. A 10% drop in injection current (−0.46 dB) or a 10% temperature increase (−0.26 dB) individually stay within margin. Combined worst case (−0.46 − 0.26 = −0.72 dB) also stays within margin. Loss of one stage (7 instead of 8) drops SNR by 0.58 dB to 48.5 dB — still INT8 but with only 0.3 dB margin.
+
+The zero-CMOS INT8 path (1 mA, 10 ns, 1 stage at 50.1 dB) has 1.9 dB margin and is robust to any single parameter variation of ±20%.
+
