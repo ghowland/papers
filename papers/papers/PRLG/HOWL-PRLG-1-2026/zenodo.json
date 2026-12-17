@@ -1,0 +1,70 @@
+{
+  "title": "Prologification",
+  "upload_type": "publication",
+  "publication_type": "article",
+  "description": "Prolog's reasoning model \u2014 term unification, backtracking search, and fixed-point derivation \u2014 has remained the most effective approach to constraint verification, declarative search, and fact assertion for over fifty years. The language that carries these algorithms has not. Prolog never integrated well into IO, UI, system functions, or modern software ecosystems. It remained a domain language.\n\nThis paper presents a method for implementing Prolog's reasoning capabilities in any host language using only structs, arrays, and loops. No parser, no abstract machine, no special runtime, and no Prolog syntax are required. The method was developed through prologify.py, a Python implementation that executes Prolog-equivalent queries against JSON data sources using exact rational arithmetic. The same architecture has been validated in a Zig game engine operating against live runtime data.\n\nThe paper specifies ten structural decisions that together reproduce the useful subset of Prolog in any language. Each decision is independent of the host language and independent of the problem domain. The result is a recipe that any developer can follow to add declarative reasoning to their existing codebase without adopting Prolog.",
+  "version": "1.0",
+  "publication_date": "2026-04",
+  "access_right": "open",
+  "license": "CC0-1.0",
+  "keywords": [
+    "HOWL framework",
+    "howland archive",
+    "prlg"
+  ],
+  "notes": "HOWL ARCHIVE PAPER - Registry ID: HOWL-PRLG-1-2026.\n\nDependencies: HOWL Foundation Only.\n\n",
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/ghowland/papers/tree/main/papers/papers/papers/PRLG/HOWL-PRLG-1-2026",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Howland, Geoffrey",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0009-7752-341X"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Howland, Geoffrey",
+      "type": "ContactPerson",
+      "affiliation": "Independent Researcher"
+    },
+    {
+      "name": "Claude Opus 4.6",
+      "type": "Researcher",
+      "affiliation": "Anthropic PBC"
+    }
+  ],
+  "communities": [
+    {
+      "identifier": "zenodo"
+    },
+    {
+      "identifier": "howland-archive"
+    }
+  ],
+  "subjects": [
+    {
+      "term": "Computer Science",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh89003285",
+      "scheme": "url"
+    },
+    {
+      "term": "Information Theory",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh85066288",
+      "scheme": "url"
+    },
+    {
+      "term": "Philosophy of Science",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh85101258",
+      "scheme": "url"
+    }
+  ],
+  "language": "eng",
+  "method": "Dependencies: HOWL Foundation Only.\n\n"
+}
