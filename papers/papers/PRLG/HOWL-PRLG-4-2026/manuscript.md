@@ -5,7 +5,7 @@
 
 **Series Path:** [@HOWL-PRLG-1-2026] → [@HOWL-PRLG-2-2026] → [@HOWL-PRLG-3-2026] → [@HOWL-PRLG-4-2026]
 
-**DOI:** 10.5281/zenodo.zzz
+**DOI:** 10.5281/zenodo.25325447
 
 **Date:** December 2026
 
