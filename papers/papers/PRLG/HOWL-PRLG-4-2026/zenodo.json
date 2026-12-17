@@ -1,0 +1,70 @@
+{
+  "title": "Extending Prologified Systems",
+  "upload_type": "publication",
+  "publication_type": "article",
+  "description": "HOWL-PRLG-1 through PRLG-3 specify a complete system: a reasoning engine built from ten structural decisions, a case for why every codebase benefits from it, and a text interface that makes it accessible to developers. The system as specified is a query tool. It reads data from mounted sources, evaluates constraints, derives relations, and displays results. It does not write data, create new data sources, build computation pipelines, or produce persistent artifacts from interactive sessions.\n\nThis paper specifies how to extend a prologified system into a domain-specific platform. The extensions are: mount subclassing for domain-specific data sources, write-back through the mount interface for bidirectional operation, an experiment framework that turns data declarations into computation pipelines with automatic dependency resolution and provenance tracking, PLF as a computation language for creating experiments without Python, and persistent artifact creation from interactive REPL sessions.\n\nThe key architectural insight is that input and output data from every experiment are both addressable through the same universal dotted path notation, making both chainable into downstream experiments. Experiment inputs are not consumed \u2014 they are published. Experiment outputs are not terminal \u2014 they are available. The dependency graph is data, queryable and displayable through the same reasoning engine that processes the experiments themselves.\n\nThe reference implementation extends prologify.py with an ExperimentMount, a VdrDataMount backed by the vdr-math dataset of ~630 physical constants, and PLF directives for experiment creation, execution, and management. All extensions follow the non-privileged principle: they use the same dispatch, the same path resolution, and the same PLF syntax as the base system.",
+  "version": "1.0",
+  "publication_date": "2026-04",
+  "access_right": "open",
+  "license": "CC0-1.0",
+  "keywords": [
+    "HOWL framework",
+    "howland archive",
+    "prlg"
+  ],
+  "notes": "HOWL ARCHIVE PAPER - Registry ID: HOWL-PRLG-4-2026.\n\nDependencies: HOWL Foundation Only.\n\n",
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/ghowland/papers/tree/main/papers/papers/papers/PRLG/HOWL-PRLG-4-2026",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Howland, Geoffrey",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0009-7752-341X"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Howland, Geoffrey",
+      "type": "ContactPerson",
+      "affiliation": "Independent Researcher"
+    },
+    {
+      "name": "Claude Opus 4.6",
+      "type": "Researcher",
+      "affiliation": "Anthropic PBC"
+    }
+  ],
+  "communities": [
+    {
+      "identifier": "zenodo"
+    },
+    {
+      "identifier": "howland-archive"
+    }
+  ],
+  "subjects": [
+    {
+      "term": "Computer Science",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh89003285",
+      "scheme": "url"
+    },
+    {
+      "term": "Information Theory",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh85066288",
+      "scheme": "url"
+    },
+    {
+      "term": "Philosophy of Science",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh85101258",
+      "scheme": "url"
+    }
+  ],
+  "language": "eng",
+  "method": "Dependencies: HOWL Foundation Only.\n\n"
+}
