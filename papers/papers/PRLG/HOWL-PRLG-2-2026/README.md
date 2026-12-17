@@ -1,4 +1,4 @@
-# Prologification
+# Why Should You Prologify Your Code?
 
 **AI Usage Disclosure:** Only the top metadata, figures, MD to PDF conversion formatting, refs and final copyright sections were edited by the author. All paper content was LLM-generated using Anthropic's Claude Opus 4.6.
 
@@ -6,11 +6,13 @@
 
 ## Abstract
 
-Prolog's reasoning model — term unification, backtracking search, and fixed-point derivation — has remained the most effective approach to constraint verification, declarative search, and fact assertion for over fifty years. The language that carries these algorithms has not. Prolog never integrated well into IO, UI, system functions, or modern software ecosystems. It remained a domain language.
+Every codebase contains systems that match values against conditions, search for combinations that satisfy constraints, and derive new information from existing data. These systems are built from scratch for each domain. They handle only the domain they were designed for. They break when the domain expands.
 
-This paper presents a method for implementing Prolog's reasoning capabilities in any host language using only structs, arrays, and loops. No parser, no abstract machine, no special runtime, and no Prolog syntax are required. The method was developed through prologify.py, a Python implementation that executes Prolog-equivalent queries against JSON data sources using exact rational arithmetic. The same architecture has been validated in a Zig game engine operating against live runtime data.
+Prolog solved this class of problem in 1972 with three algorithms: unification, backtracking search, and fixed-point derivation. For fifty years, every other language has been reimplementing fragments of these algorithms in domain-specific systems — rule engines, validation frameworks, configuration checkers, eligibility calculators, compliance auditors — without access to the general mechanism.
 
-The paper specifies ten structural decisions that together reproduce the useful subset of Prolog in any language. Each decision is independent of the host language and independent of the problem domain. The result is a recipe that any developer can follow to add declarative reasoning to their existing codebase without adopting Prolog.
+Prologification, as specified in HOWL-PRLG-1-2026, extracts Prolog's three algorithms into ten structural decisions that any developer can implement in any language using structs, arrays, and loops. No Prolog syntax. No external runtime. No bridging cost. The reference implementation was built in approximately four hours with LLM assistance.
+
+This paper presents the case for prologifying your code. It identifies eighteen classes of bugs that accumulated-column flow eliminates, describes the architectural properties that make prologified systems resistant to domain expansion, and demonstrates that the universal data addressing scheme provided by dotted-path mounts delivers capabilities that have been absent from mainstream programming languages for the entire history of software engineering.
 
 ---
 
@@ -50,14 +52,14 @@ zenodo_package/
 If you use this work in a pedagogical or research context, please cite:
 
 ```bibtex
-@article{ HOWL-PRLG-1-2026,
-  title={ Prologification },
+@article{ HOWL-PRLG-2-2026,
+  title={ Why Should You Prologify Your Code? },
   author={Howland, Geoffrey},
   journal={Zenodo},
   year={2026},
-  doi = {10.5281/zenodo.25316888},
-  url = {https://zenodo.org/record/25316888},
-  note={Howland Archive: HOWL-PRLG-1-2026. Prerequisites: None (foundation paper) }
+  doi = {10.5281/zenodo.25318812},
+  url = {https://zenodo.org/record/25318812},
+  note={Howland Archive: HOWL-PRLG-2-2026. Prerequisites: None (foundation paper) }
 }
 ```
 ---

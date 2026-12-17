@@ -1,0 +1,70 @@
+{
+  "title": "PLF: A Text Interface Specification for Prologified Systems",
+  "upload_type": "publication",
+  "publication_type": "article",
+  "description": "HOWL-PRLG-1-2026 specifies ten structural decisions that reproduce Prolog's reasoning capabilities in any host language using structs, arrays, and loops. HOWL-PRLG-2-2026 presents the case for why every codebase benefits from these capabilities. Neither paper addresses how developers interact with the resulting system.\n\nThe JSON program format specified in HOWL-PRLG-1-2026 is complete and machine-friendly. It is not suitable for interactive exploration, rapid iteration, or human authoring. Developers working with a prologified system need a text format they can type, read, and edit.\n\nThis paper specifies PLF (Prologify Language Format), a text interface for any prologified system. PLF is not a programming language. It is a human-readable serialisation format that maps one-to-one onto the data structures the engine already consumes, combined with a session management layer for interactive use.\n\nThe specification is language-independent. It defines seven structural requirements that any PLF implementation must satisfy, a minimum token set and grammar, an operator mechanism where no built-in operation has syntax that a user-registered function cannot also have, and standard components for help, explanation, and function import. Language-specific guidance covers compiled, dynamic, JVM, and functional language families.\n\nThe reference implementation adds PLF to prologify.py in approximately 2,500 lines. Any prologified system in any language can follow the same specification to give its developers an interactive reasoning environment in their own syntax.",
+  "version": "1.0",
+  "publication_date": "2026-04",
+  "access_right": "open",
+  "license": "CC0-1.0",
+  "keywords": [
+    "HOWL framework",
+    "howland archive",
+    "prlg"
+  ],
+  "notes": "HOWL ARCHIVE PAPER - Registry ID: HOWL-PRLG-3-2026.\n\nDependencies: HOWL Foundation Only.\n\n",
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/ghowland/papers/tree/main/papers/papers/papers/PRLG/HOWL-PRLG-3-2026",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Howland, Geoffrey",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0009-7752-341X"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Howland, Geoffrey",
+      "type": "ContactPerson",
+      "affiliation": "Independent Researcher"
+    },
+    {
+      "name": "Claude Opus 4.6",
+      "type": "Researcher",
+      "affiliation": "Anthropic PBC"
+    }
+  ],
+  "communities": [
+    {
+      "identifier": "zenodo"
+    },
+    {
+      "identifier": "howland-archive"
+    }
+  ],
+  "subjects": [
+    {
+      "term": "Computer Science",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh89003285",
+      "scheme": "url"
+    },
+    {
+      "term": "Information Theory",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh85066288",
+      "scheme": "url"
+    },
+    {
+      "term": "Philosophy of Science",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh85101258",
+      "scheme": "url"
+    }
+  ],
+  "language": "eng",
+  "method": "Dependencies: HOWL Foundation Only.\n\n"
+}

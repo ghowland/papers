@@ -93,6 +93,7 @@
 | :--- | :--- | :--- |
 | **[HOWL-PRLG-1-2026](papers/papers/PRLG/HOWL-PRLG-1-2026/manuscript.md)** | **Prologification** | Implementing Prolog Reasoning in Any Language Without Prolog. |
 | **[HOWL-PRLG-2-2026](papers/papers/PRLG/HOWL-PRLG-2-2026/manuscript.md)** | **Why Should You Prologify Your Code?** | A Practical Case for Declarative Reasoning in Every Codebase. |
+| **[HOWL-PRLG-3-2026](papers/papers/PRLG/HOWL-PRLG-3-2026/manuscript.md)** | **PLF: A Text Interface Specification for Prologified Systems** | How to Give Any Language a Working Prolog System in Its Own Syntax. |
 
 ---
 
