@@ -86,6 +86,15 @@
 
 ---
 
+## Prolog
+*Prolog reasoning extracted from Prolog syntax: data-driven constraint systems for any language and any domain.*
+
+| ID | Title | Description |
+| :--- | :--- | :--- |
+| **[HOWL-PRLG-1-2026](papers/papers/PRLG/HOWL-PRLG-1-2026/manuscript.md)** | **Prologification** | Implementing Prolog Reasoning in Any Language Without Prolog. |
+
+---
+
 ## Engineering
 *Engineering.*
 
@@ -327,15 +336,6 @@
 | :--- | :--- | :--- |
 | **[HOWL-SUBC-1-2026](papers/papers/SUBC/HOWL-SUBC-1-2026/manuscript.md)** | **Substrate Computing Architecture** | From Discrete Physics to Single-Electron Logic. |
 | **[HOWL-SUBC-2-2026](papers/papers/SUBC/HOWL-SUBC-2-2026/manuscript.md)** | **Substrate Streaming Multiprocessor** | Room-Temperature Analogue Architecture. |
-
----
-
-## Prolog
-*Prolog reasoning extracted from Prolog syntax: data-driven constraint systems for any language and any domain.*
-
-| ID | Title | Description |
-| :--- | :--- | :--- |
-| **[HOWL-PRLG-1-2026](papers/papers/PRLG/HOWL-PRLG-1-2026/manuscript.md)** | **Prologification** | Implementing Prolog Reasoning in Any Language Without Prolog. |
 
 ---
 
