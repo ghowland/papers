@@ -1,0 +1,70 @@
+{
+  "title": "Prologification of LLM Usage",
+  "upload_type": "publication",
+  "publication_type": "article",
+  "description": "Large language models are transformers. Transformers are sequence-to-sequence translators. Current usage asks them to translate, reason, compute, and retrieve. Only the first is what the architecture does well. The other three produce hallucination, arithmetic error, and stale or fabricated facts.\n\nThis paper specifies the architecture where an LLM does only what it is structurally suited to do: translate between human language and formal structure. A prologified reasoning engine handles all reasoning, computation, and data retrieval. The LLM writes a JSON experiment file. The engine executes it against mounted data with exact arithmetic. The LLM reads the result and translates it back to natural language. Every claim in the response traces to specific data through a specific derivation chain.\n\nThe architecture is validated against the Standard Model anomaly cancellation \u2014 a constraint that requires exact rational arithmetic across five fermion fields with colour and SU(2) multiplicity. The LLM made two physics errors (using right-handed hypercharges instead of conjugate values, and inserting a nonexistent predicate). The engine returned exact results on both attempts. The LLM diagnosed its own errors from the exact non-zero values, corrected the inputs, and produced the verified result. The engine made zero errors.\n\nThe paper compares this architecture against LLM-generated Python, the current standard for LLM tool use, and identifies six structural advantages of prologified verification over code generation. It specifies the skill format that interfaces the LLM with the engine, the canonical name vocabulary that makes the interface reliable, and the replication instructions for anyone to build this workflow with prologify or their own prologified system.",
+  "version": "1.0",
+  "publication_date": "2026-04",
+  "access_right": "open",
+  "license": "CC0-1.0",
+  "keywords": [
+    "HOWL framework",
+    "howland archive",
+    "prlg"
+  ],
+  "notes": "HOWL ARCHIVE PAPER - Registry ID: HOWL-PRLG-5-2026.\n\nDependencies: HOWL Foundation Only.\n\n",
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/ghowland/papers/tree/main/papers/papers/papers/PRLG/HOWL-PRLG-5-2026",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Howland, Geoffrey",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0009-7752-341X"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Howland, Geoffrey",
+      "type": "ContactPerson",
+      "affiliation": "Independent Researcher"
+    },
+    {
+      "name": "Claude Opus 4.6",
+      "type": "Researcher",
+      "affiliation": "Anthropic PBC"
+    }
+  ],
+  "communities": [
+    {
+      "identifier": "zenodo"
+    },
+    {
+      "identifier": "howland-archive"
+    }
+  ],
+  "subjects": [
+    {
+      "term": "Computer Science",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh89003285",
+      "scheme": "url"
+    },
+    {
+      "term": "Information Theory",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh85066288",
+      "scheme": "url"
+    },
+    {
+      "term": "Philosophy of Science",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh85101258",
+      "scheme": "url"
+    }
+  ],
+  "language": "eng",
+  "method": "Dependencies: HOWL Foundation Only.\n\n"
+}

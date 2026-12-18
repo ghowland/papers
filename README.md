@@ -95,6 +95,7 @@
 | **[HOWL-PRLG-2-2026](papers/papers/PRLG/HOWL-PRLG-2-2026/manuscript.md)** | **Why Should You Prologify Your Code?** | A Practical Case for Declarative Reasoning in Every Codebase. |
 | **[HOWL-PRLG-3-2026](papers/papers/PRLG/HOWL-PRLG-3-2026/manuscript.md)** | **PLF: A Text Interface Specification for Prologified Systems** | How to Give Any Language a Working Prolog System in Its Own Syntax. |
 | **[HOWL-PRLG-4-2026](papers/papers/PRLG/HOWL-PRLG-4-2026/manuscript.md)** | **Extending Prologified Systems** | Domain-Specific Mounts, Write-Back, Experiment Pipelines, and the Exploration-to-Production Workflow. |
+| **[HOWL-PRLG-5-2026](papers/papers/PRLG/HOWL-PRLG-5-2026/manuscript.md)** | **Prologification of LLM Usage** | Separating Translation From Reasoning in AI-Assisted Computation. |
 
 ---
 
