@@ -1,4 +1,4 @@
-# Civic and Discivic Technologies
+# The Residency Locking Concentric Circle Mode
 
 **AI Usage Disclosure:** Only the top metadata, figures, MD to PDF conversion formatting, refs and final copyright sections were edited by the author. All paper content was LLM-generated using Anthropic's Claude Opus 4.6.
 
@@ -6,7 +6,7 @@
 
 ## Abstract
 
-Technologies are often evaluated by what they can do — their features, their capabilities, their convenience. This paper argues for a different evaluation: technologies should be classified by what they do to the humans who use them over time. Some technologies expand human capacity. The human who uses them ends up with more ability than they started with, and the ability persists whether or not the technology is present. These technologies are civic — they build the civilization that uses them. Other technologies substitute for human capacity. The human who uses them ends up with less ability than they started with, or with ability that only works as long as the technology is available. These technologies are discivic — they erode the civilization that depends on them. Most technologies are one or the other by their nature, and some can be either depending on how they are used. The paper develops the distinction, provides a test for applying it, and works through examples ranging from hammers and writing to social media and artificial intelligence. The goal is to give readers a stable way to evaluate technologies in their own lives and in their societies — not by what the technologies promise, but by what the technologies actually produce in the humans who use them.
+This paper presents a single structural rule — the residency lock — and demonstrates that it is both necessary and sufficient for producing governance that feels individualist to its population over the long term. The residency lock ties political authority to permanent, continuous residence at each level of governance. A person who has lived in one city their entire life holds political rights at every level — city, county, state, and national. A person who moves forfeits political rights at and below the level they departed, permanently and irrevocably. The paper examines the mechanism, its consequences for governance quality, corruption, immigration, defence, economic structure, and community resilience, and argues that the concentric circle model is the only governance structure that has historically produced or can theoretically produce sustained individualist-feeling societies.
 
 ---
 
@@ -46,14 +46,14 @@ zenodo_package/
 If you use this work in a pedagogical or research context, please cite:
 
 ```bibtex
-@article{ HOWL-SOPH-3-2026,
-  title={ Civic and Discivic Technologies },
+@article{ HOWL-SOPH-4-2026,
+  title={ The Residency Locking Concentric Circle Mode },
   author={Howland, Geoffrey},
   journal={Zenodo},
   year={2026},
-  doi = {10.5281/zenodo.19722466},
-  url = {https://zenodo.org/record/19722466},
-  note={Howland Archive: HOWL-SOPH-3-2026. Prerequisites: None (foundation paper) }
+  doi = {10.5281/zenodo.25631278},
+  url = {https://zenodo.org/record/25631278},
+  note={Howland Archive: HOWL-SOPH-4-2026. Prerequisites: None (foundation paper) }
 }
 ```
 ---

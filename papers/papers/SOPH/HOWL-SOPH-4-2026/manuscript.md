@@ -5,7 +5,7 @@
 
 **Date:** December 2026
 
-**DOI:** 10.5281/zenodo.zzz
+**DOI:** 10.5281/zenodo.25631278
 
 **Domain:** Philosophy of Technology
 

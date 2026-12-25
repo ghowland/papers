@@ -1,8 +1,8 @@
 {
-  "title": "Civic and Discivic Technologies",
+  "title": "The Residency Locking Concentric Circle Mode",
   "upload_type": "publication",
   "publication_type": "article",
-  "description": "Technologies are often evaluated by what they can do \u2014 their features, their capabilities, their convenience. This paper argues for a different evaluation: technologies should be classified by what they do to the humans who use them over time. Some technologies expand human capacity. The human who uses them ends up with more ability than they started with, and the ability persists whether or not the technology is present. These technologies are civic \u2014 they build the civilization that uses them. Other technologies substitute for human capacity. The human who uses them ends up with less ability than they started with, or with ability that only works as long as the technology is available. These technologies are discivic \u2014 they erode the civilization that depends on them. Most technologies are one or the other by their nature, and some can be either depending on how they are used. The paper develops the distinction, provides a test for applying it, and works through examples ranging from hammers and writing to social media and artificial intelligence. The goal is to give readers a stable way to evaluate technologies in their own lives and in their societies \u2014 not by what the technologies promise, but by what the technologies actually produce in the humans who use them.",
+  "description": "This paper presents a single structural rule \u2014 the residency lock \u2014 and demonstrates that it is both necessary and sufficient for producing governance that feels individualist to its population over the long term. The residency lock ties political authority to permanent, continuous residence at each level of governance. A person who has lived in one city their entire life holds political rights at every level \u2014 city, county, state, and national. A person who moves forfeits political rights at and below the level they departed, permanently and irrevocably. The paper examines the mechanism, its consequences for governance quality, corruption, immigration, defence, economic structure, and community resilience, and argues that the concentric circle model is the only governance structure that has historically produced or can theoretically produce sustained individualist-feeling societies.",
   "version": "1.0",
   "publication_date": "2026-04",
   "access_right": "open",
@@ -10,17 +10,13 @@
   "keywords": [
     "HOWL framework",
     "howland archive",
-    "discrete spacetime",
-    "philosophy",
-    "zero free parameters",
-    "falsifiable physics",
-    "theoretical derivation"
+    "philosophy"
   ],
-  "notes": "HOWL ARCHIVE PAPER - Registry ID: HOWL-SOPH-3-2026.\n\nDependencies: HOWL Foundation Only.\n\n",
+  "notes": "HOWL ARCHIVE PAPER - Registry ID: HOWL-SOPH-4-2026.\n\nDependencies: HOWL Foundation Only.\n\n",
   "related_identifiers": [
     {
       "scheme": "url",
-      "identifier": "https://github.com/ghowland/papers/tree/main/papers/papers/papers/SOPH/HOWL-SOPH-3-2026",
+      "identifier": "https://github.com/ghowland/papers/tree/main/papers/papers/papers/SOPH/HOWL-SOPH-4-2026",
       "relation": "isSupplementedBy",
       "resource_type": "software"
     }
