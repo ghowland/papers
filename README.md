@@ -130,6 +130,7 @@
 | **[HOWL-LLM-13-2026](papers/papers/LLM/HOWL-LLM-13-2026/manuscript.md)** | **The End of the LLM Demo and the Benefits of Transformers** | On the Architectural Impossibility of Autonomous Knowledge Work Through Probabilistic Text Generation. |
 | **[HOWL-LLM-14-2026](papers/papers/LLM/HOWL-LLM-14-2026/manuscript.md)** | **The LLM Translator Architecture** | Moving Answers Out of the Model and Into Systems That Cannot Be Wrong. |
 | **[HOWL-LLM-15-2026](papers/papers/LLM/HOWL-LLM-15-2026/manuscript.md)** | **The Human Goal Layer: Completing the Translator Architecture** | Answers Require Intent, Constraints Require Answers, Translation Requires Both. |
+| **[HOWL-LLM-16-2026](papers/papers/LLM/HOWL-LLM-16-2026/manuscript.md)** | **The Plausibility Cliff** | Why LLM Code Generation Fails at the Foundation. |
 
 ---
 
