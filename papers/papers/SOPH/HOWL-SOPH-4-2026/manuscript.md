@@ -1,4 +1,4 @@
-# The Residency Locking Concentric Circle Mode
+# The Residency Locking Concentric Circle Model
 ## A Structural Foundation for Sustained Individualist-Feeling Governance
 
 **Registry:** [@HOWL-SOPH-4-2026]
