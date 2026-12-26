@@ -7,7 +7,7 @@
 
 **DOI:** 10.5281/zenodo.25631278
 
-**Domain:** Philosophy of Technology
+**Domain:** Structural Governance Theory
 
 **AI Usage Disclosure:** Only the top metadata, figures, refs and final copyright sections were edited by the author. All paper content was LLM-generated using Anthropic's Claude Opus 4.6.
 

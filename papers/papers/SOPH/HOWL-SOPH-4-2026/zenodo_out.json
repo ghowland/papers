@@ -63,10 +63,10 @@
     "imprint_publisher": "Zenodo",
     "communities": [
       {
-        "identifier": "zenodo"
+        "identifier": "howland-archive"
       },
       {
-        "identifier": "howland-archive"
+        "identifier": "zenodo"
       }
     ],
     "notes": "HOWL ARCHIVE PAPER - Registry ID: HOWL-SOPH-4-2026.\n\nDependencies: HOWL Foundation Only.",
@@ -85,6 +85,15 @@
     "badge": "https://zenodo.org/badge/doi/.svg",
     "files": "https://zenodo.org/api/deposit/depositions/25631278/files",
     "bucket": "https://zenodo.org/api/files/185c4270-d0b1-4bd4-b365-6ecaef87fd3d",
+    "thumb250": "https://zenodo.org/record/25631278/thumb250",
+    "thumbs": {
+      "10": "https://zenodo.org/record/25631278/thumb10",
+      "50": "https://zenodo.org/record/25631278/thumb50",
+      "100": "https://zenodo.org/record/25631278/thumb100",
+      "250": "https://zenodo.org/record/25631278/thumb250",
+      "750": "https://zenodo.org/record/25631278/thumb750",
+      "1200": "https://zenodo.org/record/25631278/thumb1200"
+    },
     "latest_draft": "https://zenodo.org/api/deposit/depositions/25631278",
     "latest_draft_html": "https://zenodo.org/deposit/25631278",
     "publish": "https://zenodo.org/api/deposit/depositions/25631278/actions/publish",
@@ -94,7 +103,28 @@
   },
   "record_id": 25631278,
   "owner": 1539729,
-  "files": [],
+  "files": [
+    {
+      "id": "d8516a21-d046-4a9b-a163-7f7dc6af1881",
+      "filename": "HOWL-SOPH-4-2026.zip",
+      "filesize": 327652,
+      "checksum": "45d2841e498d8843bb8ff2d1705a7772",
+      "links": {
+        "self": "https://zenodo.org/api/deposit/depositions/25631278/files/d8516a21-d046-4a9b-a163-7f7dc6af1881",
+        "download": "https://zenodo.org/api/records/25631278/draft/files/HOWL-SOPH-4-2026.zip/content"
+      }
+    },
+    {
+      "id": "ac0e3d56-d8ac-4c46-9c96-5f5959fbb81c",
+      "filename": "!manuscript.pdf",
+      "filesize": 197009,
+      "checksum": "1fc55e73a32f300371a9a5041afb02fe",
+      "links": {
+        "self": "https://zenodo.org/api/deposit/depositions/25631278/files/ac0e3d56-d8ac-4c46-9c96-5f5959fbb81c",
+        "download": "https://zenodo.org/api/records/25631278/draft/files/!manuscript.pdf/content"
+      }
+    }
+  ],
   "state": "unsubmitted",
   "submitted": false
 }
