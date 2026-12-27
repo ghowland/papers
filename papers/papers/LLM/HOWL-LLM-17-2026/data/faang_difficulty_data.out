@@ -1,0 +1,133 @@
+Validating data...
+Validation passed.
+
+==========================================================================================
+  DIFFICULTY BANDS: Google (2.0B LOC)
+==========================================================================================
+Band              Volume%   Categories                                                  
+----------------------------------------------------------------------------------------
+Easy (≤30)        58.0%     Config / Protobuf / Build, Internal web UIs, Test harnesses / scripts / tooling
+Medium (31-60)    35.5%     CRUD / API services, Business logic / ML pipelines, Infrastructure support: monitoring, RPC, CLI
+Hard (61-90)      4.0%      Infrastructure: Borg, Colossus, Spanner DB layer            
+Extreme (91+)     2.5%      Infrastructure: Spanner TrueTime commit, Infrastructure: networking, kernel patches
+
+==========================================================================================
+  DIFFICULTY BANDS: Meta (1.0B LOC)
+==========================================================================================
+Band              Volume%   Categories                                                  
+----------------------------------------------------------------------------------------
+Easy (≤30)        35.0%     Config / build / generated, Test / scripts / tooling        
+Medium (31-60)    54.0%     Hack product code, Mobile iOS / Android, ML / recommendation +1
+Hard (61-90)      8.0%      Infrastructure: TAO, ZippyDB, Twine, Delos, Infrastructure: Katran, Memcache, kernel patches
+Extreme (91+)     3.0%      Quest VR runtime: tracking, rendering, sensor fusion, Quest VR firmware: display, controllers, hand tracking
+
+==========================================================================================
+  DIFFICULTY BANDS: Amazon (1.5B LOC)
+==========================================================================================
+Band              Volume%   Categories                                                  
+----------------------------------------------------------------------------------------
+Easy (≤30)        40.0%     Config / CloudFormation / CDK, Internal web UIs / dashboards, Test / build / scripts
+Medium (31-60)    54.0%     Java microservices (retail), AWS service frontends / IAM / Lambda orchestration, ML / data pipelines
+Hard (61-90)      5.0%      Firecracker VMM, Infrastructure: S3 engine, DynamoDB core, EC2 placement
+Extreme (91+)     1.0%      Nitro Card firmware                                         
+
+==========================================================================================
+  DIFFICULTY BANDS: Netflix (200.0M LOC)
+==========================================================================================
+Band              Volume%   Categories                                                  
+----------------------------------------------------------------------------------------
+Easy (≤30)        32.0%     Config / build / deployment, Web / mobile UI, Test / scripts
+Medium (31-60)    60.0%     Java microservices, ML / recommendation, Chaos / resilience tooling
+Hard (61-90)      6.0%      Streaming: CDN, adaptive bitrate, encoding                  
+Extreme (91+)     2.0%      Streaming: codec-level optimisation                         
+
+==========================================================================================
+  DIFFICULTY BANDS: Apple (500.0M LOC)
+==========================================================================================
+Band              Volume%   Categories                                                  
+----------------------------------------------------------------------------------------
+Easy (≤30)        22.0%     Config / build / plist, Test / scripts / tooling            
+Medium (31-60)    47.0%     App-level code, ML / Siri / services, XNU kernel: inherited BSD/Mach maintained code +1
+Hard (61-90)      24.0%     Frameworks: UIKit, AppKit, SwiftUI, Compilers: LLVM/Swift bulk, CoreMedia / CoreAudio / Metal
+Extreme (91+)     7.0%      XNU kernel: Apple-specific patches, Compilers: register allocator, instruction scheduling, Secure Enclave / firmware +1
+
+==========================================================================================
+  FRACTAL-CORRECTED HARD CORE BY COMPANY
+==========================================================================================
+Company   Total LOC   Infra%    Hard Core%  Infra LOC   Hard Core LOC Avg Difficulty  
+--------------------------------------------------------------------------------------
+Google    2.0B        2.5%      0.25%       50.0M       5.0M          30.3            
+Meta      1.0B        3.0%      0.3%        30.0M       3.0M          34.9            
+Amazon    1.5B        1.0%      0.1%        15.0M       1.5M          33.2            
+Netflix   200.0M      2.0%      0.2%        4.0M        400K          36.1            
+Apple     500.0M      7.0%      0.7%        35.0M       3.5M          49.0            
+
+==========================================================================================
+  CROSS-COMPANY COMPARISON
+==========================================================================================
+  Infrastructure code (score 90+):
+    Min:  1.0%  (Amazon)
+    Max:  7.0%  (Apple)
+    Avg:  3.1%
+
+  Genuine hard core (fractal-corrected at 10%):
+    Min:  0.1%  (Amazon)
+    Max:  0.7%  (Apple)
+    Avg:  0.31%
+
+  Weighted average difficulty:
+    Min:  30.3  (Google)
+    Max:  49.0  (Apple)
+    Avg:  36.7
+
+==========================================================================================
+  INFRASTRUCTURE CATEGORIES (score 90+)
+==========================================================================================
+Company   Infrastructure Category                   Score Range   % of Codebase Languages           
+----------------------------------------------------------------------------------------------------
+Google    Infrastructure: Spanner TrueTime commit   100-110       0.5%          C++                 
+Google    Infrastructure: networking, kernel patch  85-95         2%            C, C++              
+Meta      Quest VR runtime: tracking, rendering, s  85-100        2%            C++, C              
+Meta      Quest VR firmware: display, controllers,  90-105        1%            C++, C              
+Amazon    Nitro Card firmware                       95-105        1%            C                   
+Netflix   Streaming: codec-level optimisation       85-95         2%            C++, Python         
+Apple     XNU kernel: Apple-specific patches        90-100        2%            C, C++              
+Apple     Compilers: register allocator, instructi  85-95         1%            C++                 
+Apple     Secure Enclave / firmware                 100-115       3%            C, Assembly         
+Apple     Apple heterogeneous scheduler             90-100        1%            C                   
+
+==========================================================================================
+  CODE TYPE SUMMARY (global)
+==========================================================================================
+Code Type                                     Volume%   LLM Useful?         Written By              
+----------------------------------------------------------------------------------------------------
+Config, build, glue                           57.0%     Yes, fully          Anyone with LLM         
+Product services, CRUD, UI                    30.0%     Yes, with review    Software producers      
+Domain logic, ML, frameworks                  8.0%      Partially           Experienced engineers   
+Hard infrastructure support code              4.85%     Marginally          Systems engineers       
+Hard core: algorithms, state machines, invariants0.15%     No                  Programmers             
+
+==========================================================================================
+  CONSISTENCY CHECK: COMPANIES vs GLOBAL MODEL
+==========================================================================================
+  Easy (≤30)            Global:  57.0%  FAANG avg:  37.4%  Delta: -19.6% <-- DIVERGENCE
+  Medium (31-60)        Global:  30.0%  FAANG avg:  50.1%  Delta: +20.1% <-- DIVERGENCE
+  Hard (61-90)          Global:  10.5%  FAANG avg:   9.4%  Delta:  -1.1%
+  Extreme (91+)         Global:   2.5%  FAANG avg:   3.1%  Delta:  +0.6%
+
+==========================================================================================
+  KEY FINDINGS
+==========================================================================================
+  Across 5 FAANG companies (5.2B total LOC):
+  - 13.4M lines (0.258%) are genuine hard core code
+  - That 0.258% is the scheduling, consensus, crash recovery,
+    hardware abstraction, and compiler logic everything else runs on
+
+  - Average FAANG easy code (score <30): 37.4%
+  - Average FAANG infrastructure (score 90+): 3.1%
+  - Apple is the outlier at 7.0% infrastructure
+    because it owns the OS, compiler, GPU driver, and secure enclave
+
+  LLMs can produce the 97%. They cannot produce the 3%.
+  Within that 3%, only 10% is the irreducible core.
+  The rest is support code the LLM could assist with under expert review.

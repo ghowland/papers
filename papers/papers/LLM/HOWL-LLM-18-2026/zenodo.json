@@ -1,0 +1,70 @@
+{
+  "title": "The Enterprise Decomposition Cycle",
+  "upload_type": "publication",
+  "publication_type": "article",
+  "description": "This paper identifies LLM code generation as the second iteration of a recurring cycle in which a new technology accelerates the mechanical part of software production, management eliminates the mid-level engineers who understood the systems as a cost centre, and the resulting codebases ossify within years \u2014 working for what they were built to do, unable to change, constraining every business goal that follows. The first iteration was the enterprise decomposition model of 1995\u20132010, in which architects drew UML diagrams and offshore teams typed the implementation. That model shipped real software that ran real businesses. The codebases it produced are now the legacy systems that banks, insurers, and government agencies cannot modify, cannot replace, and cannot escape \u2014 with nearly half of banking applications still running on Java 8 and 55% of banks citing legacy systems as their primary transformation barrier.\n\nThe LLM iteration repeats the cycle with a faster typist and a structural worsening: the mid-level correction layer \u2014 the developers who caught diagram errors during implementation and pushed back with execution reality \u2014 is not merely eliminated but prevented from forming, because the work that would have trained those engineers is performed by the LLM. Two years of production data confirm the trajectory: 41% of new production code is now AI-generated, unresolved technical debt has grown from hundreds to over 100,000 issues in one year, and 94% of leaders rate AI code quality as high while 82% report production trouble. The paper defines the spec-implementation gap as the theoretical mechanism \u2014 zero gap when the programmer writes the code, managed gap under enterprise decomposition, hidden gap under LLM generation \u2014 and shows that each widening of the gap increases production speed while decreasing the probability that the output matches the goal, producing codebases that ship faster, ossify sooner, and will be harder to recover than their predecessors because no human ever held the knowledge of how they work.",
+  "version": "1.0",
+  "publication_date": "2026-04",
+  "access_right": "open",
+  "license": "CC0-1.0",
+  "keywords": [
+    "HOWL framework",
+    "howland archive",
+    "llm"
+  ],
+  "notes": "HOWL ARCHIVE PAPER - Registry ID: HOWL-LLM-17-2026.\n\nDependencies: HOWL Foundation Only.\n\n",
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/ghowland/papers/tree/main/papers/papers/papers/LLM/HOWL-LLM-17-2026",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Howland, Geoffrey",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0009-7752-341X"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Howland, Geoffrey",
+      "type": "ContactPerson",
+      "affiliation": "Independent Researcher"
+    },
+    {
+      "name": "Claude Opus 4.6",
+      "type": "Researcher",
+      "affiliation": "Anthropic PBC"
+    }
+  ],
+  "communities": [
+    {
+      "identifier": "zenodo"
+    },
+    {
+      "identifier": "howland-archive"
+    }
+  ],
+  "subjects": [
+    {
+      "term": "Computer Science",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh89003285",
+      "scheme": "url"
+    },
+    {
+      "term": "Information Theory",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh85066288",
+      "scheme": "url"
+    },
+    {
+      "term": "Philosophy of Science",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh85101258",
+      "scheme": "url"
+    }
+  ],
+  "language": "eng",
+  "method": "Dependencies: HOWL Foundation Only.\n\n"
+}

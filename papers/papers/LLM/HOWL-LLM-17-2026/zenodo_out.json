@@ -1,0 +1,130 @@
+{
+  "created": "2026-12-27T01:59:31.706498+00:00",
+  "modified": "2026-12-27T01:59:31.773047+00:00",
+  "id": 25673202,
+  "conceptrecid": "25673201",
+  "metadata": {
+    "title": "The Enterprise Decomposition Cycle",
+    "publication_date": "2026-04",
+    "description": "Paternal Operationalism: A Philosophy Born from Necessity\n\nThe Five Pillars and Their Distinction from Established Frameworks\n\nPaternal Operationalism emerged from forty-three years of operational practice under a singular constraint: the immediate responsibility to provide for dependent children. Unlike most philosophical frameworks that begin with abstract principles and derive applications to reality, this philosophy inverts the traditional approach\u2014it starts with concrete necessity and extracts principles from what actually works.\n\nThe foundational axiom is deceptively simple: \"I am a man with children to feed.\" This statement establishes a unique philosophical position between two extremes. Kings, who control everything and have others provide for them, can afford the luxury of detachment from outcomes. Slaves, who control nothing and cannot change their circumstances, must accept powerlessness. A man with children occupies the middle ground\u2014he controls some things but not everything, cannot afford detachment because his children's hunger is physically real, and cannot accept powerlessness because he possesses the capability to provide. This is the position where philosophy must demonstrate practical efficacy rather than theoretical elegance.\n\nPackage Contents:\n* `manuscript.md`: Paper\n* `README.md`: Overview\n\n**Status:** Architectural Blueprint for Independent Implementation",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Howland, Geoffrey",
+        "affiliation": "Independent Researcher",
+        "orcid": "0009-0009-7752-341X"
+      }
+    ],
+    "contributors": [
+      {
+        "name": "Howland, Geoffrey",
+        "affiliation": "Independent Researcher",
+        "type": "ContactPerson"
+      },
+      {
+        "name": "Claude Opus 4.6",
+        "affiliation": "Anthropic PBC",
+        "type": "Researcher"
+      }
+    ],
+    "keywords": [
+      "HOWL framework",
+      "howland archive",
+      "llm"
+    ],
+    "subjects": [
+      {
+        "term": "Computer Science",
+        "identifier": "https://id.loc.gov/authorities/subjects/sh89003285",
+        "scheme": "url"
+      },
+      {
+        "term": "Information Theory",
+        "identifier": "https://id.loc.gov/authorities/subjects/sh85066288",
+        "scheme": "url"
+      },
+      {
+        "term": "Philosophy of Science",
+        "identifier": "https://id.loc.gov/authorities/subjects/sh85101258",
+        "scheme": "url"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/ghowland/papers/tree/main/papers/papers/papers/LLM/HOWL-LLM-17-2026",
+        "relation": "isSupplementedBy",
+        "resource_type": "software",
+        "scheme": "url"
+      }
+    ],
+    "version": "1.0",
+    "language": "eng",
+    "license": "cc-zero",
+    "imprint_publisher": "Zenodo",
+    "communities": [
+      {
+        "identifier": "zenodo"
+      },
+      {
+        "identifier": "howland-archive"
+      }
+    ],
+    "notes": "HOWL ARCHIVE PAPER - Registry ID: HOWL-LLM-17-2026.\n\nDependencies: HOWL Foundation Only.",
+    "method": "Dependencies: HOWL Foundation Only.",
+    "upload_type": "publication",
+    "publication_type": "article",
+    "prereserve_doi": {
+      "doi": "10.5281/zenodo.25673202",
+      "recid": 25673202
+    }
+  },
+  "title": "The Enterprise Decomposition Cycle",
+  "links": {
+    "self": "https://zenodo.org/api/deposit/depositions/25673202",
+    "html": "https://zenodo.org/deposit/25673202",
+    "badge": "https://zenodo.org/badge/doi/.svg",
+    "files": "https://zenodo.org/api/deposit/depositions/25673202/files",
+    "bucket": "https://zenodo.org/api/files/b2f374e7-e5b4-4778-907d-29b019f958ed",
+    "thumb250": "https://zenodo.org/record/25673202/thumb250",
+    "thumbs": {
+      "10": "https://zenodo.org/record/25673202/thumb10",
+      "50": "https://zenodo.org/record/25673202/thumb50",
+      "100": "https://zenodo.org/record/25673202/thumb100",
+      "250": "https://zenodo.org/record/25673202/thumb250",
+      "750": "https://zenodo.org/record/25673202/thumb750",
+      "1200": "https://zenodo.org/record/25673202/thumb1200"
+    },
+    "latest_draft": "https://zenodo.org/api/deposit/depositions/25673202",
+    "latest_draft_html": "https://zenodo.org/deposit/25673202",
+    "publish": "https://zenodo.org/api/deposit/depositions/25673202/actions/publish",
+    "edit": "https://zenodo.org/api/deposit/depositions/25673202/actions/edit",
+    "discard": "https://zenodo.org/api/deposit/depositions/25673202/actions/discard",
+    "newversion": "https://zenodo.org/api/deposit/depositions/25673202/actions/newversion"
+  },
+  "record_id": 25673202,
+  "owner": 1539729,
+  "files": [
+    {
+      "id": "8e023f3d-b5d9-4447-ba62-29a2fd3ab13c",
+      "filename": "!manuscript.pdf",
+      "filesize": 106682,
+      "checksum": "d81223b4ae9897801aeeda7a6a5561ae",
+      "links": {
+        "self": "https://zenodo.org/api/deposit/depositions/25673202/files/8e023f3d-b5d9-4447-ba62-29a2fd3ab13c",
+        "download": "https://zenodo.org/api/records/25673202/draft/files/!manuscript.pdf/content"
+      }
+    },
+    {
+      "id": "3f04acd7-5407-4aa2-8968-0ef7c485213c",
+      "filename": "HOWL-LLM-17-2026.zip",
+      "filesize": 9319440,
+      "checksum": "d902a2d7c65a3cb6b994ca2b5d01b86d",
+      "links": {
+        "self": "https://zenodo.org/api/deposit/depositions/25673202/files/3f04acd7-5407-4aa2-8968-0ef7c485213c",
+        "download": "https://zenodo.org/api/records/25673202/draft/files/HOWL-LLM-17-2026.zip/content"
+      }
+    }
+  ],
+  "state": "unsubmitted",
+  "submitted": false
+}

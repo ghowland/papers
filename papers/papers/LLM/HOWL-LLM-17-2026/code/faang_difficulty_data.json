@@ -1,0 +1,112 @@
+{
+  "companies": [
+    {
+      "id": "google",
+      "name": "Google",
+      "estimated_total_loc": 2000000000,
+      "categories": [
+        {"name": "Config / Protobuf / Build", "score_min": 12, "score_max": 15, "percent_of_codebase": 30, "description": "BUILD files, proto definitions, Bazel configs, generated code", "languages": ["Python", "Starlark"]},
+        {"name": "Internal web UIs", "score_min": 20, "score_max": 25, "percent_of_codebase": 10, "description": "Admin dashboards, internal tools, Angular/TypeScript frontends", "languages": ["TypeScript"]},
+        {"name": "CRUD / API services", "score_min": 30, "score_max": 35, "percent_of_codebase": 20, "description": "Java and Go microservices reading/writing Spanner, Bigtable", "languages": ["Java", "Go"]},
+        {"name": "Business logic / ML pipelines", "score_min": 50, "score_max": 60, "percent_of_codebase": 15, "description": "Search ranking, ad serving, recommendation pipelines", "languages": ["Python", "C++"]},
+        {"name": "Test harnesses / scripts / tooling", "score_min": 15, "score_max": 25, "percent_of_codebase": 18, "description": "Rosie refactoring scripts, Tricorder analysis, test fixtures", "languages": ["Python", "Java"]},
+        {"name": "Infrastructure: Borg, Colossus, Spanner DB layer", "score_min": 75, "score_max": 85, "percent_of_codebase": 4, "description": "Scheduler heuristic, distributed filesystem, SQL engine — compositions of known techniques", "languages": ["C++", "Go"]},
+        {"name": "Infrastructure: Spanner TrueTime commit", "score_min": 100, "score_max": 110, "percent_of_codebase": 0.5, "description": "Clock-bounded commit protocol — genuinely novel, no predecessor", "languages": ["C++"]},
+        {"name": "Infrastructure: networking, kernel patches", "score_min": 85, "score_max": 95, "percent_of_codebase": 2, "description": "Maglev load balancer, BPF extensions, scheduler patches", "languages": ["C", "C++"]},
+        {"name": "Infrastructure support: monitoring, RPC, CLI", "score_min": 25, "score_max": 40, "percent_of_codebase": 0.5, "description": "Borgmaster RPC handlers, borgcfg CLI, metrics export", "languages": ["C++", "Go"]}
+      ]
+    },
+    {
+      "id": "meta",
+      "name": "Meta",
+      "estimated_total_loc": 1000000000,
+      "categories": [
+        {"name": "Config / build / generated", "score_min": 12, "score_max": 15, "percent_of_codebase": 20, "description": "Buck2 build files, Thrift definitions, generated serialisation code", "languages": ["Python", "Starlark"]},
+        {"name": "Hack product code", "score_min": 25, "score_max": 35, "percent_of_codebase": 33, "description": "Facebook.com, Instagram web, internal tools in Hack", "languages": ["Hack"]},
+        {"name": "Mobile iOS / Android", "score_min": 35, "score_max": 45, "percent_of_codebase": 10, "description": "FBiOS in ObjC++/Swift, Android in Java/Kotlin", "languages": ["Objective-C++", "Swift", "Java", "Kotlin"]},
+        {"name": "ML / recommendation", "score_min": 50, "score_max": 60, "percent_of_codebase": 10, "description": "PyTorch training pipelines, ranking models, ad targeting", "languages": ["Python", "C++"]},
+        {"name": "Test / scripts / tooling", "score_min": 15, "score_max": 25, "percent_of_codebase": 15, "description": "Infer static analysis, Pyre type checking, test fixtures, internal CLI", "languages": ["Python", "OCaml"]},
+        {"name": "Infrastructure: TAO, ZippyDB, Twine, Delos", "score_min": 70, "score_max": 85, "percent_of_codebase": 5, "description": "Social graph DB, key-value store, cluster manager — known architectures", "languages": ["C++", "Rust"]},
+        {"name": "Infrastructure: Katran, Memcache, kernel patches", "score_min": 80, "score_max": 95, "percent_of_codebase": 3, "description": "eBPF load balancer, scaled Memcache, kernel modifications", "languages": ["C++", "C"]},
+        {"name": "Quest VR runtime: tracking, rendering, sensor fusion", "score_min": 85, "score_max": 100, "percent_of_codebase": 2, "description": "Inside-out SLAM tracking, foveated rendering, IMU sensor fusion, lens distortion correction, ASW reprojection", "languages": ["C++", "C"]},
+        {"name": "Quest VR firmware: display, controllers, hand tracking", "score_min": 90, "score_max": 105, "percent_of_codebase": 1, "description": "Display driver timing, controller IMU fusion, real-time hand skeleton estimation on embedded SoC", "languages": ["C++", "C"]},
+        {"name": "Quest VR apps / SDK / platform", "score_min": 40, "score_max": 55, "percent_of_codebase": 1, "description": "Horizon OS platform services, developer SDK, social layer, store", "languages": ["C++", "Java", "Kotlin"]}
+      ]
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon",
+      "estimated_total_loc": 1500000000,
+      "categories": [
+        {"name": "Config / CloudFormation / CDK", "score_min": 12, "score_max": 15, "percent_of_codebase": 15, "description": "Infrastructure-as-code templates, service configs, deployment manifests", "languages": ["YAML", "TypeScript"]},
+        {"name": "Java microservices (retail)", "score_min": 30, "score_max": 40, "percent_of_codebase": 35, "description": "Ordering, inventory, payments, shipping services", "languages": ["Java"]},
+        {"name": "Internal web UIs / dashboards", "score_min": 20, "score_max": 25, "percent_of_codebase": 10, "description": "Seller portals, internal ops tools, monitoring dashboards", "languages": ["TypeScript", "JavaScript"]},
+        {"name": "AWS service frontends / IAM / Lambda orchestration", "score_min": 30, "score_max": 55, "percent_of_codebase": 12, "description": "Console UIs, API gateway, IAM policy engine, Lambda placement", "languages": ["TypeScript", "Java", "Go"]},
+        {"name": "ML / data pipelines", "score_min": 50, "score_max": 60, "percent_of_codebase": 7, "description": "Recommendation, fraud detection, Alexa NLU", "languages": ["Python", "Java"]},
+        {"name": "Test / build / scripts", "score_min": 15, "score_max": 25, "percent_of_codebase": 15, "description": "Build tooling, integration tests, deployment scripts", "languages": ["Python", "Java"]},
+        {"name": "Firecracker VMM", "score_min": 60, "score_max": 70, "percent_of_codebase": 1, "description": "Stripped fork of crosvm, minimal virtio device model", "languages": ["Rust"]},
+        {"name": "Infrastructure: S3 engine, DynamoDB core, EC2 placement", "score_min": 70, "score_max": 85, "percent_of_codebase": 4, "description": "Distributed storage, LSM+Paxos KV store, fleet bin packing — known architectures", "languages": ["Java", "C++", "Go"]},
+        {"name": "Nitro Card firmware", "score_min": 95, "score_max": 105, "percent_of_codebase": 1, "description": "Custom ASIC firmware for NIC/EBS offload, no OS, hardware registers", "languages": ["C"]}
+      ]
+    },
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "estimated_total_loc": 200000000,
+      "categories": [
+        {"name": "Config / build / deployment", "score_min": 12, "score_max": 15, "percent_of_codebase": 15, "description": "Spinnaker configs, Gradle build files, infrastructure manifests", "languages": ["YAML", "Groovy"]},
+        {"name": "Java microservices", "score_min": 30, "score_max": 40, "percent_of_codebase": 45, "description": "Content delivery, user profiles, billing, studio ops services", "languages": ["Java"]},
+        {"name": "Web / mobile UI", "score_min": 20, "score_max": 35, "percent_of_codebase": 10, "description": "React frontend, iOS/Android apps", "languages": ["JavaScript", "Swift", "Kotlin"]},
+        {"name": "ML / recommendation", "score_min": 50, "score_max": 60, "percent_of_codebase": 10, "description": "Personalisation algorithms, A/B testing frameworks", "languages": ["Python", "Java"]},
+        {"name": "Chaos / resilience tooling", "score_min": 40, "score_max": 50, "percent_of_codebase": 5, "description": "Chaos Monkey, circuit breakers, traffic shaping", "languages": ["Java"]},
+        {"name": "Test / scripts", "score_min": 15, "score_max": 25, "percent_of_codebase": 7, "description": "Integration test harnesses, automation scripts", "languages": ["Python", "Java"]},
+        {"name": "Streaming: CDN, adaptive bitrate, encoding", "score_min": 70, "score_max": 85, "percent_of_codebase": 6, "description": "Open Connect CDN logic, ABR algorithms, encoding pipeline", "languages": ["C++", "Go"]},
+        {"name": "Streaming: codec-level optimisation", "score_min": 85, "score_max": 95, "percent_of_codebase": 2, "description": "Per-title encoding, perceptual quality tuning, shot-level encode decisions", "languages": ["C++", "Python"]}
+      ]
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "estimated_total_loc": 500000000,
+      "categories": [
+        {"name": "Config / build / plist", "score_min": 12, "score_max": 15, "percent_of_codebase": 10, "description": "Xcode project files, build configs, plists", "languages": ["XML", "Python"]},
+        {"name": "App-level code", "score_min": 35, "score_max": 50, "percent_of_codebase": 30, "description": "First-party apps: Mail, Safari UI, Photos, Music", "languages": ["Swift", "Objective-C"]},
+        {"name": "Frameworks: UIKit, AppKit, SwiftUI", "score_min": 60, "score_max": 80, "percent_of_codebase": 15, "description": "Public API surface that third-party developers build on", "languages": ["Objective-C", "Swift"]},
+        {"name": "ML / Siri / services", "score_min": 50, "score_max": 60, "percent_of_codebase": 10, "description": "On-device ML, Siri NLU, iCloud services", "languages": ["Python", "Swift", "Java"]},
+        {"name": "Test / scripts / tooling", "score_min": 15, "score_max": 25, "percent_of_codebase": 12, "description": "Automation, CI, internal tooling", "languages": ["Python", "Swift"]},
+        {"name": "XNU kernel: inherited BSD/Mach maintained code", "score_min": 40, "score_max": 50, "percent_of_codebase": 3, "description": "Bulk of XNU that Apple maintains but did not author", "languages": ["C"]},
+        {"name": "XNU kernel: Apple-specific patches", "score_min": 90, "score_max": 100, "percent_of_codebase": 2, "description": "Heterogeneous scheduler, sandbox framework, driver model extensions", "languages": ["C", "C++"]},
+        {"name": "Compilers: LLVM/Swift bulk", "score_min": 60, "score_max": 80, "percent_of_codebase": 4, "description": "IR passes, TableGen, test infra, parser, standard optimisations", "languages": ["C++"]},
+        {"name": "Compilers: register allocator, instruction scheduling", "score_min": 85, "score_max": 95, "percent_of_codebase": 1, "description": "Graph colouring, live range splitting — published algorithms, careful implementation", "languages": ["C++"]},
+        {"name": "CoreMedia / CoreAudio / Metal", "score_min": 75, "score_max": 90, "percent_of_codebase": 5, "description": "Low-level media pipeline, GPU driver interface, audio stack", "languages": ["C", "C++"]},
+        {"name": "Secure Enclave / firmware", "score_min": 100, "score_max": 115, "percent_of_codebase": 3, "description": "SEP firmware, boot chain, hardware security — no OS, custom silicon", "languages": ["C", "Assembly"]},
+        {"name": "Apple heterogeneous scheduler", "score_min": 90, "score_max": 100, "percent_of_codebase": 1, "description": "big.LITTLE core balancing under thermal constraints with RT deadlines — novel problem on consumer HW", "languages": ["C"]},
+        {"name": "Infrastructure support: monitoring, RPC, CLI", "score_min": 25, "score_max": 35, "percent_of_codebase": 4, "description": "Internal build tooling, device management, test infrastructure", "languages": ["Swift", "Python"]}
+      ]
+    }
+  ],
+
+  "fractal_correction": {
+    "hard_core_fraction": 0.10,
+    "infra_threshold_score": 90,
+    "description": "Within any module at score 90+, approximately 10% of the code is the genuinely hard algorithmic/invariant core. The remaining 90% is support code (RPC plumbing, serialisation, config, logging, test) at score 20-60."
+  },
+
+  "global_distribution": {
+    "bands": [
+      {"score_min": 0, "score_max": 30, "volume_percent": 57.0, "llm_success_pct": 92},
+      {"score_min": 30, "score_max": 60, "volume_percent": 30.0, "llm_success_pct": 72},
+      {"score_min": 60, "score_max": 90, "volume_percent": 10.5, "llm_success_pct": 30},
+      {"score_min": 90, "score_max": 130, "volume_percent": 2.0, "llm_success_pct": 8},
+      {"score_min": 130, "score_max": 999, "volume_percent": 0.5, "llm_success_pct": 0}
+    ]
+  },
+
+  "code_type_summary": [
+    {"name": "Config, build, glue", "volume_percent": 57.0, "llm_useful": "yes", "who_writes_it": "Anyone with LLM"},
+    {"name": "Product services, CRUD, UI", "volume_percent": 30.0, "llm_useful": "yes_with_review", "who_writes_it": "Software producers"},
+    {"name": "Domain logic, ML, frameworks", "volume_percent": 8.0, "llm_useful": "partial", "who_writes_it": "Experienced engineers"},
+    {"name": "Hard infrastructure support code", "volume_percent": 4.85, "llm_useful": "marginal", "who_writes_it": "Systems engineers"},
+    {"name": "Hard core: algorithms, state machines, invariants", "volume_percent": 0.15, "llm_useful": "no", "who_writes_it": "Programmers"}
+  ]
+}
