@@ -1,4 +1,4 @@
-# The Enterprise Decomposition Cycle
+# Returning to Programming from Plausible Token Generation
 
 **AI Usage Disclosure:** Only the top metadata, figures, MD to PDF conversion formatting, refs and final copyright sections were edited by the author. All paper content was LLM-generated using Anthropic's Claude Opus 4.6.
 
@@ -6,9 +6,15 @@
 
 ## Abstract
 
-This paper identifies LLM code generation as the second iteration of a recurring cycle in which a new technology accelerates the mechanical part of software production, management eliminates the mid-level engineers who understood the systems as a cost centre, and the resulting codebases ossify within years — working for what they were built to do, unable to change, constraining every business goal that follows. The first iteration was the enterprise decomposition model of 1995–2010, in which architects drew UML diagrams and offshore teams typed the implementation. That model shipped real software that ran real businesses. The codebases it produced are now the legacy systems that banks, insurers, and government agencies cannot modify, cannot replace, and cannot escape — with nearly half of banking applications still running on Java 8 and 55% of banks citing legacy systems as their primary transformation barrier.
+LLM-assisted code production reaches a terminal point. The terminal point is not a failure of the tool. It is the structural consequence of using a pattern-recognition engine to produce code that must satisfy constraints the engine cannot hold. This paper identifies the transition — the point at which a project must leave the LLM production cycle and return to direct programming — and describes the process by which the programmer reclaims the codebase.
 
-The LLM iteration repeats the cycle with a faster typist and a structural worsening: the mid-level correction layer — the developers who caught diagram errors during implementation and pushed back with execution reality — is not merely eliminated but prevented from forming, because the work that would have trained those engineers is performed by the LLM. Two years of production data confirm the trajectory: 41% of new production code is now AI-generated, unresolved technical debt has grown from hundreds to over 100,000 issues in one year, and 94% of leaders rate AI code quality as high while 82% report production trouble. The paper defines the spec-implementation gap as the theoretical mechanism — zero gap when the programmer writes the code, managed gap under enterprise decomposition, hidden gap under LLM generation — and shows that each widening of the gap increases production speed while decreasing the probability that the output matches the goal, producing codebases that ship faster, ossify sooner, and will be harder to recover than their predecessors because no human ever held the knowledge of how they work.
+The paper defines the crystal castle as the cognitive structure a programmer builds through the act of writing code: a loaded model of the entire system that permits immediate navigation to any location and immediate knowledge of what a change will do. The crystal castle is not familiarity with the code. It is the ability to make changes at the speed of editing rather than at the speed of rediscovery. The castle is built through construction — through typing code, making decisions, and resolving constraints during writing. It is not built through reading, reviewing, or approving.
+
+LLM-assisted production prevents the crystal castle from forming because the programmer specifies the exterior of each module and the LLM fills the interior. The programmer approves the interior without constructing it. The approval verifies correctness against the goal. It does not load the interior decisions into the programmer's working model. The resulting state — a working system whose interior the programmer does not hold — is tolerable during production and fatal during completion.
+
+The paper shows that the transition from LLM production to direct programming is reached by every project that uses LLMs for code generation, regardless of method quality. The best-case method — sole owner, hand-written data model, directed non-agentic chat, search/replace discipline — still reaches the terminal point. The paper describes the transition signals, the return process, and the continuing role of the LLM after the transition. The theoretical contribution is the constraint fulfilment boundary: the point at which the project's remaining work requires holding interacting constraints that pattern recognition cannot satisfy, and direct programming becomes the only viable method.
+
+Unlimited context does not resolve the terminal point. A companion paper, *True Alignment is Impossible* [@HOWL-LLM-11-2026], proves that the full goal is never a complete input to the generation process, and that the process erodes even the partial goal that was supplied, because the model's own output re-enters as context with equal weighting and displaces the original request as generation proceeds. More context means more code for the model to condition on. More code means more opportunities for the model's output to diverge from the system's specific constraints. The alignment problem scales with context size, not against it.
 
 ---
 
@@ -48,14 +54,14 @@ zenodo_package/
 If you use this work in a pedagogical or research context, please cite:
 
 ```bibtex
-@article{ HOWL-LLM-17-2026,
-  title={ The Enterprise Decomposition Cycle },
+@article{ HOWL-LLM-18-2026,
+  title={ Returning to Programming from Plausible Token Generation },
   author={Howland, Geoffrey},
   journal={Zenodo},
   year={2026},
-  doi = {10.5281/zenodo.25673202},
-  url = {https://zenodo.org/record/25673202},
-  note={Howland Archive: HOWL-LLM-17-2026. Prerequisites: None (foundation paper) }
+  doi = {10.5281/zenodo.25675230},
+  url = {https://zenodo.org/record/25675230},
+  note={Howland Archive: HOWL-LLM-18-2026. Prerequisites: None (foundation paper) }
 }
 ```
 ---

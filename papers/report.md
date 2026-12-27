@@ -1,14 +1,14 @@
 # HOWL Papers Audit Report
 
-**Generated:** 2026-12-27 01:59:45 UTC
+**Generated:** 2026-12-27 03:49:52 UTC
 
 ## Summary
 
-- **Total Papers:** 266
-- **Valid:** 262
+- **Total Papers:** 267
+- **Valid:** 263
 - **Invalid:** 4
 - **Total Errors:** 5
-- **Total Warnings:** 580
+- **Total Warnings:** 582
 
 ## By Subject
 
@@ -21,7 +21,7 @@
 - **GAME:** 5 papers
 - **INFO:** 18 papers
 - **INFRA:** 9 papers
-- **LLM:** 17 papers
+- **LLM:** 18 papers
 - **LYRIC:** 2 papers
 - **MATH:** 21 papers
 - **NET:** 5 papers
@@ -35,7 +35,7 @@
 
 ## By Status
 
-- **Published (has DOI):** 262
+- **Published (has DOI):** 263
 - **Draft (stub .zzz):** 4
 
 ## Validation Issues
@@ -56,7 +56,7 @@
   - ❌ Missing Registry field in frontmatter
 
 
-### Papers with Warnings (251 total)
+### Papers with Warnings (252 total)
 
 **HOWL-BODY-1-2026**
   - ⚠️  Missing ## References section
@@ -102,4 +102,4 @@
   - ⚠️  Missing ## References section
   - ⚠️  Missing ::: {#refs} ::: delimiter
 
-... and 241 more papers with warnings
+... and 242 more papers with warnings
