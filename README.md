@@ -2,37 +2,6 @@
 
 ---
 
-## Infrastructure
-*Infrastructure Engineering.*
-
-| ID | Title | Description |
-| :--- | :--- | :--- |
-| **[How To Read OpsDB Infra Papers](papers/papers/INFRA/README.md)** | **How to Read the OpsDB Infrastructure Series** | This provides order and context for the INFRA series papers for the OpsDB. |
-| **[HOWL-INFRA-1-2026](papers/papers/INFRA/HOWL-INFRA-1-2026/manuscript.md)** | **Infrastructure Taxonomy** | A Taxonomy of Infrastructure Mechanisms, Properties, and Principles. |
-| **[HOWL-INFRA-2-2026](papers/papers/INFRA/HOWL-INFRA-2-2026/manuscript.md)** | **OpsDB Design** | A Centralized Data Substrate for Distributed Operating Systems. |
-| **[HOWL-INFRA-3-2026](papers/papers/INFRA/HOWL-INFRA-3-2026/manuscript.md)** | **An Example OpsDB Schema** | Comprehensive Operational Substrate Schema. |
-| **[HOWL-INFRA-4-2026](papers/papers/INFRA/HOWL-INFRA-4-2026/manuscript.md)** | **OpsDB Runner Design** | The Operational Logic Layer Around the OpsDB. |
-| **[HOWL-INFRA-5-2026](papers/papers/INFRA/HOWL-INFRA-5-2026/manuscript.md)** | **OpsDB API Layer** | Authentication, Versioning, and Change Management Gating. |
-| **[HOWL-INFRA-6-2026](papers/papers/INFRA/HOWL-INFRA-6-2026/manuscript.md)** | **OpsDB Schema Construction** | Hierarchical Declarative Schemas with Bounded Validation. |
-| **[HOWL-INFRA-7-2026](papers/papers/INFRA/HOWL-INFRA-7-2026/manuscript.md)** | **The OpsDB: A Substrate for Coherent Operations** | What It Is, What You Get, How It Changes the Work. |
-| **[HOWL-INFRA-8-2026](papers/papers/INFRA/HOWL-INFRA-8-2026/manuscript.md)** | **The OpsDB Shared Library Suite** | The Operational Logic Framework Around the OpsDB. |
-| **[HOWL-INFRA-9-2026](papers/papers/INFRA/HOWL-INFRA-9-2026/manuscript.md)** | **OpsDB Implementation Path** | A Six-Phase Guide from Specification to Working Substrate. |
-
----
-
-## Networking
-*Networking.*
-
-| ID | Title | Description |
-| :--- | :--- | :--- |
-| **[HOWL-NET-1-2026](papers/papers/NET/HOWL-NET-1-2026/manuscript.md)** | **IPv4-64: A 64-Bit In-Place Upgrade to IPv4 with Modern Security and Performance** | A proposal for extending IPv4 address space while preserving dotted-decimal notation, backward-compatible addressing, and fixed-header simplicity. |
-| **[HOWL-NET-2-2026](papers/papers/NET/HOWL-NET-2-2026/manuscript.md)** | **IPv4-64: Security and Performance Analysis** | A technical comparison of IPv4-64 security mechanisms and forwarding performance against IPv4, IPv6, and prior address extension proposals. |
-| **[HOWL-NET-3-2026](papers/papers/NET/HOWL-NET-3-2026/manuscript.md)** | **IPv4-64 Reference Implementation on P4 Programmable Hardware** | A carrier-deployable forwarding plane specification for IPv4-64 using P4-programmable DPUs, with IPv4 edge conversion for backward-compatible integration. |
-| **[HOWL-NET-4-2026](papers/papers/NET/HOWL-NET-4-2026/manuscript.md)** | **IPv4-64 Corrected Header and Unified Routing Specification** | A 36-byte fixed header that routes native IPv4-64, carries legacy IPv4, and transits IPv6 across one forwarding plane. |
-| **[HOWL-NET-5-2026](papers/papers/NET/HOWL-NET-5-2026/manuscript.md)** | **NQDP: A Query-Based Diagnostic Protocol for IPv4-64** | Replacing ICMP's diagnostic role with a fixed-size, trust-gated, carrier-controlled query service that reveals nothing to attackers and everything to the operators who are entitled to it. |
-
----
-
 ## Information
 *Frameworks for knowledge management and information theory.*
 
@@ -96,6 +65,37 @@
 | **[HOWL-PRLG-3-2026](papers/papers/PRLG/HOWL-PRLG-3-2026/manuscript.md)** | **PLF: A Text Interface Specification for Prologified Systems** | How to Give Any Language a Working Prolog System in Its Own Syntax. |
 | **[HOWL-PRLG-4-2026](papers/papers/PRLG/HOWL-PRLG-4-2026/manuscript.md)** | **Extending Prologified Systems** | Domain-Specific Mounts, Write-Back, Experiment Pipelines, and the Exploration-to-Production Workflow. |
 | **[HOWL-PRLG-5-2026](papers/papers/PRLG/HOWL-PRLG-5-2026/manuscript.md)** | **Prologification of LLM Usage** | Separating Translation From Reasoning in AI-Assisted Computation. |
+
+---
+
+## Networking
+*Networking.*
+
+| ID | Title | Description |
+| :--- | :--- | :--- |
+| **[HOWL-NET-1-2026](papers/papers/NET/HOWL-NET-1-2026/manuscript.md)** | **IPv4-64: A 64-Bit In-Place Upgrade to IPv4 with Modern Security and Performance** | A proposal for extending IPv4 address space while preserving dotted-decimal notation, backward-compatible addressing, and fixed-header simplicity. |
+| **[HOWL-NET-2-2026](papers/papers/NET/HOWL-NET-2-2026/manuscript.md)** | **IPv4-64: Security and Performance Analysis** | A technical comparison of IPv4-64 security mechanisms and forwarding performance against IPv4, IPv6, and prior address extension proposals. |
+| **[HOWL-NET-3-2026](papers/papers/NET/HOWL-NET-3-2026/manuscript.md)** | **IPv4-64 Reference Implementation on P4 Programmable Hardware** | A carrier-deployable forwarding plane specification for IPv4-64 using P4-programmable DPUs, with IPv4 edge conversion for backward-compatible integration. |
+| **[HOWL-NET-4-2026](papers/papers/NET/HOWL-NET-4-2026/manuscript.md)** | **IPv4-64 Corrected Header and Unified Routing Specification** | A 36-byte fixed header that routes native IPv4-64, carries legacy IPv4, and transits IPv6 across one forwarding plane. |
+| **[HOWL-NET-5-2026](papers/papers/NET/HOWL-NET-5-2026/manuscript.md)** | **NQDP: A Query-Based Diagnostic Protocol for IPv4-64** | Replacing ICMP's diagnostic role with a fixed-size, trust-gated, carrier-controlled query service that reveals nothing to attackers and everything to the operators who are entitled to it. |
+
+---
+
+## Infrastructure
+*Infrastructure Engineering.*
+
+| ID | Title | Description |
+| :--- | :--- | :--- |
+| **[How To Read OpsDB Infra Papers](papers/papers/INFRA/README.md)** | **How to Read the OpsDB Infrastructure Series** | This provides order and context for the INFRA series papers for the OpsDB. |
+| **[HOWL-INFRA-1-2026](papers/papers/INFRA/HOWL-INFRA-1-2026/manuscript.md)** | **Infrastructure Taxonomy** | A Taxonomy of Infrastructure Mechanisms, Properties, and Principles. |
+| **[HOWL-INFRA-2-2026](papers/papers/INFRA/HOWL-INFRA-2-2026/manuscript.md)** | **OpsDB Design** | A Centralized Data Substrate for Distributed Operating Systems. |
+| **[HOWL-INFRA-3-2026](papers/papers/INFRA/HOWL-INFRA-3-2026/manuscript.md)** | **An Example OpsDB Schema** | Comprehensive Operational Substrate Schema. |
+| **[HOWL-INFRA-4-2026](papers/papers/INFRA/HOWL-INFRA-4-2026/manuscript.md)** | **OpsDB Runner Design** | The Operational Logic Layer Around the OpsDB. |
+| **[HOWL-INFRA-5-2026](papers/papers/INFRA/HOWL-INFRA-5-2026/manuscript.md)** | **OpsDB API Layer** | Authentication, Versioning, and Change Management Gating. |
+| **[HOWL-INFRA-6-2026](papers/papers/INFRA/HOWL-INFRA-6-2026/manuscript.md)** | **OpsDB Schema Construction** | Hierarchical Declarative Schemas with Bounded Validation. |
+| **[HOWL-INFRA-7-2026](papers/papers/INFRA/HOWL-INFRA-7-2026/manuscript.md)** | **The OpsDB: A Substrate for Coherent Operations** | What It Is, What You Get, How It Changes the Work. |
+| **[HOWL-INFRA-8-2026](papers/papers/INFRA/HOWL-INFRA-8-2026/manuscript.md)** | **The OpsDB Shared Library Suite** | The Operational Logic Framework Around the OpsDB. |
+| **[HOWL-INFRA-9-2026](papers/papers/INFRA/HOWL-INFRA-9-2026/manuscript.md)** | **OpsDB Implementation Path** | A Six-Phase Guide from Specification to Working Substrate. |
 
 ---
 
