@@ -136,39 +136,6 @@
 
 ---
 
-## Philosophy
-*Philosophical foundations.*
-
-| ID | Title | Description |
-| :--- | :--- | :--- |
-| **[HOWL-SOPH-1-2026](papers/papers/SOPH/HOWL-SOPH-1-2026/manuscript.md)** | **Paternal Operationalism** | A Philosophy Born from Necessity. |
-| **[HOWL-SOPH-2-2026](papers/papers/SOPH/HOWL-SOPH-2-2026/manuscript.md)** | **The Quadrium** | Truth and Utility as Independent Measurements: A Sidecar Extension to the Triveritas. |
-| **[HOWL-SOPH-3-2026](papers/papers/SOPH/HOWL-SOPH-3-2026/manuscript.md)** | **Civic and Discivic Technologies** | A Method for Classifying Technologies by What They Do to the Humans Who Use Them. |
-| **[HOWL-SOPH-4-2026](papers/papers/SOPH/HOWL-SOPH-4-2026/manuscript.md)** | **The Residency Locking Concentric Circle Mode** | A Structural Foundation for Sustained Individualist-Feeling Governance. |
-
----
-
-## Neuro
-*Neuroscience and motor coordination research.*
-
-| ID | Title | Description |
-| :--- | :--- | :--- |
-| **[HOWL-NEURO-1-2026](papers/papers/NEURO/HOWL-NEURO-1-2026/manuscript.md)** | **Elimination of Classical Carriers for Sub-Millisecond Motor Coordination** | An Engineering Analysis of Timing Requirements Across Human and Animal Motor Tasks. |
-| **[HOWL-NEURO-2-2026](papers/papers/NEURO/HOWL-NEURO-2-2026/manuscript.md)** | **Fuel and Frame** | Nervous System Resource Allocation as a Contributing Mechanism to SSH Type Formation. |
-| **[HOWL-NEURO-3-2026](papers/papers/NEURO/HOWL-NEURO-3-2026/manuscript.md)** | **Developmental Motor Coordination in RF-Shielded Versus Standard Electromagnetic Environments** | A Controlled Mouse Study Proposal. |
-
----
-
-## Body
-*Physical rehabilitation and nervous system repair.*
-
-| ID | Title | Description |
-| :--- | :--- | :--- |
-| **[HOWL-BODY-1-2026](papers/papers/BODY/HOWL-BODY-1-2026/manuscript.md)** | **Neural Territory** | A Systematic Method for Nervous System Repair Through Proprioceptive Retraining. |
-| **[HOWL-BODY-2-2026](papers/papers/BODY/HOWL-BODY-2-2026/manuscript.md)** | **What is Food?** | A Method for Evaluating Substances by Body Response. |
-
----
-
 ## Discrete Integer Calculus and Exact Rational Arithmetic: VDR:  Value, Denominator, Remainder
 *Finite Exact Computation in Irreducible Triple Form.*
 
@@ -390,6 +357,39 @@
 | **[HOWL-CULT-15-2026](papers/papers/CULT/HOWL-CULT-15-2026/manuscript.md)** | **Showing Your Work in 2026** | A Structural Specification for Reproducible Scientific Computation. |
 | **[HOWL-CULT-16-2026](papers/papers/CULT/HOWL-CULT-16-2026/manuscript.md)** | **It's Hard: Why the Physics Community Will Never Close Its Open Problems** | The Structural Architecture of Institutional Non-Closure. |
 | **[HOWL-CULT-17-2026](papers/papers/CULT/HOWL-CULT-17-2026/manuscript.md)** | **No Path: Cross-Domain Derivation by an Outsider Using Commodity Tools** | A Case Study in Institutional Exclusion of Valid Work. |
+
+---
+
+## Philosophy
+*Philosophical foundations.*
+
+| ID | Title | Description |
+| :--- | :--- | :--- |
+| **[HOWL-SOPH-1-2026](papers/papers/SOPH/HOWL-SOPH-1-2026/manuscript.md)** | **Paternal Operationalism** | A Philosophy Born from Necessity. |
+| **[HOWL-SOPH-2-2026](papers/papers/SOPH/HOWL-SOPH-2-2026/manuscript.md)** | **The Quadrium** | Truth and Utility as Independent Measurements: A Sidecar Extension to the Triveritas. |
+| **[HOWL-SOPH-3-2026](papers/papers/SOPH/HOWL-SOPH-3-2026/manuscript.md)** | **Civic and Discivic Technologies** | A Method for Classifying Technologies by What They Do to the Humans Who Use Them. |
+| **[HOWL-SOPH-4-2026](papers/papers/SOPH/HOWL-SOPH-4-2026/manuscript.md)** | **The Residency Locking Concentric Circle Mode** | A Structural Foundation for Sustained Individualist-Feeling Governance. |
+
+---
+
+## Neuro
+*Neuroscience and motor coordination research.*
+
+| ID | Title | Description |
+| :--- | :--- | :--- |
+| **[HOWL-NEURO-1-2026](papers/papers/NEURO/HOWL-NEURO-1-2026/manuscript.md)** | **Elimination of Classical Carriers for Sub-Millisecond Motor Coordination** | An Engineering Analysis of Timing Requirements Across Human and Animal Motor Tasks. |
+| **[HOWL-NEURO-2-2026](papers/papers/NEURO/HOWL-NEURO-2-2026/manuscript.md)** | **Fuel and Frame** | Nervous System Resource Allocation as a Contributing Mechanism to SSH Type Formation. |
+| **[HOWL-NEURO-3-2026](papers/papers/NEURO/HOWL-NEURO-3-2026/manuscript.md)** | **Developmental Motor Coordination in RF-Shielded Versus Standard Electromagnetic Environments** | A Controlled Mouse Study Proposal. |
+
+---
+
+## Body
+*Physical rehabilitation and nervous system repair.*
+
+| ID | Title | Description |
+| :--- | :--- | :--- |
+| **[HOWL-BODY-1-2026](papers/papers/BODY/HOWL-BODY-1-2026/manuscript.md)** | **Neural Territory** | A Systematic Method for Nervous System Repair Through Proprioceptive Retraining. |
+| **[HOWL-BODY-2-2026](papers/papers/BODY/HOWL-BODY-2-2026/manuscript.md)** | **What is Food?** | A Method for Evaluating Substances by Body Response. |
 
 ---
 
