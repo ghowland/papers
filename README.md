@@ -131,6 +131,8 @@
 | **[HOWL-LLM-14-2026](papers/papers/LLM/HOWL-LLM-14-2026/manuscript.md)** | **The LLM Translator Architecture** | Moving Answers Out of the Model and Into Systems That Cannot Be Wrong. |
 | **[HOWL-LLM-15-2026](papers/papers/LLM/HOWL-LLM-15-2026/manuscript.md)** | **The Human Goal Layer: Completing the Translator Architecture** | Answers Require Intent, Constraints Require Answers, Translation Requires Both. |
 | **[HOWL-LLM-16-2026](papers/papers/LLM/HOWL-LLM-16-2026/manuscript.md)** | **The Plausibility Cliff** | Why LLM Code Generation Fails at the Foundation. |
+| **[HOWL-LLM-17-2026](papers/papers/LLM/HOWL-LLM-17-2026/manuscript.md)** | **The Enterprise Decomposition Cycle** | Why LLM Code Generation Repeats the Architect-to-Typist Failure with a Faster Typist. |
+| **[HOWL-LLM-18-2026](papers/papers/LLM/HOWL-LLM-18-2026/manuscript.md)** | **Returning to Programming from Plausible Token Generation** | Why Software Projects Must Leave the LLM Cycle, When They Must Leave It, and How to Complete the Transition. |
 
 ---
 
