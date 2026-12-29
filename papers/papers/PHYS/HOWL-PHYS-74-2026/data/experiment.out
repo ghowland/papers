@@ -1,0 +1,336 @@
+Running program: PHYS-74 Alpha Confirmation and Koide Connection
+  Primary: verify every element of 1/alpha = 3/sin^4(pi/8) * 48/49 against CODATA. Supporting: test Koide K=2/3, a^2=2, theta=2/9 from D=3.
+  7 experiments
+
+Running codata...
+======================================================================
+  CODATA CONSTANTS VAULT
+  117 constants loaded
+======================================================================
+  a1_schwinger                                       0.5
+  a2_pi2_coeff                                       0.08333333333
+  a2_pi2ln2_coeff                                    -0.5
+  a2_rational                                        1.368055556
+  a2_z3_coeff                                        0.75
+  a3_li4_coeff                                       33.33333333
+  a3_pi2_coeff                                       21.11234568
+  a3_pi2ln2_coeff                                    -33.11111111
+  a3_pi2z3_coeff                                     1.152777778
+  a3_pi4_coeff                                       -0.1106481481
+  a3_rational                                        5.451195988
+  a3_z3_coeff                                        7.722222222
+  a3_z5_coeff                                        -8.958333333
+  a4_shift_ppb                                       -48.076
+  a4_total                                           -1.912245765
+  a4_vs_harvard_ratio                                42.822
+  alpha_inv_codata                                   137.0359992
+  alpha_tree_inv_3_over_sin4                         139.88225
+  bandgap_diamond                                    5470
+  bandgap_gaas                                       1424
+  bandgap_gan                                        3400
+  bandgap_ge                                         660
+  bandgap_inp                                        1344
+  bandgap_si                                         1120
+  bandgap_sic4h                                      3260
+  beta                                               0.7853981634
+  beta_squared                                       0.6168502751
+  ceiling                                            6
+  ceiling_plus_one                                   7
+  correction_48_49                                   0.9795918367
+  cost_su2                                           0.5
+  cost_su3                                           0.8535533906
+  cost_u1                                            0.1464466094
+  e_channel_num                                      0.1591549431
+  ea_si_al                                           67
+  ea_si_as                                           54
+  ea_si_b                                            45
+  ea_si_bi                                           69
+  ea_si_ga                                           72
+  ea_si_in                                           155
+  ea_si_n_deep                                       189
+  ea_si_n_shallow                                    17
+  ea_si_o_thermal                                    70
+  ea_si_p                                            45
+  ea_si_sb                                           43
+  ea_si_se                                           250
+  effmass_si_cb_electron                             1.08
+  effmass_si_vb_heavy_hole                           0.537
+  k81_extracted                                      0.9999937804
+  k81_spread_ppb                                     167
+  k83_extracted                                      0.997130312
+  k83_spread_ppm                                     25
+  koide_two_thirds                                   0.6666666667
+  laporta_c81a_magnitude                             116.6945858
+  laporta_c81b_magnitude                             8.748320324
+  laporta_c81c_magnitude                             0.2360852771
+  laporta_c83a_magnitude                             2.771191986
+  laporta_c83b_magnitude                             0.8078473533
+  laporta_c83c_magnitude                             0.4347026185
+  ln2                                                0.6931471806
+  mass_bottom                                        4180
+  mass_charm                                         1270
+  mass_down                                          4.67
+  mass_electron                                      0.51099895
+  mass_higgs                                         125250
+  mass_muon                                          105.6583755
+  mass_neutron                                       939.5654205
+  mass_pion_0                                        134.9768
+  mass_pion_pm                                       139.57039
+  mass_proton                                        938.2720882
+  mass_ratio_sq_muon_electron                        42753.123
+  mass_strange                                       93.4
+  mass_tau                                           1776.86
+  mass_top                                           172300
+  mass_up                                            2.16
+  mass_w                                             80377
+  mass_z                                             91187.6
+  partition_1                                        1
+  partition_2                                        2
+  partition_3                                        3
+  pi_cubed                                           31.00627668
+  pi_fourth                                          97.40909103
+  pi_num                                             3.141592654
+  pi_squared                                         9.869604401
+  r2_filling                                         0.7853981634
+  r3_filling                                         0.5235987756
+  r4_filling                                         0.3084251375
+  r_budget                                           1
+  rydberg_ev                                         13.60569
+  sensitivity_ratio_muon_electron                    1
+  sin2_pi8_num                                       0.1464466094
+  sin2_tw_tree                                       0.2265444015
+  sin4_pi8                                           0.02144660941
+  sqrt2_num                                          1.414213562
+  sub_c81a_form_pq_num                               5.4
+  sub_c81a_zeta_int                                  2
+  sub_c81a_zeta_type                                 3
+  sub_c81b_form_pq_num                               -0.04
+  sub_c81b_zeta_int                                  -5
+  sub_c81b_zeta_type                                 5
+  sub_c81c_form_pq_num                               0.2608695652
+  sub_c81c_zeta_int                                  2
+  sub_c81c_zeta_type                                 5
+  sub_c83a_form_pq_num                               -0.1666666667
+  sub_c83a_zeta_int                                  -3
+  sub_c83a_zeta_type                                 3
+  sub_c83b_form_pq_num                               1.260869565
+  sub_c83b_zeta_int                                  4
+  sub_c83b_zeta_type                                 3
+  sub_c83c_form_pq_num                               -0.04
+  sub_c83c_zeta_int                                  -2
+  sub_c83c_zeta_type                                 5
+  toroidal_scaling_muon                              2304.006
+  two_pi_num                                         6.283185307
+  two_rydberg_ev                                     27.21138
+  zeta3                                              1.202056903
+  zeta5                                              1.036927755
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-74-2026/code/data_vdr_1/exp/codata/out/results.json
+  Values: 117
+
+Running hop_lp_circumference...
+======================================================================
+  HOP Lp CIRCUMFERENCE — Unit Circle
+======================================================================
+
+  Candidate        Circumference       Target=8     Status
+  --------------------------------------------------------------
+  L1 (rectilinear)     8    MATCH
+  L2 (Euclidean)       6.28318530    MISMATCH
+  L-inf (Chebyshev)    5.65685424    MISMATCH
+  Hexagonal (60°)      6    MISMATCH
+  Triangular (120°)    6    MISMATCH
+
+  Quadrant integral (L1) = 2 (exact)
+  Hex circumference = 6 (exact, known)
+  Tri circumference = 6 (exact, known)
+
+  PASS: 1  FAIL: 4
+======================================================================
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-74-2026/code/data_vdr_1/exp/hop_lp_circumference/out/results.json
+  Values: 12
+
+Running oct_vertex_ceiling...
+======================================================================
+  3D L1 OCTAHEDRON — Vertex/Ceiling Comparison
+======================================================================
+
+  Octahedron properties (D=3):
+    Vertices (2D)     = 6
+    Faces (2^D)       = 8
+    Edges (2D(D-1))   = 12
+    Euler (V-E+F)     = 2
+
+  Comparisons:
+    Vertices == Ceiling (6)                MATCH
+    Faces == L1 circumference (8)          MATCH
+    Edges == 2 × Ceiling (12)              MATCH
+    Euler == 2                             MATCH
+
+  Derived:
+    Vertices + 1 (hierarchy) = 7
+    (V+1)^2                  = 49
+
+  PASS: 4
+======================================================================
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-74-2026/code/data_vdr_1/exp/oct_vertex_ceiling/out/results.json
+  Values: 10
+
+Running alpha_chain_elements...
+======================================================================
+  ALPHA CHAIN — Element Verification (22 tests)
+======================================================================
+
+  A1  beta = pi/4                         PASS
+  A2  beta = 2pi/C_L1                     PASS
+  A3  C_L1 == 8                           PASS
+  B4  sin^2(pi/8) computed                PASS
+  B5  sin^2(pi/8) == cost(U1)             PASS
+  B6  sin^4(pi/8) computed                PASS
+  C7  floor(1/sin^2) == 6                 PASS
+  C8  ceiling == vertex_count             PASS
+  C9  3+2+1 == ceiling                    PASS
+  D10  {3,2,1} unique 3-part               PASS
+  D11  N_max == D                          PASS
+  D12  N_max == V/2                        PASS
+  E13  cost(1) == sin^2(pi/8)              PASS
+  E14  cost(2) == 1/2                      PASS
+  E15  cost(3) == sin^2(3pi/8)             PASS
+  E16  cost sum == 3/2                     PASS
+  F17  tree 1/alpha = 139.882              PASS
+  F18  vertex route == nmax route          PASS
+  F19  K correction ~ 2.03%                PASS
+  G20  C+1 == 7                            PASS
+  G21  C+1 == V+1                          PASS
+  G22  correction == 48/49                 PASS
+
+  PASS: 22
+======================================================================
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-74-2026/code/data_vdr_1/exp/alpha_chain_elements/out/results.json
+  Values: 41
+
+Running alpha_chain_assembly...
+======================================================================
+  ALPHA CHAIN — Assembly (Two Routes)
+======================================================================
+
+  Route 1 (gauge index N_max = 3):
+    Tree 1/alpha     = 139.882250
+    Correction       = 0.97959183
+    Corrected        = 137.027511
+    Miss from CODATA = -0.0061 %
+
+  Route 2 (vertex count V = 6):
+    Tree 1/alpha     = 139.882250
+    Correction       = 0.97959183
+    Corrected        = 137.027511
+    Miss from CODATA = -0.0061 %
+
+  Tree values agree              PASS
+  Corrections agree              PASS
+  Final values agree             PASS
+  Within 0.01% of CODATA         PASS
+
+  PASS: 4
+======================================================================
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-74-2026/code/data_vdr_1/exp/alpha_chain_assembly/out/results.json
+  Values: 20
+
+Running alpha_chain_residual...
+======================================================================
+  ALPHA CHAIN — Residual Analysis
+======================================================================
+
+  Corrected 1/alpha vs CODATA:
+    Residual (CODATA - corrected) = 0.008487
+    Residual %                    = 0.0061 %
+
+  1/49 vs measured K correction:
+    1/49 as %                     = 2.0408 %
+    Measured K %                  = 2.0770 %
+    Gap                           = 0.0361 %
+
+  Precision of 48/49:
+    K_exact fraction              = 0.02034748
+    1/49 fraction                 = 0.02040816
+    Miss (K_exact vs 1/49)        = -0.2973 %
+    48/49 within 1% of exact K?   PASS
+
+  Candidate expressions for residual:
+    A1*(alpha/pi)                 = 0.00116148
+    beta*sin^2(pi/8)              = 0.11501889
+    1/42                          = 0.02380952
+    beta^2/ceiling                = 0.10280837
+    Residual                      = 0.00848799
+
+  Residual status: OPEN (no candidate matches)
+
+  PASS: 1
+======================================================================
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-74-2026/code/data_vdr_1/exp/alpha_chain_residual/out/results.json
+  Values: 19
+
+Running koide_from_octahedron...
+======================================================================
+  KOIDE FROM OCTAHEDRON — K, a^2, theta from D=3
+======================================================================
+
+  Part A: K = 2/3 from CODATA lepton masses
+    K measured        = 0.66666051
+    Miss from 2/3     = -9.23 ppm
+    Within 100 ppm?    PASS
+
+  Part B: a^2 = 2 from CODATA lepton masses
+    a^2 measured      = 1.99998153
+    Miss from 2       = -9.23 ppm
+    Within 100 ppm?    PASS
+
+  Part C: theta extracted from CODATA
+    cos(theta)        = 0.97539944
+    theta extracted   = 0.22227048
+    theta target 2/9  = 0.22222222
+    Miss from 2/9     = 0.0217 %
+    Within 1%?         PASS  *** KEY TEST ***
+
+  Part D: D=3 derivation
+    K = (D-1)/D       = 0.66666666
+    == 2/3?            PASS
+    a^2 = D-1         = 2
+    == 2?              PASS
+    theta = (D-1)/D^2 = 0.22222222
+    == 2/9?            PASS
+    theta = K/D       = 0.22222222
+    == 2/9?            PASS
+
+  Part E: mass ratios from K=2/3, a^2=2, theta=2/9
+    m_mu/m_e predicted = 206.7703
+    m_mu/m_e CODATA    = 206.7682
+    Miss               = 0.0009 %
+    Within 1%?          PASS
+    m_tau/m_e predicted = 3477.4728
+    m_tau/m_e CODATA    = 3477.2282
+    Miss               = 0.0070 %
+    Within 1%?          PASS
+
+  Part F: octahedral connections
+    (V-2)/V = 4/6     = 0.66666666
+    == K = 2/3?        PASS
+    (D-1)/D = 2/3?     PASS
+
+  Part G: semiconductor cross-check
+    K(B,Al,Ga)        = 0.336644
+    Miss from 2/3     = -49.50 %
+    NOT 2/3 (>10%)?    PASS
+
+  PASS: 12
+======================================================================
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-74-2026/code/data_vdr_1/exp/koide_from_octahedron/out/results.json
+  Values: 42
+
+Program complete.

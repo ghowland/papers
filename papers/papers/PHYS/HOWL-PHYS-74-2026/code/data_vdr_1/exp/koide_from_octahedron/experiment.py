@@ -10,13 +10,23 @@ from vdr import VDR
 from lib.experiment import Experiment
 from lib.report import fmt, miss_pct, summary_counts, summary_line
 from vdr.math.transcendental import sqrt_newton, sin_series, cos_series
+from fractions import Fraction
+import math
+
+
+def _frac_isqrt(frac, prec=10**24):
+    """Integer-sqrt based exact-rational square root to ~24 digits."""
+    # sqrt(a/b) = sqrt(a*b*prec^2) / (b*prec)
+    a = frac.numerator
+    b = frac.denominator
+    num_scaled = a * b * prec * prec
+    s = math.isqrt(num_scaled)
+    return Fraction(s, b * prec)
 
 
 class KoideFromOctahedronExperiment(Experiment):
 
     def run(self, ctx):
-        import sys as _sys
-        _sys.set_int_max_str_digits(1000000)
         r = {}
         D = ctx["dimension"]
         pi = ctx["pi_num"]
@@ -26,91 +36,70 @@ class KoideFromOctahedronExperiment(Experiment):
         mmu_raw = ctx["mass_muon_mev"]
         mtau_raw = ctx["mass_tau_mev"]
 
-        # Scale all masses to keV (multiply by 1000) for numerical stability
-        # K is scale-invariant so the result is unaffected
-        scale = VDR(1000000)  # work in eV
-        me = me_raw * scale
-        mmu = mmu_raw * scale
-        mtau = mtau_raw * scale
+        # --- Parts A, B, C: use Python Fraction for speed ---
+        me_f = me_raw.to_fraction()
+        mmu_f = mmu_raw.to_fraction()
+        mtau_f = mtau_raw.to_fraction()
 
-        # Part A: K from CODATA masses
-        sum_m = me + mmu + mtau
-        r["sum_m"] = sum_m
+        sum_m_f = me_f + mmu_f + mtau_f
 
-        # Use Python float sqrt as initial guess, then refine with VDR Newton
-        import math as _math
-        def sqrt_vdr(val, depth=12):
-            """sqrt via Newton with float-seeded initial guess for fast convergence."""
-            fval = float(val.to_fraction())
-            guess = VDR(int(_math.isqrt(int(fval * 10**12))), 1000000)
-            x = guess
-            for _ in range(depth):
-                x = (x + val / x) / VDR(2)
-            return x
+        sqrt_me_f = _frac_isqrt(me_f)
+        sqrt_mmu_f = _frac_isqrt(mmu_f)
+        sqrt_mtau_f = _frac_isqrt(mtau_f)
 
-        sqrt_me = sqrt_vdr(me)
-        sqrt_mmu = sqrt_vdr(mmu)
-        sqrt_mtau = sqrt_vdr(mtau)
+        sum_sqrt_f = sqrt_me_f + sqrt_mmu_f + sqrt_mtau_f
+        sum_sqrt_sq_f = sum_sqrt_f * sum_sqrt_f
 
-        r["sqrt_me"] = sqrt_me
-        r["sqrt_mmu"] = sqrt_mmu
-        r["sqrt_mtau"] = sqrt_mtau
+        K_meas_f = sum_m_f / sum_sqrt_sq_f
 
-        sum_sqrt = sqrt_me + sqrt_mmu + sqrt_mtau
-        r["sum_sqrt"] = sum_sqrt
+        r["sum_m"] = VDR.from_fraction(sum_m_f)
+        r["sqrt_me"] = VDR.from_fraction(sqrt_me_f)
+        r["sqrt_mmu"] = VDR.from_fraction(sqrt_mmu_f)
+        r["sqrt_mtau"] = VDR.from_fraction(sqrt_mtau_f)
+        r["sum_sqrt"] = VDR.from_fraction(sum_sqrt_f)
+        r["sum_sqrt_sq"] = VDR.from_fraction(sum_sqrt_sq_f)
 
-        sum_sqrt_sq = sum_sqrt * sum_sqrt
-        r["sum_sqrt_sq"] = sum_sqrt_sq
-
-        K_meas = sum_m / sum_sqrt_sq
+        K_meas = VDR.from_fraction(K_meas_f)
         r["K_measured"] = K_meas
 
+        # Part A check
         K_target = ctx["koide_target"]
-        K_miss_ppm = (K_meas - K_target) / K_target * VDR(1000000)
-        r["K_miss_ppm"] = K_miss_ppm
-        r["K_within_100ppm"] = "PASS" if abs(K_miss_ppm.to_fraction()) < 100 else "FAIL"
+        K_target_f = K_target.to_fraction()
+        K_miss_ppm_f = (K_meas_f - K_target_f) / K_target_f * 1000000
+        r["K_miss_ppm"] = VDR.from_fraction(Fraction(K_miss_ppm_f).limit_denominator(10**15))
+        r["K_within_100ppm"] = "PASS" if abs(K_miss_ppm_f) < 100 else "FAIL"
 
-        # Part B: a^2 from CODATA masses
-        a_sq_meas = VDR(3) * K_meas
-        r["a_sq_measured"] = a_sq_meas
-
+        # Part B: a^2
+        a_sq_meas_f = 3 * K_meas_f
+        r["a_sq_measured"] = VDR.from_fraction(a_sq_meas_f)
         a_sq_target = ctx["amplitude_target"]
-        a_sq_miss_ppm = (a_sq_meas - a_sq_target) / a_sq_target * VDR(1000000)
-        r["a_sq_miss_ppm"] = a_sq_miss_ppm
-        r["a_sq_within_100ppm"] = "PASS" if abs(a_sq_miss_ppm.to_fraction()) < 100 else "FAIL"
+        a_sq_target_f = a_sq_target.to_fraction()
+        a_sq_miss_ppm_f = (a_sq_meas_f - a_sq_target_f) / a_sq_target_f * 1000000
+        r["a_sq_miss_ppm"] = VDR.from_fraction(Fraction(a_sq_miss_ppm_f).limit_denominator(10**15))
+        r["a_sq_within_100ppm"] = "PASS" if abs(a_sq_miss_ppm_f) < 100 else "FAIL"
 
-        # Part C: extract theta from CODATA masses
-        # y_i = sqrt(m_i / sum_m * 3)
-        # y_0 = (1/sqrt(3)) * (1 + sqrt(2) * cos(theta))
-        # cos(theta) = (y_0 * sqrt(3) - 1) / sqrt(2)
-        sqrt3 = sqrt_newton(VDR(3), depth=6)
-        sqrt2 = sqrt_newton(VDR(2), depth=6)
+        # Part C: extract theta
+        # a = sum_sqrt / 3, y_tau = sqrt_mtau / a, cos_theta = (y_tau - 1) / sqrt2
+        a_scale_f = sum_sqrt_f / 3
+        y_tau_f = sqrt_mtau_f / a_scale_f
+        sqrt2_f = _frac_isqrt(Fraction(2))
+        cos_theta_f = (y_tau_f - 1) / sqrt2_f
 
-        # Extract theta: a = sum_sqrt/3, then cos(theta) = (sqrt_mtau/a - 1)/sqrt2
-        a_scale = sum_sqrt / VDR(3)
-        y_tau = sqrt_mtau / a_scale
-        r["y_tau"] = y_tau
+        r["y_tau"] = VDR.from_fraction(Fraction(y_tau_f).limit_denominator(10**18))
+        r["cos_theta_extracted"] = VDR.from_fraction(Fraction(cos_theta_f).limit_denominator(10**18))
 
-        cos_theta = (y_tau - VDR(1)) / sqrt2
-        r["cos_theta_extracted"] = cos_theta
-
-        # theta = arccos(cos_theta) via series: arccos(x) = pi/2 - arcsin(x)
-        # arcsin(x) = x + x^3/6 + 3x^5/40 + 15x^7/336 + ...
-        # For small cos_theta ~ 0.975, theta ~ 0.22, cos(theta) ~ 0.975
-        # arccos(x) = pi/2 - (x + x^3/6 + 3x^5/40 + 15x^7/336 + 105x^9/3456)
-        x = cos_theta
-        x3 = x * x * x
-        x5 = x3 * x * x
-        x7 = x5 * x * x
-        x9 = x7 * x * x
-        arcsin_x = x + x3 / VDR(6) + VDR(3) * x5 / VDR(40) + VDR(15) * x7 / VDR(336) + VDR(105) * x9 / VDR(3456)
-        theta_extracted = pi / VDR(2) - arcsin_x
-        r["theta_extracted"] = theta_extracted
+        # arccos via math.acos on float (sufficient precision for 1% check)
+        theta_float = math.acos(float(cos_theta_f))
+        theta_extracted_f = Fraction(theta_float).limit_denominator(10**15)
+        r["theta_extracted"] = VDR.from_fraction(theta_extracted_f)
 
         theta_target = ctx["theta_target"]  # 2/9
-        theta_miss_pct = (theta_extracted - theta_target) / theta_target * VDR(100)
-        r["theta_miss_pct"] = theta_miss_pct
-        r["theta_within_1pct"] = "PASS" if abs(theta_miss_pct.to_fraction()) < 1.0 else "FAIL"
+        theta_target_f = theta_target.to_fraction()
+        theta_miss_pct_f = (theta_extracted_f - theta_target_f) / theta_target_f * 100
+        r["theta_miss_pct"] = VDR.from_fraction(Fraction(theta_miss_pct_f).limit_denominator(10**15))
+        r["theta_within_1pct"] = "PASS" if abs(float(theta_miss_pct_f)) < 1.0 else "FAIL"
+
+        # --- Parts D-G: pure VDR (small integers, no explosion) ---
 
         # Part D: D=3 derivation of parameters
         K_from_D = (D - VDR(1)) / D
@@ -130,9 +119,7 @@ class KoideFromOctahedronExperiment(Experiment):
         r["theta_KD_eq_2_9"] = "PASS" if theta_from_K_D == theta_target else "FAIL"
 
         # Part E: reconstruct mass ratios
-        # m_i = (1 + sqrt(2) * cos(theta + 2*pi*i/3))^2
-        # Assignment: i=0 gives largest mass (tau), i=1 gives muon, i=2 gives electron
-        # because cos(theta) is largest at i=0 for small theta
+        sqrt2 = sqrt_newton(VDR(2), depth=6)
         two_pi_3 = VDR(2) * pi / VDR(3)
         four_pi_3 = VDR(4) * pi / VDR(3)
 
@@ -156,8 +143,9 @@ class KoideFromOctahedronExperiment(Experiment):
         ratio_mu_e_predicted = m_mu_unnorm / m_e_unnorm
         ratio_tau_e_predicted = m_tau_unnorm / m_e_unnorm
 
-        ratio_mu_e_codata = mmu / me
-        ratio_tau_e_codata = mtau / me
+        # Use raw masses for CODATA ratios (scale cancels)
+        ratio_mu_e_codata = mmu_raw / me_raw
+        ratio_tau_e_codata = mtau_raw / me_raw
 
         r["ratio_mu_e_predicted"] = ratio_mu_e_predicted
         r["ratio_mu_e_codata"] = ratio_mu_e_codata
