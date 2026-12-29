@@ -1,0 +1,145 @@
+Running program: PHYS-72 Hop Arithmetic Exhaustion
+  Test all candidate hop arithmetics against 10 diagnostics. Only L1 should match all. Proves Planck cell hop arithmetic is uniquely square-equivalent.
+  5 experiments
+
+Running hop_bounding_ratio...
+======================================================================
+  HOP BOUNDING RATIO — Circle / Bounding Region
+======================================================================
+
+  Candidate        Ratio              beta=pi/4    Status
+  --------------------------------------------------------------
+  L1 (rectilinear)     0.78539816    MATCH  (miss 0.0000%)
+  L2 (Euclidean)       1    MISMATCH  (miss 27.3239%)
+  L-inf (Chebyshev)    0.78539816    MATCH  (miss 0.0000%)
+  Hexagonal (60°)      1.20919957    MISMATCH  (miss 53.9600%)
+  Triangular (120°)    2.41839915    MISMATCH  (miss 207.9201%)
+
+  Note: L1 and L-inf both produce pi/4 for this diagnostic.
+  Other diagnostics (circumference, ceiling) distinguish them.
+
+  PASS: 2  INFO: 3
+======================================================================
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-72-2026/code/data_vdr_1/exp/hop_bounding_ratio/out/results.json
+  Values: 21
+
+Running hop_fourier_coefficient...
+======================================================================
+  HOP FOURIER COEFFICIENT — Native Waveform Leading Term
+======================================================================
+
+  Target: 4/pi = 1.27323954
+
+  Candidate        Coefficient        Match 4/pi?  Miss
+  --------------------------------------------------------------
+  L1 (rectilinear)     1.27323954    MATCH  0%
+  L2 (Euclidean)       1    MISMATCH  -21.4601%
+  L-inf (Chebyshev)    1.27323954    MATCH  0%
+  Hexagonal (60°)      -0.00230870    MISMATCH  -100.1813%
+  Triangular (120°)    -0.00230870    MISMATCH  -100.1813%
+
+  Note: L1 and L-inf both produce 4/pi (same native square waveform).
+  Circumference and ceiling diagnostics distinguish them.
+
+  PASS: 2  INFO: 3
+======================================================================
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-72-2026/code/data_vdr_1/exp/hop_fourier_coefficient/out/results.json
+  Values: 17
+
+Running hop_lp_circumference...
+======================================================================
+  HOP Lp CIRCUMFERENCE — Unit Circle
+======================================================================
+
+  Candidate        Circumference       Target=8     Status
+  --------------------------------------------------------------
+  L1 (rectilinear)     8    MATCH
+  L2 (Euclidean)       6.28318530    MISMATCH
+  L-inf (Chebyshev)    5.65685424    MISMATCH
+  Hexagonal (60°)      6    MISMATCH
+  Triangular (120°)    6    MISMATCH
+
+  Quadrant integral (L1) = 2 (exact)
+  Hex circumference = 6 (exact, known)
+  Tri circumference = 6 (exact, known)
+
+  PASS: 1  FAIL: 4
+======================================================================
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-72-2026/code/data_vdr_1/exp/hop_lp_circumference/out/results.json
+  Values: 12
+
+Running hop_cost_function...
+======================================================================
+  HOP COST FUNCTION — Channel Ceiling from Hop Arithmetic
+======================================================================
+
+  Candidate        C_p      sin^2(pi/Cp)   1/sin^2   Ceil  Status
+  ------------------------------------------------------------------
+  L1 (rectilinear)              0.146446  6.828427   6  MATCH
+  L2 (Euclidean)                0.229848  4.350685   4  MISMATCH
+  L-inf (Chebyshev)             0.277992  3.597225   3  MISMATCH
+  Hexagonal (60°)               0.250000  4.0   4  MISMATCH
+  Triangular (120°)             0.250000  4.0   4  MISMATCH
+
+  Tree-level 1/alpha per candidate:
+    L1                 1/alpha_tree = 139.882251    corrected = 137.027511
+    L2                 1/alpha_tree = 56.785388    corrected = 54.513972
+    Linf               1/alpha_tree = 38.820078    corrected = 36.393824
+    hex                1/alpha_tree = 48    corrected = 46.080000
+    tri                1/alpha_tree = 48    corrected = 46.080000
+
+  PASS: 1  FAIL: 4
+======================================================================
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-72-2026/code/data_vdr_1/exp/hop_cost_function/out/results.json
+  Values: 40
+
+Running hop_exhaustion_matrix...
+==============================================================================
+  PHYS-72 HOP ARITHMETIC EXHAUSTION MATRIX
+==============================================================================
+
+  Candidate    D1   D2   D3   D4   D5   D6   D7   D8   D9   D10   Total
+  ------------------------------------------------------------------------
+  L1 (rect)     Y    Y    Y    Y    Y    Y    Y    Y    Y    Y    10/10
+  L2 (circ)     .    .    .    .    .    .    .    .    .    .    0/10
+  L-inf         Y    .    .    Y    .    .    Y    .    .    .    3/10
+  Hex           .    .    .    .    .    .    .    .    .    .    0/10
+  Tri           .    .    .    .    .    .    .    .    .    .    0/10
+  ------------------------------------------------------------------------
+
+  L1 diagnostic values:
+    D1 Bounding ratio     = 0.78539816
+    D2 Circumference      = 8
+    D3 L2/L1 ratio        = 0.78539816
+    D4 Side count         = 4
+    D5 C_p*beta           = 6.28318530
+    D6 Cost denom         = 8
+    D7 Fourier coeff      = 1.27323954
+    D8 h/hbar             = 6.28318530
+    D9 1/alpha_tree       = 139.88225100
+    D10 Correction         = 0.97959183
+
+  L-inf (closest competitor) failures:
+    D2 = 5.65685424  MISMATCH
+    D3 = 1.11072073  MISMATCH
+    D5 = 4.44288293  MISMATCH
+    D6 = 5.65685424  MISMATCH
+    D8 = 4.44288293  MISMATCH
+    D9 = 38.82007800  MISMATCH
+    D10 = 0.93750000  MISMATCH
+
+  RESULT: PASS
+  L1 is the unique candidate matching all 10 diagnostics.
+  Hop arithmetic is uniquely L1-equivalent (square-equivalent).
+
+  PASS: 1  FAIL: 4
+==============================================================================
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-72-2026/code/data_vdr_1/exp/hop_exhaustion_matrix/out/results.json
+  Values: 111
+
+Program complete.

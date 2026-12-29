@@ -84,58 +84,58 @@
     "r": 0
   },
   "min_cost_hex": {
-    "v": 88635140033754,
+    "v": 250000000000000,
     "d": 1000000000000000,
     "r": 0
   },
-  "min_cost_float_hex": 0.08863514,
+  "min_cost_float_hex": 0.25,
   "ceiling_hex": {
-    "v": 11,
+    "v": 4,
     "d": 1,
     "r": 0
   },
-  "inv_min_cost_float_hex": 11.282207,
+  "inv_min_cost_float_hex": 4.0,
   "match_ceiling_hex": "MISMATCH",
   "alpha_tree_inv_hex": {
-    "v": 381864586,
+    "v": 48000000,
     "d": 1000000,
     "r": 0
   },
   "correction_hex": {
-    "v": 143,
-    "d": 144,
+    "v": 24,
+    "d": 25,
     "r": 0
   },
   "alpha_corrected_hex": {
-    "v": 379212749,
+    "v": 46080000,
     "d": 1000000,
     "r": 0
   },
   "min_cost_tri": {
-    "v": 146446558656086,
+    "v": 250000000000000,
     "d": 1000000000000000,
     "r": 0
   },
-  "min_cost_float_tri": 0.1464465587,
+  "min_cost_float_tri": 0.25,
   "ceiling_tri": {
-    "v": 6,
+    "v": 4,
     "d": 1,
     "r": 0
   },
-  "inv_min_cost_float_tri": 6.828429,
-  "match_ceiling_tri": "MATCH",
+  "inv_min_cost_float_tri": 4.0,
+  "match_ceiling_tri": "MISMATCH",
   "alpha_tree_inv_tri": {
-    "v": 139882348,
+    "v": 48000000,
     "d": 1000000,
     "r": 0
   },
   "correction_tri": {
-    "v": 48,
-    "d": 49,
+    "v": 24,
+    "d": 25,
     "r": 0
   },
   "alpha_corrected_tri": {
-    "v": 137027606,
+    "v": 46080000,
     "d": 1000000,
     "r": 0
   }

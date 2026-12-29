@@ -1,7 +1,6 @@
 {
   "data": {
-    "target_circumference": {"v": 8, "d": 1, "r": 0},
-    "num_quadrature_steps": {"v": 1000, "d": 1, "r": 0}
+    "target_circumference": {"v": 8, "d": 1, "r": 0}
   },
   "import": {
     "pi_num": {"exp": "codata", "type": "out", "name": "pi_num"}
