@@ -70,13 +70,25 @@ VDR exists because the substrate itself uses exact arithmetic. Cells hold intege
 
 The PCTRM papers were not written by inventing mathematics and then searching for physical matches. They were written in the opposite direction.
 
-Each paper began as a Python experiment. The experiment took known Standard Model values — measured coupling constants, measured mass ratios, measured cosmological parameters — and asked whether exact integer relationships existed among them. The Python code used arbitrary-precision arithmetic (the equivalent of VDR) to test candidate relationships to hundreds of decimal places.
+Each paper began as a Python experiment run in the data_vdr_1 experiment system — a CLI runner where every computation uses VDR exact rational arithmetic from input to output. No floating-point number appears anywhere in the computation pipeline. The experiment took known Standard Model values — measured coupling constants, measured mass ratios, measured cosmological parameters — entered as exact rational VDR triples at their full published decimal precision, and asked whether exact integer relationships existed among them.
+
+The experiment system enforces a discipline that prevents the kind of errors that plague numerical physics. Every measured constant is entered once, as a VDR triple (value, denominator, remainder), at the full decimal expansion published by the measurement collaboration. That entry step is the one-time boundary between the measured world and the exact-arithmetic world. After entry, all subsequent arithmetic is exact. There is no accumulation of rounding error. There is no loss of precision through intermediate steps. There is no ambiguity about whether a near-miss is a rounding artifact or a genuine discrepancy.
 
 When a relationship held to full precision, it was recorded. When it did not, it was discarded. The papers report only the relationships that survived exact-integer testing against the Standard Model's own measured values.
+
+This method — using no new mathematics, only the Standard Model's own measured values re-expressed in exact integer language — is the reason the framework succeeded where others have not. The constraint of working exclusively with published data and exact arithmetic eliminates two failure modes that have consumed decades of theoretical effort elsewhere:
+
+**No curve fitting.** The framework has zero free parameters. There are no knobs to adjust until a prediction matches a measurement. Either the exact arithmetic produces the measured value within stated uncertainty, or it does not. A relationship that requires a free parameter to match data is rejected.
+
+**No invented structures.** The framework does not postulate extra dimensions, supersymmetric partners, new particles, new fields, or new symmetries. Every structure in the framework is either a substrate primitive (cell, tick, adjacency, remainder, channel) or a consequence of exact arithmetic on those primitives. If the Standard Model's own numbers do not contain the integer relationship, it does not exist in the framework.
+
+The experiments form a directed acyclic graph of their own. Each experiment imports its inputs either from published data (entered as VDR triples in JSON files with documented provenance) or from the outputs of previous experiments. The import chain is explicit: every value in every computation can be traced back to either a substrate primitive or a published measurement. The system does not permit a value to appear without provenance.
 
 This is why the framework's predictions match observation so closely. The derivation chains were discovered by working backward from measurement to integer structure, then verified by working forward from the five primitives through exact arithmetic to reproduce the measurement. Both directions must agree. When they do not, the candidate relationship is rejected.
 
 The mathematics in this book is not invented. It is the Standard Model's own mathematics, re-expressed in the substrate's exact integer language. Every equation traces to a Python experiment that confirmed the relationship against published experimental data before the equation was written down.
+
+The cross-domain success of the framework — producing correct results in gauge theory, QED, electroweak physics, cosmology, general relativity, and condensed matter simultaneously — follows directly from this method. The same VDR experiment system, the same CODATA and PDG input values, and the same exact arithmetic are applied uniformly across all domains. A relationship discovered in the gauge structure (ceiling = 6) is tested in cosmology (Ω_DM = β/D) using the same arithmetic and the same published data. If the relationship holds across domains, it is recorded. If it holds in one domain but fails in another, it is rejected. The framework cannot contain a domain-specific patch, because the arithmetic system does not permit domain-specific adjustments.
 
 ### 0.7 — Data Provenance and Experimental Verification
 
