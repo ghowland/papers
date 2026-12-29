@@ -290,7 +290,7 @@
 | **[HOWL-PHYS-72-2026](papers/papers/PHYS/HOWL-PHYS-72-2026/manuscript.md)** | **Square-Equivalent Hop Arithmetic of the Planck Cell** | Exhaustive Proof that L1 is the Unique Metric Signature of the PCTRM Substrate. |
 | **[HOWL-PHYS-73-2026](papers/papers/PHYS/HOWL-PHYS-73-2026/manuscript.md)** | **The 3D L1 Octahedron** | Structural Numbers of the PCTRM Framework from the Geometry of the Cross-Polytope. |
 | **[HOWL-PHYS-74-2026](papers/papers/PHYS/HOWL-PHYS-74-2026/manuscript.md)** | **The Alpha-Koide Chain from D = 3** | End-to-End Verification of 1/α = 137.028 and Lepton Mass Ratios from the PCTRM Channel Ceiling. |
-| **[HOWL-PHYS-75-2026](papers/papers/PHYS/HOWL-PHYS-75-2026/manuscript.md)** | ** Octahedron** | Cross-Polytope. |
+| **[HOWL-PHYS-75-2026](papers/papers/PHYS/HOWL-PHYS-75-2026/manuscript.md)** | **The Planck Cell-Tick Remainder Model: December 2026 Status** | Zero-Input Specification, the Alpha-Koide Chain, and Complete Test Programme. |
 
 ---
 
