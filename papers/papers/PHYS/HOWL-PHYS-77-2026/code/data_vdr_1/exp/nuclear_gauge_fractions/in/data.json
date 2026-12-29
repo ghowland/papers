@@ -1,0 +1,19 @@
+{
+  "data": {
+    "proton_mag_moment_nm": {"v": 27928473446, "d": 10000000000, "r": 0},
+    "proton_dirac_moment_nm": {"v": 1, "d": 1, "r": 0},
+    "neutron_mag_moment_nm": {"v": -19130427, "d": 10000000, "r": 0},
+    "cs133_nuclear_moment_nm": {"v": 2582025, "d": 1000000, "r": 0},
+    "cs133_nuclear_spin_twice": {"v": 7, "d": 1, "r": 0},
+    "quark_spin_fraction_proton": {"v": 33, "d": 100, "r": 0},
+    "proton_anomalous_fraction": {"v": 64, "d": 100, "r": 0},
+    "th229_isomer_ev": {"v": 8355, "d": 1000, "r": 0},
+    "th229_coulomb_fraction": {"v": 1, "d": 10, "r": 0},
+    "th229_strong_fraction": {"v": 9, "d": 10, "r": 0}
+  },
+  "import": {
+    "b1_u1": {"exp": "gauge_decomposition", "type": "out", "name": "b1_u1"},
+    "b2_su2": {"exp": "gauge_decomposition", "type": "out", "name": "b2_su2"},
+    "b3_su3": {"exp": "gauge_decomposition", "type": "out", "name": "b3_su3"}
+  }
+}

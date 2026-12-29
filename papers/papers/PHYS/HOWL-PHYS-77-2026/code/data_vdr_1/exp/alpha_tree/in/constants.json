@@ -1,0 +1,10 @@
+{
+  "data": {},
+  "import": {
+    "pi_num": {"exp": "codata", "type": "out", "name": "pi_num"},
+    "alpha_inv_codata": {"exp": "codata", "type": "out", "name": "alpha_inv_codata"},
+    "alpha_tree_inv_stored": {"exp": "codata", "type": "out", "name": "alpha_tree_inv_3_over_sin4"},
+    "sin4_pi8": {"exp": "codata", "type": "out", "name": "sin4_pi8"},
+    "sin2_pi8_num": {"exp": "codata", "type": "out", "name": "sin2_pi8_num"}
+  }
+}

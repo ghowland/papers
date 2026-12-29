@@ -1,0 +1,17 @@
+{
+  "name": "Host Doping Suite",
+  "description": "Per-host toroidal moduli and master table for PHYS-70",
+  "experiments": [
+    "codata",
+    "ge_doping",
+    "gaas_doping",
+    "gan_doping",
+    "sic_doping",
+    "diamond_doping",
+    "inp_doping",
+    "depth_threshold",
+    "k_host_correlation",
+    "host_summary",
+    "novel_dopants"
+  ]
+}

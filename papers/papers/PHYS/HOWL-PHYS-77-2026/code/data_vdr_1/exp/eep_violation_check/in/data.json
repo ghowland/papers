@@ -1,0 +1,21 @@
+{
+  "data": {
+    "eep_h_vs_cs_gpa": {"v": 2, "d": 10000, "r": 0},
+    "eep_cs_vs_rb": {"v": 1, "d": 1000000, "r": 0},
+    "eep_sr_vs_cs": {"v": 1, "d": 1000000, "r": 0},
+    "eep_al_vs_hg": {"v": 1, "d": 100000, "r": 0},
+    "eep_yb_vs_sr": {"v": 5, "d": 10000000, "r": 0},
+    "gpa_delta_phi_c2": {"v": 43, "d": 100000000000, "r": 0},
+    "skytree_delta_phi_c2": {"v": 5, "d": 100000000000000, "r": 0},
+    "g_earth_ms2": {"v": 981, "d": 100, "r": 0},
+    "c_ms": {"v": 299792458, "d": 1, "r": 0}
+  },
+  "import": {
+    "delta_beta_h_1s2s": {"exp": "gauge_decomposition", "type": "out", "name": "delta_beta_h_1s2s"},
+    "delta_beta_sr": {"exp": "gauge_decomposition", "type": "out", "name": "delta_beta_sr"},
+    "delta_beta_yb": {"exp": "gauge_decomposition", "type": "out", "name": "delta_beta_yb"},
+    "delta_beta_al": {"exp": "gauge_decomposition", "type": "out", "name": "delta_beta_al"},
+    "delta_beta_cs": {"exp": "nuclear_gauge_fractions", "type": "out", "name": "delta_beta_cs"},
+    "delta_beta_th229": {"exp": "nuclear_gauge_fractions", "type": "out", "name": "delta_beta_th229"}
+  }
+}

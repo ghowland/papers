@@ -1,0 +1,15 @@
+{
+  "name": "PHYS-72 3D Octahedral Extension",
+  "description": "Test 3D L1 octahedral predictions against CODATA, QED, and cosmological observables.",
+  "experiments": [
+    "codata",
+    "hop_lp_circumference",
+    "oct_vertex_ceiling",
+    "oct_cross_sections",
+    "oct_solid_angle",
+    "oct_proton_string",
+    "oct_cosmic_partition",
+    "oct_alpha_3d",
+    "oct_cancellation_21"
+  ]
+}

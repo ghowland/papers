@@ -1,0 +1,12 @@
+{
+  "data": {
+    "skytree_delta_phi_c2": {"v": 5, "d": 100000000000000, "r": 0},
+    "gpa_delta_phi_c2": {"v": 43, "d": 100000000000, "r": 0}
+  },
+  "import": {
+    "delta_beta_sr": {"exp": "gauge_decomposition", "type": "out", "name": "delta_beta_sr"},
+    "delta_beta_cs": {"exp": "nuclear_gauge_fractions", "type": "out", "name": "delta_beta_cs"},
+    "delta_beta_th229": {"exp": "nuclear_gauge_fractions", "type": "out", "name": "delta_beta_th229"},
+    "kappa_max": {"exp": "eep_violation_check", "type": "out", "name": "kappa_max"}
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "PHYS-72 Hop Arithmetic Exhaustion",
+  "description": "Test all candidate hop arithmetics against 10 diagnostics. Only L1 should match all. Proves Planck cell hop arithmetic is uniquely square-equivalent.",
+  "experiments": [
+    "hop_bounding_ratio",
+    "hop_fourier_coefficient",
+    "hop_lp_circumference",
+    "hop_cost_function",
+    "hop_exhaustion_matrix"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "kappa_alpha_em": {
+    "v": 100000000,
+    "d": 13703599917,
+    "r": 0
+  },
+  "survives_alpha_em": "FAIL",
+  "kappa_alpha_em_sq": {
+    "v": 10000000000000000,
+    "d": 187788650685202406889,
+    "r": 0
+  },
+  "survives_alpha_em_sq": "FAIL",
+  "kappa_alpha_em_cu": {
+    "v": 1000000000000000000000000,
+    "d": 2573380537943281696172300628213,
+    "r": 0
+  },
+  "survives_alpha_em_cu": "PASS",
+  "kappa_sin2_pi8": {
+    "v": 14644660940672624,
+    "d": 100000000000000000,
+    "r": 0
+  },
+  "survives_sin2_pi8": "FAIL",
+  "kappa_alpha_sin2": {
+    "v": 915291308792039,
+    "d": 856474994812500000,
+    "r": 0
+  },
+  "survives_alpha_sin2": "FAIL",
+  "kappa_alpha_sq_sin2": {
+    "v": 7322330470336312,
+    "d": 938943253426012034445,
+    "r": 0
+  },
+  "survives_alpha_sq_sin2": "FAIL",
+  "kappa_1_over_ceiling": {
+    "v": 1,
+    "d": 6,
+    "r": 0
+  },
+  "survives_1_over_ceiling": "FAIL",
+  "kappa_1_over_49": {
+    "v": 1,
+    "d": 49,
+    "r": 0
+  },
+  "survives_1_over_49": "FAIL",
+  "kappa_alpha_over_pi": {
+    "v": 5000000000000000000000000000,
+    "d": 2152556441349045018730380860391,
+    "r": 0
+  },
+  "survives_alpha_over_pi": "FAIL",
+  "kappa_beta_sq_over_C": {
+    "v": 61685027506808489857291095117289,
+    "d": 600000000000000000000000000000000,
+    "r": 0
+  },
+  "survives_beta_sq_over_C": "FAIL",
+  "kappa_sin4_pi8": {
+    "v": 2144660940672624,
+    "d": 100000000000000000,
+    "r": 0
+  },
+  "survives_sin4_pi8": "FAIL",
+  "kappa_alpha_beta": {
+    "v": 1121997376282069,
+    "d": 195765713100000000,
+    "r": 0
+  },
+  "survives_alpha_beta": "FAIL",
+  "kappa_alpha_sq_beta": {
+    "v": 160285339468867,
+    "d": 3832421442555151161,
+    "r": 0
+  },
+  "survives_alpha_sq_beta": "FAIL",
+  "kappa_alpha_sq_over_pi": {
+    "v": 500000000000000000000000000000000000,
+    "d": 29497772271008588686702910603832496187547,
+    "r": 0
+  },
+  "survives_alpha_sq_over_pi": "FAIL",
+  "num_surviving": {
+    "v": 1,
+    "d": 1,
+    "r": 0
+  },
+  "has_survivors": "PASS",
+  "surviving_kappas": {
+    "v": 1,
+    "d": 1,
+    "r": 0
+  },
+  "eps_skytree_alpha_em_cu": {
+    "v": 331676758751000000000,
+    "d": 11978431670067023050940989655962648155333,
+    "r": 0
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "data": {
+    "li4_half": {"v": 51747906167389938, "d": 100000000000000000, "r": 0},
+    "a3_pi2ln2sq_coeff": {"v": -25, "d": 18, "r": 0},
+    "a3_ln4_2_coeff": {"v": 25, "d": 18, "r": 0}
+  },
+  "import": {
+    "pi_squared": {"exp": "codata", "type": "out", "name": "pi_squared"},
+    "pi_fourth": {"exp": "codata", "type": "out", "name": "pi_fourth"},
+    "zeta3": {"exp": "codata", "type": "out", "name": "zeta3"},
+    "zeta5": {"exp": "codata", "type": "out", "name": "zeta5"},
+    "ln2": {"exp": "codata", "type": "out", "name": "ln2"},
+    "a3_rational": {"exp": "codata", "type": "out", "name": "a3_rational"},
+    "a3_pi2_coeff": {"exp": "codata", "type": "out", "name": "a3_pi2_coeff"},
+    "a3_pi2ln2_coeff": {"exp": "codata", "type": "out", "name": "a3_pi2ln2_coeff"},
+    "a3_pi4_coeff": {"exp": "codata", "type": "out", "name": "a3_pi4_coeff"},
+    "a3_z3_coeff": {"exp": "codata", "type": "out", "name": "a3_z3_coeff"},
+    "a3_z5_coeff": {"exp": "codata", "type": "out", "name": "a3_z5_coeff"},
+    "a3_pi2z3_coeff": {"exp": "codata", "type": "out", "name": "a3_pi2z3_coeff"},
+    "a3_li4_coeff": {"exp": "codata", "type": "out", "name": "a3_li4_coeff"}
+  }
+}

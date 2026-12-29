@@ -1,0 +1,54 @@
+{
+  "half_vertices": {
+    "v": 3,
+    "d": 1,
+    "r": 0
+  },
+  "half_vertices_eq_3": "MATCH",
+  "cross_count": {
+    "v": 3,
+    "d": 1,
+    "r": 0
+  },
+  "cross_count_eq_3": "MATCH",
+  "D_eq_3": "MATCH",
+  "three_routes_agree": "MATCH",
+  "alpha_vertex": {
+    "v": 6250000000000000,
+    "d": 44680436264013,
+    "r": 0
+  },
+  "alpha_vertex_miss_tree": {
+    "v": 17763307012300,
+    "d": 24999999822366929877,
+    "r": 0
+  },
+  "alpha_vertex_eq_tree": "MATCH",
+  "corr_vertex": {
+    "v": 48,
+    "d": 49,
+    "r": 0
+  },
+  "corr_vertex_miss_48_49": {
+    "v": 0,
+    "d": 1,
+    "r": 0
+  },
+  "corr_vertex_eq_48_49": "MATCH",
+  "alpha_corrected": {
+    "v": 100000000000000000,
+    "d": 729780458978879,
+    "r": 0
+  },
+  "alpha_corrected_miss_codata_pct": {
+    "v": -61943709118816915304300,
+    "d": 10000619437091188169153043,
+    "r": 0
+  },
+  "net_beta_power_in_alpha": {
+    "v": 1,
+    "d": 1,
+    "r": 0
+  },
+  "explanation": "16*beta^2 / (8*beta) = 2*beta => net power 1 in 1/alpha"
+}

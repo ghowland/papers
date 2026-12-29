@@ -1,0 +1,13 @@
+{
+  "name": "doping_only",
+  "description": "Doping experiments only",
+  "experiments": [
+    "codata",
+    "spherical_surplus",
+    "toroidal_activation",
+    "channel_decomposition",
+    "compound_semiconductors",
+    "full_matrix",
+    "validation"
+  ]
+}

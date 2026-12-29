@@ -1,0 +1,14 @@
+{
+  "name": "PHYS-76 Sector Splitting from Clock Comparisons",
+  "description": "Test gauge-sector splitting in gravitational redshift using PCTRM beta coefficients against existing clock data.",
+  "experiments": [
+    "codata",
+    "gauge_decomposition",
+    "nuclear_gauge_fractions",
+    "splitting_ratios",
+    "eep_violation_check",
+    "magnitude_bounds",
+    "pctrm_kappa_candidates",
+    "sensitivity_forecast"
+  ]
+}

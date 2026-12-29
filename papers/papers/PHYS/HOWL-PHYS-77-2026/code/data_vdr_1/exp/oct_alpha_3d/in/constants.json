@@ -1,0 +1,16 @@
+{
+  "data": {
+    "dimension": {"v": 3, "d": 1, "r": 0}
+  },
+  "import": {
+    "beta": {"exp": "codata", "type": "out", "name": "beta"},
+    "pi_num": {"exp": "codata", "type": "out", "name": "pi_num"},
+    "sin4_pi8": {"exp": "codata", "type": "out", "name": "sin4_pi8"},
+    "alpha_tree_inv_3_over_sin4": {"exp": "codata", "type": "out", "name": "alpha_tree_inv_3_over_sin4"},
+    "alpha_inv_codata": {"exp": "codata", "type": "out", "name": "alpha_inv_codata"},
+    "correction_48_49": {"exp": "codata", "type": "out", "name": "correction_48_49"},
+    "ceiling": {"exp": "codata", "type": "out", "name": "ceiling"},
+    "ceiling_plus_one": {"exp": "codata", "type": "out", "name": "ceiling_plus_one"},
+    "vertex_count": {"exp": "oct_vertex_ceiling", "type": "out", "name": "vertex_count"}
+  }
+}
