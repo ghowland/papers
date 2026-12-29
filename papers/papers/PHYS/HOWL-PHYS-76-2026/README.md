@@ -14,11 +14,11 @@ This paper derives such a link from the Planck Cell-Tick Remainder Model (PCTRM)
 
 where κ = α²(1−k₈₃) = 1.528 × 10⁻⁷ is the gauge-gravity coupling constant, |Δβ| is the difference in effective beta coefficients between two clock transitions, and ΔΦ/c² is the gravitational potential parameter. Every element of this formula is derived from the PCTRM substrate: α from the channel cost function, k₈₃ = 0.997130 from the Laporta four-loop QED topology, and the beta coefficients b₁ = 41/10, b₂ = −19/6, b₃ = −7 from the gauge group partition {3,2,1}.
 
-The prediction is compared to the best existing null-redshift measurement: Ashby, Parker, and Patla (2018, Nature Physics) compared hydrogen masers and caesium fountains at NIST over 14 years, finding Δβ(H,Cs) = (2.2 ± 2.5) × 10⁻⁷. The PCTRM prediction for this pair is κ × |Δβ_H − Δβ_Cs| = 1.528 × 10⁻⁷ × 1.425 = 2.18 × 10⁻⁷. The miss from the central value is 1.0% (0.009σ).
+The prediction is compared to the best existing null-redshift measurement: Ashby, Parker, and Patla (2018, Nature Physics) compared hydrogen masers and caesium fountains at NIST over 14 years, finding Δβ(H,Cs) = (2.2 ± 2.5) × 10⁻⁷. Both H and Cs are hyperfine transitions with nuclear magnetic moment content. The H maser 1.420 GHz line depends on the proton magnetic moment (anomalous fraction 0.642), giving Δβ(H) = 1.725. The PCTRM prediction for this pair is κ × |Δβ_H − Δβ_Cs| = 1.528 × 10⁻⁷ × 0.950 = 1.452 × 10⁻⁷. The miss from the central value is 34% (0.30σ).
 
-The measurement uncertainty is large — the result is consistent with zero at 0.9σ. The prediction is not confirmed. It matches the existing data and awaits higher-precision confirmation. A Cs fountain compared to an Sr optical clock at the same location over one annual cycle, at current 10⁻¹⁸ precision, would detect the predicted signal at 72σ.
+The measurement uncertainty is large — the result is consistent with zero at 0.88σ. The prediction is not confirmed. It sits within the measurement envelope (0.30σ from central) and awaits higher-precision confirmation. A Cs fountain compared to an Sr optical clock at the same location over one annual cycle, at current 10⁻¹⁸ total yearly stability, would detect the predicted signal at 72σ.
 
-Ten VDR exact-arithmetic experiments across three programmes confirm every element of the derivation chain. This is the first quantitative connection between the gauge sector and gravity derived from a single framework with zero free parameters.
+Ten VDR exact-arithmetic experiments across three programmes confirm every element of the derivation chain. The null-redshift comparison is consistent with the prediction but does not confirm it. The Cs vs Sr annual modulation experiment at 10⁻¹⁸ total yearly stability would provide the definitive test.
 
 ---
 
@@ -63,8 +63,8 @@ If you use this work in a pedagogical or research context, please cite:
   author={Howland, Geoffrey},
   journal={Zenodo},
   year={2026},
-  doi = {10.5281/zenodo.zzz},
-  url = {https://zenodo.org/record/zzz},
+  doi = {10.5281/zenodo.25752883},
+  url = {https://zenodo.org/record/25752883},
   note={Howland Archive: HOWL-0-2026. Prerequisites: None (foundation paper) }
 }
 ```
