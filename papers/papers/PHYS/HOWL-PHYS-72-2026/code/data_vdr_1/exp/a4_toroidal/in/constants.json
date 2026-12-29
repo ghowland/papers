@@ -1,0 +1,15 @@
+{
+  "data": {},
+  "import": {
+    "pi_num": {"exp": "codata", "type": "out", "name": "pi_num"},
+    "a4_total": {"exp": "codata", "type": "out", "name": "a4_total"},
+    "k83_extracted": {"exp": "codata", "type": "out", "name": "k83_extracted"},
+    "k81_extracted": {"exp": "codata", "type": "out", "name": "k81_extracted"},
+    "ceiling": {"exp": "codata", "type": "out", "name": "ceiling"},
+    "ceiling_plus_one": {"exp": "codata", "type": "out", "name": "ceiling_plus_one"},
+    "beta": {"exp": "codata", "type": "out", "name": "beta"},
+    "sin2_pi8_num": {"exp": "codata", "type": "out", "name": "sin2_pi8_num"},
+    "laporta_c81a_magnitude": {"exp": "codata", "type": "out", "name": "laporta_c81a_magnitude"},
+    "laporta_c83a_magnitude": {"exp": "codata", "type": "out", "name": "laporta_c83a_magnitude"}
+  }
+}

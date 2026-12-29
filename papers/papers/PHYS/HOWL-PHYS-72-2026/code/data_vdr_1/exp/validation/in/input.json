@@ -1,0 +1,25 @@
+{
+  "data": {
+    "expected_surplus_4": {"v": 164436, "d": 1000000, "r": 0},
+    "expected_surplus_5": {"v": 13239, "d": 1000000, "r": 0},
+    "expected_k_donor_5_in_4": {"v": 80513, "d": 1000000, "r": 0},
+    "expected_k_acceptor_3_in_4": {"v": 1887223, "d": 1000000, "r": 0},
+    "expected_ea_si_donor": {"v": 1588, "d": 10, "r": 0},
+    "expected_ea_si_acceptor": {"v": 1532, "d": 10, "r": 0},
+    "expected_koide_leptons": {"v": 666660, "d": 1000000, "r": 0},
+    "expected_bandgap_pred_4": {"v": 41142, "d": 10, "r": 0},
+    "expected_alpha_tree": {"v": 139882, "d": 1000, "r": 0},
+    "expected_alpha_corrected": {"v": 137027, "d": 1000, "r": 0}
+  },
+  "import": {
+    "surplus_4": {"exp": "spherical_surplus", "type": "out", "name": "surplus_outer_4"},
+    "surplus_5": {"exp": "spherical_surplus", "type": "out", "name": "surplus_outer_5"},
+    "k_donor": {"exp": "spherical_surplus", "type": "out", "name": "k_dop5_host4"},
+    "k_acceptor": {"exp": "spherical_surplus", "type": "out", "name": "k_dop3_host4"},
+    "ea_si_donor": {"exp": "spherical_surplus", "type": "out", "name": "ea_pred_si_p"},
+    "ea_si_acceptor": {"exp": "spherical_surplus", "type": "out", "name": "ea_pred_si_b"},
+    "koide_leptons": {"exp": "koide_filling", "type": "out", "name": "koide_leptons"},
+    "bandgap_pred_4": {"exp": "spherical_surplus", "type": "out", "name": "bandgap_pred_outer_4"},
+    "alpha_corrected": {"exp": "correction_48_49", "type": "out", "name": "alpha_corrected_48_49"}
+  }
+}

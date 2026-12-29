@@ -1,0 +1,13 @@
+{
+  "data": {
+    "target_ceiling": {"v": 6, "d": 1, "r": 0}
+  },
+  "import": {
+    "pi_num": {"exp": "codata", "type": "out", "name": "pi_num"},
+    "C_L1": {"exp": "hop_lp_circumference", "type": "out", "name": "C_L1"},
+    "C_L2": {"exp": "hop_lp_circumference", "type": "out", "name": "C_L2"},
+    "C_Linf": {"exp": "hop_lp_circumference", "type": "out", "name": "C_Linf"},
+    "C_hex": {"exp": "hop_lp_circumference", "type": "out", "name": "C_hex"},
+    "C_tri": {"exp": "hop_lp_circumference", "type": "out", "name": "C_tri"}
+  }
+}
