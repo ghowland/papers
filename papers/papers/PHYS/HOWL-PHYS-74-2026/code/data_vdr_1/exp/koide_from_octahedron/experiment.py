@@ -16,7 +16,7 @@ class KoideFromOctahedronExperiment(Experiment):
 
     def run(self, ctx):
         import sys as _sys
-        _sys.set_int_max_str_digits(500000)
+        _sys.set_int_max_str_digits(1000000)
         r = {}
         D = ctx["dimension"]
         pi = ctx["pi_num"]
@@ -86,11 +86,12 @@ class KoideFromOctahedronExperiment(Experiment):
         sqrt3 = sqrt_newton(VDR(3), depth=6)
         sqrt2 = sqrt_newton(VDR(2), depth=6)
 
-        # Extract theta using tau (i=0, largest mass) for best numerical stability
-        y_tau = sqrt_vdr(mtau * VDR(3) / sum_m)
+        # Extract theta: a = sum_sqrt/3, then cos(theta) = (sqrt_mtau/a - 1)/sqrt2
+        a_scale = sum_sqrt / VDR(3)
+        y_tau = sqrt_mtau / a_scale
         r["y_tau"] = y_tau
 
-        cos_theta = (y_tau * sqrt3 - VDR(1)) / sqrt2
+        cos_theta = (y_tau - VDR(1)) / sqrt2
         r["cos_theta_extracted"] = cos_theta
 
         # theta = arccos(cos_theta) via series: arccos(x) = pi/2 - arcsin(x)
