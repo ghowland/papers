@@ -333,7 +333,49 @@ One dynamics (the per-tick update) eliminates the measurement problem. The Born 
 
 The total count of cross-domain connections that PCTRM makes mechanically through shared derivation chains, where the Standard Model treats the connected quantities as independent, exceeds fifty. This book traces every one of them.
 
-### 0.13 — Internal Consistency
+### 0.13 — Known Open Issues
+
+No framework is complete at first publication. PCTRM has been subjected to adversarial analysis, and eight issues survived steelmanning as genuine open points that the framework must address. This book presents them honestly because a framework that hides its gaps is not a framework — it is an advertisement.
+
+The adversarial process began with 18 candidate objections. Ten were removed because they were terminological preferences, presentation choices, redundancies the model already acknowledged, or standard mathematical practices (such as asserting axioms without proof, or using fixed-point arguments). Eight survived as genuine issues.
+
+**1. The spatial-extension ordering is selected by self-consistency, not by an independent principle.**
+
+The partition {3,2,1} is unique. The assignment of indices to DAG features (siblings → 3, orientation → 2, edge → 1) is presented as following from a "spatial-extension ordering" — an independent principle about which DAG features extend over more of the graph. In practice, this assignment is selected because it is the only one that produces D = 3 through the self-consistency condition. The ordering works, and no other ordering does, but the independent justification for why siblings should carry index 3 (rather than index 1) has not been established separately from the result it produces. The derivation is valid as a fixed-point selection. The claim that it follows from a separate ordering principle is stronger than what has been shown.
+
+**2. The cosmological predictions contain two undeclared integers.**
+
+The framework claims zero free parameters globally. The cosmological density predictions use Ω_b = 13/264 and Ω_DM = π/12. The integers 13 and 22 (where 264 = 22 × 12) are not derived from the five primitives and β. The framework's own analysis (Chapter 39) explicitly states this: until these integers are derived, the cosmic budget is a two-parameter match, not a zero-parameter prediction. The gauge structure, α, Koide, and D = 3 derivations genuinely have zero free parameters. The cosmological sector has two. Every global statement about zero free parameters should be read as "zero free parameters in the gauge-coupling-mass sector; two pending integers in the cosmological sector."
+
+**3. The Higgs partition uses L2 composition on an L1 substrate.**
+
+The substrate's native metric is L1. The Higgs partition v_lat² + v_hier² = 1 uses L2 composition (sum of squares). The natural L1 form would be v_lat + v_hier = 1, giving E = p + m, which is experimentally wrong. The framework needs the quadratic form E² = p² + m² but has not derived why the substrate, which performs L1 arithmetic at the hop level, produces L2 composition at the energy-momentum level. A possible resolution exists through round-trip metric closure (the same mechanism that produces the Born rule), but the framework has not applied this argument to the Higgs partition. The gap remains open.
+
+**4. The channel cost function uses L2 trigonometry.**
+
+The cost function sin²(Nπ/8) uses the L2 sine function. On the L1 unit circle (the diamond), the natural trigonometric functions would be piecewise-linear, not sinusoidal. The denominator 8 comes from the L1 circumference, but the function applied to it is an L2 object. This is the same structural issue as point 3: the framework's internal mechanics use L2 mathematical structures on a substrate defined as L1. Either a derivation showing why internal operations use L2 despite the native metric being L1 is needed, or a reformulation in native L1 terms that produces the same results. Neither is provided.
+
+Issues 3 and 4 are the most structurally serious. They affect the energy-momentum relation and the channel cost function — the two most fundamental equations in the framework. If the L1/L2 transition is resolved (most likely through the round-trip closure mechanism), all downstream derivation chains hold. If it is not, the framework has a gap between the L1 substrate and the L2 equations that do the work.
+
+**5. The 48/49 correction has two physical descriptions that make different claims about the interaction vertex.**
+
+Description A: the coupling at the vertex is the full 139.882 (circular), and the D = 2 photon probe misses 1/49 in transit. Description B: the channel cross-section is elliptical with modulus k ≈ 0.282, so the coupling at the vertex is intrinsically non-circular and 139.882 is never physically realised. Both descriptions produce the same numbers. They make different claims about what exists at the interaction vertex. The framework uses both descriptions in different chapters without resolving which is physically correct. The numerical predictions are unaffected, but the physical interpretation is ambiguous.
+
+**6. The D = 4 exclusion mixes geometric and entanglement budget arguments.**
+
+D = 4 is excluded because C(4,2) = 6 = ceiling, consuming the entire budget for spatial rotation and leaving nothing for gauge channels. This assumes rotation planes and gauge channels draw from the same tangle budget. Elsewhere, the framework states that geometric adjacency (how many neighbours a cell can reach) is not limited by the ceiling. If rotation planes are geometric properties like adjacency, they should not consume tangle budget, and D = 4 is not excluded. If they consume tangle budget like gauge channels, the framework needs to explain why rotation is an entanglement resource while adjacency is not. The resolution likely involves defining rotation planes as requiring gauge channels to implement, but this has not been stated explicitly.
+
+**7. N_eff = 2.71 is presented as derived, but no derivation chain is shown.**
+
+Every other major prediction has its derivation chain shown in full. N_eff = 2.71 is listed as a committed prediction and a primary falsification target, but the text does not show which substrate mechanism modifies the standard calculation of N_eff = 3.044, which step changes, or how 2.71 decomposes into the framework's integer alphabet. Either the derivation exists and was omitted, or the number was obtained by a method not described. This gap is distinct from acknowledged open problems (like the mass spectrum), which are explicitly listed as underived. N_eff is presented as if it has derived status comparable to 1/α = 137.028.
+
+**8. The quiver has no quantitative specification.**
+
+The quiver is the substrate's per-tick baseline activity — the vacuum. It is operationally central: solitons extract from it, vacuum fluctuations are quiver patterns below the soliton threshold, the Casimir effect is boundary-modified quiver activity, and Hawking radiation is quiver fluctuation at the drain threshold. The framework claims the cosmological constant problem is resolved because the quiver energy is finite (discrete substrate, finite cells). But the per-cell quiver energy budget, the extraction rate formula, and the fluctuation amplitude are not specified. Without these, the framework cannot compute the vacuum energy density, the Casimir force, or the Hawking temperature from first principles. The cosmological constant resolution is structural ("the answer is finite because the substrate is discrete") rather than quantitative.
+
+These eight issues are presented as open work, not as fatal flaws. The framework's core derivation chains (gauge group, α, Koide, D = 3) are not affected by any of them. The L1/L2 transition (issues 3 and 4) is the most important to resolve because it underlies the two most fundamental equations. The cosmological integers (issue 2) are the most straightforward to close — they require deriving 13 and 22 from the substrate, which is a specific mathematical problem with a clear success criterion.
+
+### 0.14 — Internal Consistency
 
 A framework with zero free parameters has no room for contradiction. If any two derivation chains that share a common root produce conflicting values for the same quantity, the framework is broken. PCTRM has been tested for internal consistency across every derivation chain. This section explains the specific mechanisms that enforce consistency and the tests that verify it.
 
@@ -379,7 +421,7 @@ The substrate has five primitives, one constant, and one update rule. Every deri
 
 The framework has been tested for internal consistency across every derivation chain that has been completed. No contradiction has been found. The open problems listed in Chapter 58 are open because their derivation chains are incomplete, not because they are known to contradict existing results.
 
-### 0.14 — What This Book Does
+### 0.15 — What This Book Does
 
 This book explains all of physics through the PCTRM framework. Every chapter builds on the previous chapters. Every derivation traces back to the five primitives and β = π/4. No prior knowledge of physics is assumed beyond basic algebra and geometry.
 
