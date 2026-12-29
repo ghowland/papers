@@ -1,4 +1,4 @@
-# The 3D L1 Octahedron
+# The Alpha-Koide Chain from D = 3
 
 **AI Usage Disclosure:** Only the top metadata, figures, MD to PDF conversion formatting, refs and final copyright sections were edited by the author. All paper content was LLM-generated using Anthropic's Claude Opus 4.6.
 
@@ -6,13 +6,13 @@
 
 ## Abstract
 
-[@HOWL-PHYS-72-2026] proves by exhaustion that the PCTRM substrate's hop arithmetic is uniquely L1-equivalent (square-equivalent). This paper extends the result from 2D to 3D. The 3D L1 unit ball is the regular octahedron (cross-polytope), with vertices at (±1,0,0), (0,±1,0), (0,0,±1). Its combinatorial properties — 6 vertices, 8 faces, 12 edges, 3 axis-aligned square cross-sections — reproduce every structural number in the PCTRM framework.
+The Planck Cell-Tick Remainder Model (PCTRM) [@HOWL-PHYS-66-2026] is a sub-Standard-Model theory that derives SM parameters from a discrete substrate with five primitives, one observed input (D = 3), and one proven constant (β = π/4). Prior papers proved that the substrate hop arithmetic is uniquely L1 [@HOWL-PHYS-72-2026] and that the 3D L1 unit ball — the regular octahedron — connects the channel ceiling to spatial geometry [@HOWL-PHYS-73-2026].
 
-The vertex count 2D = 6 equals the channel ceiling from the CKW tangle budget. The face count 2^D = 8 equals the L1 circumference from the MATH-11 foundation integral. The cross-section count C(D,2) = 3 equals the gauge index N_max, the partition part count, and the spatial dimension D. The vertex-plus-hierarchy count V+1 = 7 produces the 48/49 correction to the fine-structure constant through (V+1)² = 49. The pairwise count C(V+1,2) = 21 matches the QED cancellation ratio at 3.09%.
+This paper verifies the complete derivation chain from L1 circumference = 8 to two endpoints: (1) the corrected inverse fine-structure constant 1/α = 137.028, and (2) the charged lepton mass ratios m_μ/m_e = 206.77 and m_τ/m_e = 3477.5. Both endpoints trace to a single upstream node: the channel ceiling = 6. The ceiling produces the gauge group SU(3)×SU(2)×U(1) and the tree-level 1/α through the partition {3,2,1}. The same ceiling equals the octahedral vertex count V = 6, which fixes the spatial dimension D = 3, which determines all three Koide parameters: K = (D−1)/D = 2/3, a² = D−1 = 2, θ = (D−1)/D² = 2/9. The Koide parameters predict the lepton mass ratios to 0.007%.
 
-The 3D octahedral structure generates predictions at the CODATA observable level. The proton lattice factor C = vertex_count × β = 6β = 3π/2 = 4.712 matches the BMW lattice determination 4.7 ± 0.5 at 0.025σ. The QCD string tension ratio = face_count × β / D = 8β/3 = 2π/3 = 2.094 matches measurement at 0.04%. The dark matter density fraction Ω_DM = β/D = π/12 = 0.2618 matches Planck at 0.37σ. Each cross-section of the octahedron carries the 2D β = π/4 proven in PHYS-72, connecting the hop arithmetic to the 3D physics through the cross-polytope geometry.
+The derivation has zero free parameters. The α chain misses CODATA by 0.006%. The Koide extraction matches θ = 2/9 to 0.02%. The 0.006% α residual remains OPEN — no candidate expression from the PCTRM integer alphabet matches it.
 
-Seven VDR exact-arithmetic experiments (117 outputs) confirm all results: 27 exact matches and 5 observational matches within stated tolerances (32/32 total). One error in prior work is corrected: 8π = 32β (not 32β² as stated in some MATH-11 tables).
+Seven VDR exact-arithmetic experiments (261 outputs, 44 individual tests, all PASS) confirm every element.
 
 ---
 
@@ -52,14 +52,14 @@ zenodo_package/
 If you use this work in a pedagogical or research context, please cite:
 
 ```bibtex
-@article{ HOWL-PHYS-73-2026,
-  title={ The 3D L1 Octahedron },
+@article{ HOWL-0-2026,
+  title={ The Alpha-Koide Chain from D = 3 },
   author={Howland, Geoffrey},
   journal={Zenodo},
   year={2026},
-  doi = {10.5281/zenodo.25745535},
-  url = {https://zenodo.org/record/25745535},
-  note={Howland Archive: HOWL-PHYS-73-2026. Prerequisites: None (foundation paper) }
+  doi = {10.5281/zenodo.25748276},
+  url = {https://zenodo.org/record/25748276},
+  note={Howland Archive: HOWL-0-2026. Prerequisites: None (foundation paper) }
 }
 ```
 ---
