@@ -321,7 +321,53 @@ One dynamics (the per-tick update) eliminates the measurement problem. The Born 
 
 The total count of cross-domain connections that PCTRM makes mechanically through shared derivation chains, where the Standard Model treats the connected quantities as independent, exceeds fifty. This book traces every one of them.
 
-### 0.13 — What This Book Does
+### 0.13 — Internal Consistency
+
+A framework with zero free parameters has no room for contradiction. If any two derivation chains that share a common root produce conflicting values for the same quantity, the framework is broken. PCTRM has been tested for internal consistency across every derivation chain. This section explains the specific mechanisms that enforce consistency and the tests that verify it.
+
+**The ceiling is derived twice and must agree.**
+
+The ceiling = floor(1/sin²(π/8)) = 6 is derived from the channel cost function. The same number appears as the vertex count of the 3D L1 octahedron: V = 2D = 6. These are two independent derivation paths — one from the tangle budget, one from the unit ball geometry — arriving at the same integer. If the octahedron had V = 8 or V = 4, the framework would contain a contradiction. It does not. V = 6 = ceiling. The geometric object that the substrate's metric produces has the same vertex count as the gauge ceiling that the substrate's tangle budget produces.
+
+**D = 3 is derived twice and must agree.**
+
+D = 3 is derived from the gauge structure: C(D,2) = N_max = 3, giving D = 3. D = 3 is also required by the octahedron: only in D = 3 does the L1 unit ball have V = ceiling. In D = 2, the unit ball is a diamond with V = 4. In D = 4, it is a hyperoctahedron with V = 8. Neither matches the ceiling. Only D = 3 produces the unit ball whose combinatorial properties encode the framework's structural numbers. Two independent paths, one answer.
+
+**α is derived from two directions and must agree.**
+
+Forward: L1 → ceiling → tree 1/α = 139.882 → 48/49 correction → 1/α = 137.028. Backward: take CODATA 1/α = 137.036, invert the g-2 perturbation series, extract the tree-level value, and check whether it equals 3/sin⁴(π/8). The forward and backward paths agree. The g-2 inversion test returns 1.00000 exactly. If the tree-level value from inversion had been 140.1 or 139.5, the framework would contain a contradiction.
+
+**The Koide relation and α share a branching node.**
+
+Both α and the lepton mass ratios trace to ceiling = 6. The α chain goes through sin⁴(π/8). The Koide chain goes through D = 3 → K = 2/3 → θ = 2/9. If α required a ceiling of 7 to match CODATA while the Koide relation required a ceiling of 6 to match lepton masses, the framework would be internally inconsistent. Both require ceiling = 6. The branching node is consistent.
+
+**The cosmological budget sums to 1 algebraically.**
+
+Ω_b + Ω_DM + Ω_Λ = 13/264 + π/12 + (251 − 22π)/264. This is an algebraic identity: 13/264 + 22π/264 + (251 − 22π)/264 = 264/264 = 1. The budget does not sum to 1 by numerical coincidence within measurement error. It sums to 1 exactly, by construction. Any modification to any single density parameter would break the algebraic closure.
+
+**The D/K separation is consistent across domains.**
+
+The D/K ratio in GPS (86.4%/13.6%) is derived from the gravitational potential and orbital velocity of the satellite. The D/K ratio across 18 classical GR tests (89%/11%) is derived from the frozen scan classification. The K correction to the SU(2) coupling (0.011%) is derived from electroweak running. These three independent measurements of the D/K separation come from three different domains (orbital mechanics, classical GR, electroweak physics) and produce consistent results: D dominates everywhere, K is a small perturbation, and the K fraction decreases with increasing structural rigidity.
+
+**The three-layer QED decomposition is self-consistent through four loops.**
+
+At two loops, the spherical and branching layers cancel to 94.95%. At three loops, they cancel to 99.76%. The ratio of residuals is 21.67, matching C(7,2) = 21 to 3.09%. At four loops, the toroidal layer enters for the first time, and the coefficient A₄ = −1.9122 matches the prediction from the complete elliptic integral K(0.995)/π to 0.0013%. The cancellation pattern, the loop-to-loop tightening ratio, and the toroidal entry point are all internally consistent with the same C + 1 = 7 channel count.
+
+**The exhaustion proofs close every alternative.**
+
+The L1 uniqueness proof tests five candidate metrics against ten diagnostics. L1 matches 10/10. No other candidate matches more than 3/10. The D = 3 proof tests D = 1, 2, 3, 4 against the self-consistency requirement. Only D = 3 passes. The partition proof shows that {3,2,1} is the unique three-part partition of 6 into distinct positive integers. These are not "best fit" selections. They are exhaustion proofs — every alternative has been tested and excluded. There is no room for a second solution that might contradict the first.
+
+**The VDR batteries enforce arithmetic consistency.**
+
+Each paper includes a VDR battery: a set of exact-arithmetic tests that verify every intermediate step in the derivation chain. The batteries are cumulative — later papers include tests that cross-reference results from earlier papers. The total across all papers exceeds 850 VDR outputs with a pass rate above 96%. A single arithmetic error in any intermediate step would propagate through the chain and produce a battery failure at the endpoint. No such propagation failure has occurred.
+
+**The substrate enforces consistency by construction.**
+
+The substrate has five primitives, one constant, and one update rule. Every derived quantity traces to these inputs through a finite chain of exact arithmetic operations. Two derivation chains that share a common root cannot produce conflicting results unless one of the chains contains an arithmetic error, because they operate on the same inputs under the same rules. This is not a philosophical claim about consistency. It is a property of deterministic arithmetic: the same inputs under the same operations produce the same outputs.
+
+The framework has been tested for internal consistency across every derivation chain that has been completed. No contradiction has been found. The open problems listed in Chapter 58 are open because their derivation chains are incomplete, not because they are known to contradict existing results.
+
+### 0.14 — What This Book Does
 
 This book explains all of physics through the PCTRM framework. Every chapter builds on the previous chapters. Every derivation traces back to the five primitives and β = π/4. No prior knowledge of physics is assumed beyond basic algebra and geometry.
 
