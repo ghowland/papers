@@ -107,14 +107,14 @@ class SensitivityForecastExperiment(Experiment):
         lines.append("")
 
         lines.append("  Gravitational potentials (delta_phi/c^2):")
-        lines.append("    Skytree (450m):   %s" % fmt(results["dphi_skytree"], 6))
-        lines.append("    Mountain (3000m): %s" % fmt(results["dphi_mountain"], 6))
-        lines.append("    ISS:              %s" % fmt(results["dphi_iss"], 6))
+        lines.append("    Skytree (450m):   %s" % fmt(results["dphi_skytree"], 20))
+        lines.append("    Mountain (3000m): %s" % fmt(results["dphi_mountain"], 20))
+        lines.append("    ISS:              %s" % fmt(results["dphi_iss"], 20))
         lines.append("")
 
         lines.append("  Current precision:")
-        lines.append("    Optical clocks:   %s" % fmt(results["optical_precision"], 2))
-        lines.append("    Cs fountain:      %s" % fmt(results["cs_precision"], 2))
+        lines.append("    Optical clocks:   %s" % fmt(results["optical_precision"], 20))
+        lines.append("    Cs fountain:      %s" % fmt(results["cs_precision"], 20))
         lines.append("")
 
         lines.append("  Key pair delta_beta differences:")
@@ -130,7 +130,7 @@ class SensitivityForecastExperiment(Experiment):
             for sname in ["skytree", "mountain", "iss"]:
                 key = "kappa_5sig_%s_%s" % (pname, sname)
                 if key in results:
-                    vals.append(fmt(results[key], 4))
+                    vals.append(fmt(results[key], 12))
                 else:
                     vals.append("—")
             lines.append("  %-12s  %-15s  %-15s  %-15s" % (pname, vals[0], vals[1], vals[2]))

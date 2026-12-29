@@ -98,8 +98,8 @@ class MagnitudeBoundsExperiment(Experiment):
         lines.append("  %-15s  %-15s  %-15s" % ("Pair", "Skytree(450m)", "GPA(10000km)"))
         lines.append("  " + "-" * 50)
         for pname in ["sr_vs_cs", "th_vs_sr", "th_vs_cs"]:
-            e_sky = fmt(results.get("epsilon_%s_skytree" % pname, VDR(0)), 4)
-            e_gpa = fmt(results.get("epsilon_%s_gpa" % pname, VDR(0)), 4)
+            e_sky = fmt(results.get("epsilon_%s_skytree" % pname, VDR(0)), 25)
+            e_gpa = fmt(results.get("epsilon_%s_gpa" % pname, VDR(0)), 25)
             lines.append("  %-15s  %-15s  %-15s" % (pname, e_sky, e_gpa))
 
         lines.append("")

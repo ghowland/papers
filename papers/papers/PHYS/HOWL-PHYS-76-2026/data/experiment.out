@@ -1,6 +1,6 @@
-Running program: PHYS-74 Alpha Confirmation and Koide Connection
-  Primary: verify every element of 1/alpha = 3/sin^4(pi/8) * 48/49 against CODATA. Supporting: test Koide K=2/3, a^2=2, theta=2/9 from D=3.
-  7 experiments
+Running program: PHYS-76 Sector Splitting from Clock Comparisons
+  Test gauge-sector splitting in gravitational redshift using PCTRM beta coefficients against existing clock data.
+  8 experiments
 
 Running codata...
 ======================================================================
@@ -125,212 +125,258 @@ Running codata...
   zeta3                                              1.202056903
   zeta5                                              1.036927755
 
-  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-74-2026/code/data_vdr_1/exp/codata/out/results.json
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-76-2026/code/data_vdr_1/exp/codata/out/results.json
   Values: 117
 
-Running hop_lp_circumference...
+Running gauge_decomposition...
 ======================================================================
-  HOP Lp CIRCUMFERENCE — Unit Circle
-======================================================================
-
-  Candidate        Circumference       Target=8     Status
-  --------------------------------------------------------------
-  L1 (rectilinear)     8    MATCH
-  L2 (Euclidean)       6.28318530    MISMATCH
-  L-inf (Chebyshev)    5.65685424    MISMATCH
-  Hexagonal (60°)      6    MISMATCH
-  Triangular (120°)    6    MISMATCH
-
-  Quadrant integral (L1) = 2 (exact)
-  Hex circumference = 6 (exact, known)
-  Tri circumference = 6 (exact, known)
-
-  PASS: 1  FAIL: 4
+  GAUGE DECOMPOSITION — Clock Transition Sector Weights
 ======================================================================
 
-  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-74-2026/code/data_vdr_1/exp/hop_lp_circumference/out/results.json
-  Values: 12
+  Beta coefficients:
+    b1(U1)  = 4.1000
+    b2(SU2) = -3.1666
+    b3(SU3) = -7
 
-Running oct_vertex_ceiling...
-======================================================================
-  3D L1 OCTAHEDRON — Vertex/Ceiling Comparison
-======================================================================
+  Electronic transitions (H 1S-2S, Sr, Yb, Al+):
+    h_1s2s: w1=1 w2=0 w3=0  delta_beta=4.1000
+    sr: w1=1 w2=0 w3=0  delta_beta=4.1000
+    yb: w1=1 w2=0 w3=0  delta_beta=4.1000
+    al: w1=1 w2=0 w3=0  delta_beta=4.1000
 
-  Octahedron properties (D=3):
-    Vertices (2D)     = 6
-    Faces (2^D)       = 8
-    Edges (2D(D-1))   = 12
-    Euler (V-E+F)     = 2
+  All electronic delta_beta equal?  PASS
+  Splitting between electronic pairs = 0?  PASS
 
-  Comparisons:
-    Vertices == Ceiling (6)                MATCH
-    Faces == L1 circumference (8)          MATCH
-    Edges == 2 × Ceiling (12)              MATCH
-    Euler == 2                             MATCH
+  Result: electronic clocks cannot test sector splitting
+  against each other. Only nuclear transitions (Cs, Th-229)
+  produce nonzero differential splitting vs electronic clocks.
 
-  Derived:
-    Vertices + 1 (hierarchy) = 7
-    (V+1)^2                  = 49
-
-  PASS: 4
+  PASS: 2
 ======================================================================
 
-  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-74-2026/code/data_vdr_1/exp/oct_vertex_ceiling/out/results.json
-  Values: 10
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-76-2026/code/data_vdr_1/exp/gauge_decomposition/out/results.json
+  Values: 23
 
-Running alpha_chain_elements...
+Running nuclear_gauge_fractions...
 ======================================================================
-  ALPHA CHAIN — Element Verification (22 tests)
-======================================================================
-
-  A1  beta = pi/4                         PASS
-  A2  beta = 2pi/C_L1                     PASS
-  A3  C_L1 == 8                           PASS
-  B4  sin^2(pi/8) computed                PASS
-  B5  sin^2(pi/8) == cost(U1)             PASS
-  B6  sin^4(pi/8) computed                PASS
-  C7  floor(1/sin^2) == 6                 PASS
-  C8  ceiling == vertex_count             PASS
-  C9  3+2+1 == ceiling                    PASS
-  D10  {3,2,1} unique 3-part               PASS
-  D11  N_max == D                          PASS
-  D12  N_max == V/2                        PASS
-  E13  cost(1) == sin^2(pi/8)              PASS
-  E14  cost(2) == 1/2                      PASS
-  E15  cost(3) == sin^2(3pi/8)             PASS
-  E16  cost sum == 3/2                     PASS
-  F17  tree 1/alpha = 139.882              PASS
-  F18  vertex route == nmax route          PASS
-  F19  K correction ~ 2.03%                PASS
-  G20  C+1 == 7                            PASS
-  G21  C+1 == V+1                          PASS
-  G22  correction == 48/49                 PASS
-
-  PASS: 22
+  NUCLEAR GAUGE FRACTIONS — Cs Hyperfine and Th-229
 ======================================================================
 
-  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-74-2026/code/data_vdr_1/exp/alpha_chain_elements/out/results.json
-  Values: 41
+  Proton magnetic moment decomposition:
+    Anomalous fraction = 0.6419
+    Dirac fraction     = 0.3580
 
-Running alpha_chain_assembly...
-======================================================================
-  ALPHA CHAIN — Assembly (Two Routes)
-======================================================================
+  Caesium hyperfine (alpha^4 * mu_I):
+    w1(U1)  = 0.871611
+    w2(SU2) = 0
+    w3(SU3) = 0.128388
+    Closure = PASS
+    delta_beta(Cs) = 2.674887
 
-  Route 1 (gauge index N_max = 3):
-    Tree 1/alpha     = 139.882250
-    Correction       = 0.97959183
-    Corrected        = 137.027511
-    Miss from CODATA = -0.0061 %
+  Thorium-229 nuclear isomer:
+    w1(U1)  = 0.100000
+    w2(SU2) = 0
+    w3(SU3) = 0.900000
+    Closure = PASS
+    delta_beta(Th-229) = -5.890000
 
-  Route 2 (vertex count V = 6):
-    Tree 1/alpha     = 139.882250
-    Correction       = 0.97959183
-    Corrected        = 137.027511
-    Miss from CODATA = -0.0061 %
+  Spread (Cs - Th229) = 8.564887
+  Spread nonzero?  PASS
 
-  Tree values agree              PASS
-  Corrections agree              PASS
-  Final values agree             PASS
-  Within 0.01% of CODATA         PASS
-
-  PASS: 4
+  PASS: 3
 ======================================================================
 
-  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-74-2026/code/data_vdr_1/exp/alpha_chain_assembly/out/results.json
-  Values: 20
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-76-2026/code/data_vdr_1/exp/nuclear_gauge_fractions/out/results.json
+  Values: 16
 
-Running alpha_chain_residual...
+Running splitting_ratios...
 ======================================================================
-  ALPHA CHAIN — Residual Analysis
+  SPLITTING RATIOS — Zero-Free-Parameter Predictions
 ======================================================================
 
-  Corrected 1/alpha vs CODATA:
-    Residual (CODATA - corrected) = 0.008487
-    Residual %                    = 0.0061 %
+  Delta-beta per clock:
+    h_1s2s      delta_beta = 4.100000
+    sr          delta_beta = 4.100000
+    yb          delta_beta = 4.100000
+    al          delta_beta = 4.100000
+    cs          delta_beta = 2.674887
+    th229       delta_beta = -5.890000
 
-  1/49 vs measured K correction:
-    1/49 as %                     = 2.0408 %
-    Measured K %                  = 2.0770 %
-    Gap                           = 0.0361 %
+  Pairwise |delta_beta_A - delta_beta_B|:
+    h_1s2s       vs sr          = 0
+    h_1s2s       vs yb          = 0
+    h_1s2s       vs al          = 0
+    h_1s2s       vs cs          = 1.425112
+    h_1s2s       vs th229       = 9.990000
+    sr           vs yb          = 0
+    sr           vs al          = 0
+    sr           vs cs          = 1.425112
+    sr           vs th229       = 9.990000
+    yb           vs al          = 0
+    yb           vs cs          = 1.425112
+    yb           vs th229       = 9.990000
+    al           vs cs          = 1.425112
+    al           vs th229       = 9.990000
+    cs           vs th229       = 8.564887
 
-  Precision of 48/49:
-    K_exact fraction              = 0.02034748
-    1/49 fraction                 = 0.02040816
-    Miss (K_exact vs 1/49)        = -0.2973 %
-    48/49 within 1% of exact K?   PASS
+  Total pairs: 15
+  Nonzero pairs: 9
+  Has nonzero pairs?  PASS
 
-  Candidate expressions for residual:
-    A1*(alpha/pi)                 = 0.00116148
-    beta*sin^2(pi/8)              = 0.11501889
-    1/42                          = 0.02380952
-    beta^2/ceiling                = 0.10280837
-    Residual                      = 0.00848799
+  Splitting ratios (reference: Th-229):
+    R(Sr,Cs | Th229) = |Sr-Th|/|Cs-Th| = 1.166390
+    R(H,Cs | Th229)  = |H-Th|/|Cs-Th|  = 1.166390
 
-  Residual status: OPEN (no candidate matches)
+  These ratios are zero-free-parameter predictions.
+  They cancel kappa and delta_phi.
 
   PASS: 1
 ======================================================================
 
-  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-74-2026/code/data_vdr_1/exp/alpha_chain_residual/out/results.json
-  Values: 19
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-76-2026/code/data_vdr_1/exp/splitting_ratios/out/results.json
+  Values: 28
 
-Running koide_from_octahedron...
+Running eep_violation_check...
 ======================================================================
-  KOIDE FROM OCTAHEDRON — K, a^2, theta from D=3
-======================================================================
-
-  Part A: K = 2/3 from CODATA lepton masses
-    K measured        = 0.66666051
-    Miss from 2/3     = -9.23 ppm
-    Within 100 ppm?    PASS
-
-  Part B: a^2 = 2 from CODATA lepton masses
-    a^2 measured      = 1.99998153
-    Miss from 2       = -9.23 ppm
-    Within 100 ppm?    PASS
-
-  Part C: theta extracted from CODATA
-    cos(theta)        = 0.97539944
-    theta extracted   = 0.22227048
-    theta target 2/9  = 0.22222222
-    Miss from 2/9     = 0.0217 %
-    Within 1%?         PASS  *** KEY TEST ***
-
-  Part D: D=3 derivation
-    K = (D-1)/D       = 0.66666666
-    == 2/3?            PASS
-    a^2 = D-1         = 2
-    == 2?              PASS
-    theta = (D-1)/D^2 = 0.22222222
-    == 2/9?            PASS
-    theta = K/D       = 0.22222222
-    == 2/9?            PASS
-
-  Part E: mass ratios from K=2/3, a^2=2, theta=2/9
-    m_mu/m_e predicted = 206.7703
-    m_mu/m_e CODATA    = 206.7682
-    Miss               = 0.0009 %
-    Within 1%?          PASS
-    m_tau/m_e predicted = 3477.4728
-    m_tau/m_e CODATA    = 3477.2282
-    Miss               = 0.0070 %
-    Within 1%?          PASS
-
-  Part F: octahedral connections
-    (V-2)/V = 4/6     = 0.66666666
-    == K = 2/3?        PASS
-    (D-1)/D = 2/3?     PASS
-
-  Part G: semiconductor cross-check
-    K(B,Al,Ga)        = 0.336644
-    Miss from 2/3     = -49.50 %
-    NOT 2/3 (>10%)?    PASS
-
-  PASS: 12
+  EEP VIOLATION CHECK — Existing Constraints on Kappa
 ======================================================================
 
-  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-74-2026/code/data_vdr_1/exp/koide_from_octahedron/out/results.json
-  Values: 42
+  h_1s2s vs cs:
+    |delta_beta diff| = 1.425112
+    EEP limit         = 0.00020000
+    kappa_max         = 0.00014033
+    Status: CONSTRAINS
+
+  sr vs cs:
+    |delta_beta diff| = 1.425112
+    EEP limit         = 0.00000100
+    kappa_max         = 0.00000070
+    Status: CONSTRAINS
+
+  yb vs sr:
+    |delta_beta diff| = 0
+    EEP limit         = 0.00000050
+    Status: SKIP (zero diff)
+
+  Has constraining pair?  PASS
+  Tightest bound: kappa < 0.00000070
+  From pair: sr vs cs
+
+  Theory survives existing constraints?  PASS
+
+  PASS: 2
+======================================================================
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-76-2026/code/data_vdr_1/exp/eep_violation_check/out/results.json
+  Values: 18
+
+Running magnitude_bounds...
+======================================================================
+  MAGNITUDE BOUNDS — Predicted Splitting at Kappa_max
+======================================================================
+
+  kappa_max = 0.00000070
+
+  Pairwise |delta_beta| differences:
+    Sr vs Cs   = 1.425112
+    Th vs Sr   = 9.990000
+    Th vs Cs   = 8.564887
+
+  Predicted epsilon (fractional frequency shift):
+  Pair             Skytree(450m)    GPA(10000km)   
+  --------------------------------------------------
+  sr_vs_cs         0.0000000000000000000500000  0.0000000000000004300000000
+  th_vs_sr         0.0000000000000000003504986  0.0000000000000030142887670
+  th_vs_cs         0.0000000000000000003004986  0.0000000000000025842887670
+
+  Ratio to optical clock precision (1e-18):
+    sr_vs_cs @ skytree: 0.0500 x precision
+    sr_vs_cs @ gpa: 430 x precision
+    th_vs_sr @ skytree: 0.3504 x precision
+    th_vs_sr @ gpa: 3014.2887 x precision
+    th_vs_cs @ skytree: 0.3004 x precision
+    th_vs_cs @ gpa: 2584.2887 x precision
+
+  Bounds computed?  PASS
+
+  PASS: 1
+======================================================================
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-76-2026/code/data_vdr_1/exp/magnitude_bounds/out/results.json
+  Values: 17
+
+Running pctrm_kappa_candidates...
+======================================================================
+  PCTRM KAPPA CANDIDATES — Integer Alphabet Expressions
+======================================================================
+
+  Candidate             Value            Survives  
+  --------------------------------------------------
+  alpha_em              0.00729735       FAIL      
+  alpha_em_sq           0.00005325       FAIL      
+  alpha_em_cu           0.00000038       PASS      
+  sin2_pi8              0.14644660       FAIL      
+  alpha_sin2            0.00106867       FAIL      
+  alpha_sq_sin2         0.00000779       FAIL      
+  1_over_ceiling        0.16666666       FAIL      
+  1_over_49             0.02040816       FAIL      
+  alpha_over_pi         0.00232281       FAIL      
+  beta_sq_over_C        0.10280837       FAIL      
+  sin4_pi8              0.02144660       FAIL      
+  alpha_beta            0.00573132       FAIL      
+  alpha_sq_beta         0.00004182       FAIL      
+  alpha_sq_over_pi      0.00001695       FAIL      
+
+  Surviving candidates: 1
+  Has survivors?  PASS
+
+  Predicted epsilon at Skytree for survivors:
+    alpha_em_cu           eps = 0.000000
+
+  PASS: 1
+======================================================================
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-76-2026/code/data_vdr_1/exp/pctrm_kappa_candidates/out/results.json
+  Values: 32
+
+Running sensitivity_forecast...
+======================================================================
+  SENSITIVITY FORECAST — Detection Requirements
+======================================================================
+
+  Gravitational potentials (delta_phi/c^2):
+    Skytree (450m):   0.00000000000004911793
+    Mountain (3000m): 0.00000000000032745291
+    ISS:              0.00000000070000000000
+
+  Current precision:
+    Optical clocks:   0.00000000000000000100
+    Cs fountain:      0.00000000000000010000
+
+  Key pair delta_beta differences:
+    Th-229 vs Sr:     9.990000
+    Cs vs Sr:         1.425112
+
+  Required kappa for 5-sigma detection:
+  Pair          Skytree          Mountain         ISS            
+  ------------------------------------------------------------
+  th_sr         0.000010189770   0.000001528465   0.000000000715 
+  cs_sr         0.000071430024   0.000010714503   0.000000005012 
+
+  Predicted sigma count at kappa = alpha_em^2:
+    th_sr @ skytree: 26.1435 sigma
+    th_sr @ mountain: 174.2902 sigma
+    th_sr @ iss: 372582.4497 sigma
+    cs_sr @ skytree: 3.7294 sigma
+    cs_sr @ mountain: 24.8631 sigma
+    cs_sr @ iss: 53150.3335 sigma
+
+  Forecast computed?  PASS
+
+  PASS: 1
+======================================================================
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-76-2026/code/data_vdr_1/exp/sensitivity_forecast/out/results.json
+  Values: 26
 
 Program complete.

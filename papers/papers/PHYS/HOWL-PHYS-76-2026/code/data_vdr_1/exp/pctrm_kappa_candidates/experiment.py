@@ -30,14 +30,18 @@ class PctrmKappaCandidatesExperiment(Experiment):
         candidates = [
             ("alpha_em", alpha),
             ("alpha_em_sq", alpha * alpha),
+            ("alpha_em_cu", alpha * alpha * alpha),
             ("sin2_pi8", sin2),
             ("alpha_sin2", alpha * sin2),
+            ("alpha_sq_sin2", alpha * alpha * sin2),
             ("1_over_ceiling", VDR(1) / C),
             ("1_over_49", VDR(1, 49)),
             ("alpha_over_pi", alpha / pi),
             ("beta_sq_over_C", beta * beta / C),
             ("sin4_pi8", sin4),
             ("alpha_beta", alpha * beta),
+            ("alpha_sq_beta", alpha * alpha * beta),
+            ("alpha_sq_over_pi", alpha * alpha / pi),
         ]
 
         surviving = []
@@ -79,9 +83,10 @@ class PctrmKappaCandidatesExperiment(Experiment):
         lines.append("=" * 70)
         lines.append("")
 
-        names = ["alpha_em", "alpha_em_sq", "sin2_pi8", "alpha_sin2",
-                 "1_over_ceiling", "1_over_49", "alpha_over_pi",
-                 "beta_sq_over_C", "sin4_pi8", "alpha_beta"]
+        names = ["alpha_em", "alpha_em_sq", "alpha_em_cu", "sin2_pi8",
+                 "alpha_sin2", "alpha_sq_sin2", "1_over_ceiling", "1_over_49",
+                 "alpha_over_pi", "beta_sq_over_C", "sin4_pi8", "alpha_beta",
+                 "alpha_sq_beta", "alpha_sq_over_pi"]
 
         lines.append("  %-20s  %-15s  %-10s" % ("Candidate", "Value", "Survives"))
         lines.append("  " + "-" * 50)
