@@ -271,7 +271,57 @@ In the Standard Model, mass-energy equivalence is derived from special relativit
 
 Bell's theorem shows that no local hidden variable theory can reproduce quantum correlations. In PCTRM, the CKW tangle bound (total bilateral tangle ≤ 1) is a postulate of the framework. Bell inequalities are a direct consequence of this bound. The substrate is not a local hidden variable theory — it is a tangle-budget theory, and the budget constraint produces exactly the quantum correlations that Bell's theorem requires.
 
-### 0.12 — What This Book Does
+### 0.12 — The Connected Mysteries
+
+The mysteries listed in Section 0.11 are traditionally treated as independent problems in separate subfields. In PCTRM, they are connected through shared derivation chains. When one mystery is solved, it constrains or solves others. This section enumerates the connections.
+
+**The ceiling connects gauge structure to spatial dimension to the fine-structure constant to the lepton mass spectrum.**
+
+The channel ceiling = 6 produces the gauge group {3,2,1}. The same ceiling produces N_max = 3, which produces D = 3. The same D = 3 produces the Koide relation K = 2/3, which produces the lepton mass ratios. The same ceiling produces the tree-level 1/α = 139.882. One number — 6 — determines the forces, the dimensionality, the coupling strength, and the mass hierarchy simultaneously. In the Standard Model, these are four independent inputs.
+
+**The photon's dimensionality connects electromagnetic coupling strength to dark matter to the QED perturbation series.**
+
+The photon resolves D = 2. This single fact produces three consequences. First, the 48/49 correction to α (the photon misses the toroidal fraction). Second, the dark matter density Ω_DM = β/D (the photon cannot encode toroidal channel flow, making it gravitationally visible but electromagnetically invisible). Third, the three-layer QED decomposition (the spherical and branching layers enter at low loop order because the photon sees them; the toroidal layer enters at four loops because it is the first order at which the photon's limitation produces detectable leakage). In the Standard Model, the value of α, the existence of dark matter, and the structure of the QED series are unrelated.
+
+**The L1 metric connects the speed of light to the gauge group to the unit ball geometry to the Stefan-Boltzmann law.**
+
+L1 gives circumference = 8, which gives β = π/4, which gives sin²(π/8), which gives the ceiling, which gives the gauge group. The same L1 gives the 3D unit ball as the regular octahedron, whose vertex count is 6 (= ceiling), face count is 8 (= circumference), and cross-section count is 3 (= D). The same β appears in the Stefan-Boltzmann law as the exponent D + 2 = 5 on temperature. In the Standard Model, the metric of space, the gauge group, the shape of the unit ball, and the blackbody radiation law have no structural connection.
+
+**The tangle budget connects quantum entanglement to the number of forces to proton stability to quantum computation limits.**
+
+The CKW bound (total bilateral tangle ≤ 1) sets the ceiling at 6, which saturates with {3,2,1}, which blocks a fourth force, which stabilises the proton. The same bound sets the sub-quantum floor at sin²(π/8) = 0.14645, which limits quantum gate fidelity and constrains the scaling of Shor's algorithm. In the Standard Model, entanglement bounds, the number of forces, proton lifetime, and quantum computation resources are studied by four different communities with no shared constraint.
+
+**The partition {3,2,1} connects the strong force to the weak force to electromagnetism to confinement to parity violation.**
+
+Index 3 produces SU(3) with cost 0.854 and integer D = 3, giving confinement and parity conservation. Index 2 produces SU(2) with cost 0.500 and non-integer D ≈ 2.56, giving parity violation. Index 1 produces U(1) with cost 0.146 and integer D = 2, giving long-range free propagation and parity conservation. The same partition that assigns each force its gauge group also determines whether each force confines, whether each force violates parity, and what spatial resolution each force's boson carries. In the Standard Model, confinement, parity violation, and gauge coupling strengths are explained by three separate mechanisms.
+
+**The hierarchy drain connects gravity to mass to time dilation to the Hubble tension to black holes.**
+
+Gravity is the parent-child drain in the DAG hierarchy. Mass is the tick-cost of pattern maintenance. Time dilation is the reallocation of the per-tick budget between lateral and hierarchical motion. The Hubble tension is the transit-counting correction between hierarchy levels. Black holes are the drain threshold where hierarchical extraction exceeds quiver replenishment. In the Standard Model, gravity, mass, time dilation, the Hubble tension, and black hole singularities require general relativity, the Higgs mechanism, special relativity, unknown new physics, and Penrose-Hawking singularity theorems respectively — five separate theoretical structures.
+
+**The D/K separation connects general relativity to the electroweak sector to precision QED to experimental clock tests.**
+
+The decomposition of every physical quantity into frozen geometry (D) and tick dynamics (K) classifies 18 GR tests (16 are D-type), explains why the SU(2) coupling is frozen to 0.011% while the U(1) coupling runs by 2.63%, structures the QED perturbation series into three geometric layers, and predicts the sector splitting formula ε = κ|Δβ|ΔΦ/c² testable by comparing nuclear and optical clocks at different altitudes. In the Standard Model, general relativity, electroweak running, QED loop structure, and clock comparison experiments belong to four separate research programmes.
+
+**The arrow of time connects thermodynamics to cosmological expansion to the irreversibility of measurement.**
+
+Counting is irreversible: N+1 > N, always. This single arithmetic fact produces the arrow of time, the second law of thermodynamics (entropy increases because the number of accessible substrate configurations increases monotonically with tick count), the expansion of the universe (the DAG grows because ticks accumulate), and the irreversibility of quantum measurement (channel-merger with a large environment is statistically irreversible because the reverse fluctuation requires coordinated channel separation across an astronomically large number of cells). In the Standard Model, the arrow of time is an unsolved problem, the second law is a statistical postulate, expansion requires a cosmological model, and measurement irreversibility requires decoherence theory.
+
+**The cosmological budget connects dark matter to dark energy to baryonic matter to the number of forces.**
+
+Ω_b = 13/264 is the baryonic fraction. Ω_DM = π/12 = β/D is the dark matter fraction. Ω_Λ = (251 − 22π)/264 is the remainder. All three are determined by β, D, and the ceiling. The budget sums to exactly 1 by algebraic construction. The relative proportions are not free parameters — they follow from the same substrate geometry that produces the gauge group. In the Standard Model, the three density parameters are measured independently, their sum being 1 is treated as a coincidence or a constraint from inflation, and their values are unexplained.
+
+**The mass spectrum connects the Higgs mechanism to the Koide relation to the strong force to the proton mass.**
+
+The Higgs mechanism is the per-tick partition between lateral and hierarchical motion. The Koide relation K = 2/3 from D = 3 sets the lepton mass ratios. The strong force confines quarks into hadrons whose mass is 99% gluon flux tube energy (toroidal channel structure) and 1% quark rest mass (Higgs tick-cost). The proton mass is therefore determined by the toroidal channel geometry, which connects back to the same L1 metric that produces β. In the Standard Model, the Higgs mechanism, the Koide relation (which the Standard Model does not explain), confinement, and the proton mass are addressed by four separate calculations with no shared origin.
+
+**The measurement problem connects to the Born rule, Bell inequalities, decoherence, and quantum computation.**
+
+One dynamics (the per-tick update) eliminates the measurement problem. The Born rule follows from Gleason's theorem applied to the substrate's Hilbert space (dimension ≥ 3 from three colour planes). Bell inequalities follow from the CKW tangle bound. Decoherence is environmental channel-merger — the same mechanism at large scale. Quantum computation limits follow from the sub-quantum floor sin²(π/8) set by the same tangle bound. In the Standard Model, measurement, the Born rule, Bell correlations, decoherence, and quantum computation are studied separately, and the measurement problem remains open after a century.
+
+The total count of cross-domain connections that PCTRM makes mechanically through shared derivation chains, where the Standard Model treats the connected quantities as independent, exceeds fifty. This book traces every one of them.
+
+### 0.13 — What This Book Does
 
 This book explains all of physics through the PCTRM framework. Every chapter builds on the previous chapters. Every derivation traces back to the five primitives and β = π/4. No prior knowledge of physics is assumed beyond basic algebra and geometry.
 
