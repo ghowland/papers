@@ -147,7 +147,33 @@ The qualification "sub-Standard-Model" requires that the framework operate acros
 
 No other sub-Standard-Model framework operates across all of these domains simultaneously. Most beyond-Standard-Model frameworks operate in one or two. The breadth of domain coverage from a single root with zero free parameters is the framework's principal structural claim.
 
-### 0.9 — What This Book Does
+### 0.9 — Every Soliton Moves at c
+
+One result surprises everyone who encounters it for the first time: every particle in the universe moves at the speed of light. Always. Without exception.
+
+A soliton is a self-sustaining pattern in the substrate. It persists by extracting from the quiver (the substrate's per-tick baseline activity) and rebuilding itself at the next position each tick. The DAG updates once per tick. One update moves the pattern one cell. The rate is therefore one cell per tick, which is c.
+
+This applies to every soliton — photons, electrons, protons, planets, stars. Every soliton traverses the DAG at exactly one cell per tick.
+
+The apparent contradiction with everyday experience dissolves when you distinguish two kinds of motion through the DAG. The DAG is not a flat grid. It is a directed acyclic graph with hierarchical structure. A soliton's one-cell-per-tick advance can go in two directions:
+
+**Lateral** — movement through space. This is the motion you observe when a photon crosses a room or a ball flies through the air.
+
+**Hierarchical** — movement through the soliton's own internal structure. This is the tick-cost of maintaining the pattern. A massive soliton spends part of each tick rebuilding its internal configuration. That portion of the advance goes into pattern maintenance rather than spatial displacement.
+
+The partition between these two directions satisfies:
+
+v_lat² + v_hier² = 1
+
+A photon has no internal structure to maintain. Its entire advance goes lateral: v_lat = 1, v_hier = 0. It moves through space at c.
+
+A massive particle at rest has v_lat = 0. Its entire advance goes hierarchical: v_hier = 1. It moves through its own structure at c, spending every tick on pattern maintenance. This is what mass is — the tick-cost of being a pattern rather than a free propagation.
+
+A massive particle in motion splits its advance: some goes lateral (spatial velocity), some goes hierarchical (mass maintenance). The faster it moves through space, the less budget remains for mass maintenance, and the slower its internal processes run. This is time dilation. It is not a postulate. It is an arithmetic consequence of a fixed total budget of one cell per tick.
+
+The equation v_lat² + v_hier² = 1 is Einstein's energy-momentum relation E² = p² + m² divided by E². Special relativity emerges from the substrate's update rule.
+
+### 0.10 — What This Book Does
 
 This book explains all of physics through the PCTRM framework. Every chapter builds on the previous chapters. Every derivation traces back to the five primitives and β = π/4. No prior knowledge of physics is assumed beyond basic algebra and geometry.
 
