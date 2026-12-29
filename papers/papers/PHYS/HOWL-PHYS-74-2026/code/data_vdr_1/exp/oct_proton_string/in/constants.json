@@ -1,0 +1,17 @@
+{
+  "data": {
+    "bmw_c_measured": {"v": 47, "d": 10, "r": 0},
+    "bmw_c_uncertainty": {"v": 5, "d": 10, "r": 0},
+    "string_tension_sqrt_mev": {"v": 440, "d": 1, "r": 0},
+    "lambda_qcd_2loop_mev": {"v": 210, "d": 1, "r": 0},
+    "mass_proton_mev": {"v": 9383, "d": 10, "r": 0},
+    "dimension": {"v": 3, "d": 1, "r": 0}
+  },
+  "import": {
+    "beta": {"exp": "codata", "type": "out", "name": "beta"},
+    "pi_num": {"exp": "codata", "type": "out", "name": "pi_num"},
+    "ceiling": {"exp": "codata", "type": "out", "name": "ceiling"},
+    "vertex_count": {"exp": "oct_vertex_ceiling", "type": "out", "name": "vertex_count"},
+    "face_count": {"exp": "oct_vertex_ceiling", "type": "out", "name": "face_count"}
+  }
+}

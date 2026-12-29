@@ -1,0 +1,11 @@
+{
+  "data": {
+    "dimension": {"v": 3, "d": 1, "r": 0},
+    "stefan_boltzmann_beta_power": {"v": 5, "d": 1, "r": 0}
+  },
+  "import": {
+    "pi_num": {"exp": "codata", "type": "out", "name": "pi_num"},
+    "beta": {"exp": "codata", "type": "out", "name": "beta"},
+    "two_pi_num": {"exp": "codata", "type": "out", "name": "two_pi_num"}
+  }
+}

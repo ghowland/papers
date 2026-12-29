@@ -1,0 +1,366 @@
+Running program: PHYS-72 3D Octahedral Extension
+  Test 3D L1 octahedral predictions against CODATA, QED, and cosmological observables.
+  9 experiments
+
+Running codata...
+======================================================================
+  CODATA CONSTANTS VAULT
+  117 constants loaded
+======================================================================
+  a1_schwinger                                       0.5
+  a2_pi2_coeff                                       0.08333333333
+  a2_pi2ln2_coeff                                    -0.5
+  a2_rational                                        1.368055556
+  a2_z3_coeff                                        0.75
+  a3_li4_coeff                                       33.33333333
+  a3_pi2_coeff                                       21.11234568
+  a3_pi2ln2_coeff                                    -33.11111111
+  a3_pi2z3_coeff                                     1.152777778
+  a3_pi4_coeff                                       -0.1106481481
+  a3_rational                                        5.451195988
+  a3_z3_coeff                                        7.722222222
+  a3_z5_coeff                                        -8.958333333
+  a4_shift_ppb                                       -48.076
+  a4_total                                           -1.912245765
+  a4_vs_harvard_ratio                                42.822
+  alpha_inv_codata                                   137.0359992
+  alpha_tree_inv_3_over_sin4                         139.88225
+  bandgap_diamond                                    5470
+  bandgap_gaas                                       1424
+  bandgap_gan                                        3400
+  bandgap_ge                                         660
+  bandgap_inp                                        1344
+  bandgap_si                                         1120
+  bandgap_sic4h                                      3260
+  beta                                               0.7853981634
+  beta_squared                                       0.6168502751
+  ceiling                                            6
+  ceiling_plus_one                                   7
+  correction_48_49                                   0.9795918367
+  cost_su2                                           0.5
+  cost_su3                                           0.8535533906
+  cost_u1                                            0.1464466094
+  e_channel_num                                      0.1591549431
+  ea_si_al                                           67
+  ea_si_as                                           54
+  ea_si_b                                            45
+  ea_si_bi                                           69
+  ea_si_ga                                           72
+  ea_si_in                                           155
+  ea_si_n_deep                                       189
+  ea_si_n_shallow                                    17
+  ea_si_o_thermal                                    70
+  ea_si_p                                            45
+  ea_si_sb                                           43
+  ea_si_se                                           250
+  effmass_si_cb_electron                             1.08
+  effmass_si_vb_heavy_hole                           0.537
+  k81_extracted                                      0.9999937804
+  k81_spread_ppb                                     167
+  k83_extracted                                      0.997130312
+  k83_spread_ppm                                     25
+  koide_two_thirds                                   0.6666666667
+  laporta_c81a_magnitude                             116.6945858
+  laporta_c81b_magnitude                             8.748320324
+  laporta_c81c_magnitude                             0.2360852771
+  laporta_c83a_magnitude                             2.771191986
+  laporta_c83b_magnitude                             0.8078473533
+  laporta_c83c_magnitude                             0.4347026185
+  ln2                                                0.6931471806
+  mass_bottom                                        4180
+  mass_charm                                         1270
+  mass_down                                          4.67
+  mass_electron                                      0.51099895
+  mass_higgs                                         125250
+  mass_muon                                          105.6583755
+  mass_neutron                                       939.5654205
+  mass_pion_0                                        134.9768
+  mass_pion_pm                                       139.57039
+  mass_proton                                        938.2720882
+  mass_ratio_sq_muon_electron                        42753.123
+  mass_strange                                       93.4
+  mass_tau                                           1776.86
+  mass_top                                           172300
+  mass_up                                            2.16
+  mass_w                                             80377
+  mass_z                                             91187.6
+  partition_1                                        1
+  partition_2                                        2
+  partition_3                                        3
+  pi_cubed                                           31.00627668
+  pi_fourth                                          97.40909103
+  pi_num                                             3.141592654
+  pi_squared                                         9.869604401
+  r2_filling                                         0.7853981634
+  r3_filling                                         0.5235987756
+  r4_filling                                         0.3084251375
+  r_budget                                           1
+  rydberg_ev                                         13.60569
+  sensitivity_ratio_muon_electron                    1
+  sin2_pi8_num                                       0.1464466094
+  sin2_tw_tree                                       0.2265444015
+  sin4_pi8                                           0.02144660941
+  sqrt2_num                                          1.414213562
+  sub_c81a_form_pq_num                               5.4
+  sub_c81a_zeta_int                                  2
+  sub_c81a_zeta_type                                 3
+  sub_c81b_form_pq_num                               -0.04
+  sub_c81b_zeta_int                                  -5
+  sub_c81b_zeta_type                                 5
+  sub_c81c_form_pq_num                               0.2608695652
+  sub_c81c_zeta_int                                  2
+  sub_c81c_zeta_type                                 5
+  sub_c83a_form_pq_num                               -0.1666666667
+  sub_c83a_zeta_int                                  -3
+  sub_c83a_zeta_type                                 3
+  sub_c83b_form_pq_num                               1.260869565
+  sub_c83b_zeta_int                                  4
+  sub_c83b_zeta_type                                 3
+  sub_c83c_form_pq_num                               -0.04
+  sub_c83c_zeta_int                                  -2
+  sub_c83c_zeta_type                                 5
+  toroidal_scaling_muon                              2304.006
+  two_pi_num                                         6.283185307
+  two_rydberg_ev                                     27.21138
+  zeta3                                              1.202056903
+  zeta5                                              1.036927755
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-73-2026/code/data_vdr_1/exp/codata/out/results.json
+  Values: 117
+
+Running hop_lp_circumference...
+======================================================================
+  HOP Lp CIRCUMFERENCE — Unit Circle
+======================================================================
+
+  Candidate        Circumference       Target=8     Status
+  --------------------------------------------------------------
+  L1 (rectilinear)     8    MATCH
+  L2 (Euclidean)       6.28318530    MISMATCH
+  L-inf (Chebyshev)    5.65685424    MISMATCH
+  Hexagonal (60°)      6    MISMATCH
+  Triangular (120°)    6    MISMATCH
+
+  Quadrant integral (L1) = 2 (exact)
+  Hex circumference = 6 (exact, known)
+  Tri circumference = 6 (exact, known)
+
+  PASS: 1  FAIL: 4
+======================================================================
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-73-2026/code/data_vdr_1/exp/hop_lp_circumference/out/results.json
+  Values: 12
+
+Running oct_vertex_ceiling...
+======================================================================
+  3D L1 OCTAHEDRON — Vertex/Ceiling Comparison
+======================================================================
+
+  Octahedron properties (D=3):
+    Vertices (2D)     = 6
+    Faces (2^D)       = 8
+    Edges (2D(D-1))   = 12
+    Euler (V-E+F)     = 2
+
+  Comparisons:
+    Vertices == Ceiling (6)                MATCH
+    Faces == L1 circumference (8)          MATCH
+    Edges == 2 × Ceiling (12)              MATCH
+    Euler == 2                             MATCH
+
+  Derived:
+    Vertices + 1 (hierarchy) = 7
+    (V+1)^2                  = 49
+
+  PASS: 4
+======================================================================
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-73-2026/code/data_vdr_1/exp/oct_vertex_ceiling/out/results.json
+  Values: 10
+
+Running oct_cross_sections...
+======================================================================
+  3D L1 OCTAHEDRON — Cross-Section Analysis
+======================================================================
+
+  Cross-section count C(3,2) = 3
+  Diamond area (per section)  = 2
+  Bounding square area        = 4
+  Diamond / bounding          = 0.5000
+  Circle / bounding           = 0.78539816 = beta
+
+    Cross-section count == 3               MATCH
+    Circle/bounding == beta                MATCH
+    Cross-sections == partition parts      MATCH
+    Cross-sections == N_max                MATCH
+
+  PASS: 4
+======================================================================
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-73-2026/code/data_vdr_1/exp/oct_cross_sections/out/results.json
+  Values: 13
+
+Running oct_solid_angle...
+======================================================================
+  3D L1 OCTAHEDRON — Solid Angle Decomposition
+======================================================================
+
+  Face count (2^3)           = 8
+  Total solid angle (4pi)    = 12.56637061
+  Per octant (4pi/8)         = 1.57079632
+  pi/2                       = 1.57079632
+  8*beta                     = 6.28318530
+  3D/2D ratio                = 2.0000
+
+    4pi/8 == pi/2                          MATCH
+    8*beta == 2*pi                         MATCH
+    3D/2D ratio == D-1 = 2                 MATCH
+    SB beta power == D+2 = 5               MATCH
+    8*pi == 32*beta                        MATCH
+    pi^2 == 16*beta^2                      MATCH
+
+  PASS: 6
+======================================================================
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-73-2026/code/data_vdr_1/exp/oct_solid_angle/out/results.json
+  Values: 19
+
+Running oct_proton_string...
+======================================================================
+  3D L1 OCTAHEDRON — Proton Lattice Factor & String Tension
+======================================================================
+
+  Proton lattice factor C:
+    Predicted (V*beta)   = 4.712388
+    3*pi/2               = 4.712388
+    BMW measured          = 4.70 +/- 0.50
+    Miss from BMW         = 0.263 %
+    Sigma from BMW        = 0.025
+
+    C = 6*beta within 1sigma of BMW?  PASS
+
+  String tension ratio:
+    Predicted (F*beta/D) = 2.094395
+    2*pi/3               = 2.094395
+    Measured (440/210)    = 2.095238
+    Miss                 = -0.040 %
+    Within 1%?            PASS
+
+  Proton / string tension ratio:
+    Predicted (9/4)      = 2.2500
+    Measured (m_p/sqrt_s) = 2.1325
+    Miss                 = 5.509 %
+    Within 10%?           PASS
+
+  PASS: 3
+======================================================================
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-73-2026/code/data_vdr_1/exp/oct_proton_string/out/results.json
+  Values: 19
+
+Running oct_cosmic_partition...
+======================================================================
+  3D L1 OCTAHEDRON — Cosmic Density Partition
+======================================================================
+
+  Omega_DM = beta/D = pi/12:
+    Predicted         = 0.261799
+    Planck            = 0.2640
+    Miss              = -0.833 %
+    Sigma             = 0.367
+    Within 2sigma?     PASS
+
+  Omega_DM * D == beta?
+    DM * 3            = 0.78539816
+    Match beta?        PASS
+
+  Omega_b = 13/264:
+    Predicted         = 0.049242
+    Miss              = -0.116 %
+    Sigma             = 0.096
+    Within 2sigma?     PASS
+
+  DM/baryon = 22*pi/13:
+    Predicted         = 5.316541
+    Measured          = 5.354969
+    Miss              = -0.717 %
+    Within 1%?         PASS
+
+  Omega_Lambda = (251-22*pi)/264:
+    Predicted         = 0.688958
+    Miss              = -0.006 %
+    Sigma             = 0.010
+    Within 2sigma?     PASS
+
+  Closure:
+    Total             = 0.999999999999
+    == 1 (algebraic)?  PASS (residual from finite-digit pi)
+
+  PASS: 6
+======================================================================
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-73-2026/code/data_vdr_1/exp/oct_cosmic_partition/out/results.json
+  Values: 22
+
+Running oct_alpha_3d...
+======================================================================
+  3D L1 OCTAHEDRON — Alpha Decomposition
+======================================================================
+
+  Three routes to the integer 3 in 1/alpha_tree = 3/sin^4(pi/8):
+    V/2 = vertex_count/2    = 3
+    C(D,2)                  = 3
+    D (dimension)            = 3
+
+    All three routes agree?   PASS
+
+  Vertex-based 1/alpha:
+    V / (2*sin^4(pi/8))     = 139.882250
+    == tree value?            PASS
+
+  Vertex-based correction:
+    1 - 1/(V+1)^2           = 0.97959183
+    == 48/49?                 PASS
+
+  Corrected 1/alpha:
+    V/(2*sin4) * (1-1/(V+1)^2) = 137.027511
+    CODATA                      = 137.036
+    Miss                        = -0.0061 %
+    Within 0.01%?              PASS
+
+  Net beta power in 1/alpha = 1
+
+  PASS: 4
+======================================================================
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-73-2026/code/data_vdr_1/exp/oct_alpha_3d/out/results.json
+  Values: 16
+
+Running oct_cancellation_21...
+======================================================================
+  3D L1 OCTAHEDRON — Cancellation Ratio C(7,2) = 21
+======================================================================
+
+  Measured leakage ratio A2->A3 = 21.67
+
+  Candidates from octahedron:
+    C(V+1, 2) = C(7,2) = 21   miss = -3.09 %
+    C(V, 2)   = C(6,2) = 15   miss = -30.77 %
+    C(F, 2)   = C(8,2) = 28   miss = 29.21 %
+    Edges             = 12   miss = -44.62 %
+
+    C(7,2) = 21 within 5% of measured?   PASS
+    C(6,2) = 15 worse than C(7,2)?        PASS
+    C(8,2) = 28 worse than C(7,2)?        PASS
+    Edges = 12 worse than C(7,2)?         PASS
+
+  Vertex/ceiling consistency:
+    Vertex-based == ceiling-based?        PASS
+
+  PASS: 5
+======================================================================
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-73-2026/code/data_vdr_1/exp/oct_cancellation_21/out/results.json
+  Values: 18
+
+Program complete.

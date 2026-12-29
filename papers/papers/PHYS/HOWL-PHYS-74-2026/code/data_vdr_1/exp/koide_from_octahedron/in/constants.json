@@ -1,0 +1,19 @@
+{
+  "data": {
+    "dimension": {"v": 3, "d": 1, "r": 0},
+    "mass_electron_mev": {"v": 51099895, "d": 100000000, "r": 0},
+    "mass_muon_mev": {"v": 1056583755, "d": 10000000, "r": 0},
+    "mass_tau_mev": {"v": 177686, "d": 100, "r": 0},
+    "koide_target": {"v": 2, "d": 3, "r": 0},
+    "amplitude_target": {"v": 2, "d": 1, "r": 0},
+    "theta_target": {"v": 2, "d": 9, "r": 0},
+    "ea_si_b": {"v": 45, "d": 1, "r": 0},
+    "ea_si_al": {"v": 67, "d": 1, "r": 0},
+    "ea_si_ga": {"v": 72, "d": 1, "r": 0}
+  },
+  "import": {
+    "pi_num": {"exp": "codata", "type": "out", "name": "pi_num"},
+    "beta": {"exp": "codata", "type": "out", "name": "beta"},
+    "vertex_count": {"exp": "oct_vertex_ceiling", "type": "out", "name": "vertex_count"}
+  }
+}

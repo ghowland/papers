@@ -1,0 +1,43 @@
+{
+  "data": {
+    "electron_nmax": {"v": 2, "d": 1, "r": 0},
+    "muon_nmax": {"v": 2, "d": 1, "r": 0},
+    "tau_nmax": {"v": 2, "d": 1, "r": 0},
+    "neutrino_nmax": {"v": 1, "d": 1, "r": 0},
+    "up_nmax": {"v": 3, "d": 1, "r": 0},
+    "down_nmax": {"v": 3, "d": 1, "r": 0},
+    "strange_nmax": {"v": 3, "d": 1, "r": 0},
+    "charm_nmax": {"v": 3, "d": 1, "r": 0},
+    "bottom_nmax": {"v": 3, "d": 1, "r": 0},
+    "top_nmax": {"v": 3, "d": 1, "r": 0},
+    "photon_nmax": {"v": 1, "d": 1, "r": 0},
+    "gluon_nmax": {"v": 3, "d": 1, "r": 0},
+    "w_nmax": {"v": 2, "d": 1, "r": 0},
+    "z_nmax": {"v": 2, "d": 1, "r": 0},
+    "higgs_nmax": {"v": 2, "d": 1, "r": 0}
+  },
+  "import": {
+    "ceiling": {"exp": "codata", "type": "in", "name": "ceiling"},
+    "e_channel": {"exp": "codata", "type": "in", "name": "e_channel_num"},
+    "r_budget": {"exp": "codata", "type": "in", "name": "r_budget"},
+    "cost_u1": {"exp": "codata", "type": "in", "name": "cost_u1"},
+    "cost_su2": {"exp": "codata", "type": "in", "name": "cost_su2"},
+    "cost_su3": {"exp": "codata", "type": "in", "name": "cost_su3"},
+    "partition_3": {"exp": "codata", "type": "in", "name": "partition_3"},
+    "partition_2": {"exp": "codata", "type": "in", "name": "partition_2"},
+    "partition_1": {"exp": "codata", "type": "in", "name": "partition_1"},
+    "beta": {"exp": "codata", "type": "in", "name": "beta"},
+    "mass_electron": {"exp": "codata", "type": "in", "name": "mass_electron"},
+    "mass_muon": {"exp": "codata", "type": "in", "name": "mass_muon"},
+    "mass_tau": {"exp": "codata", "type": "in", "name": "mass_tau"},
+    "mass_up": {"exp": "codata", "type": "in", "name": "mass_up"},
+    "mass_down": {"exp": "codata", "type": "in", "name": "mass_down"},
+    "mass_strange": {"exp": "codata", "type": "in", "name": "mass_strange"},
+    "mass_charm": {"exp": "codata", "type": "in", "name": "mass_charm"},
+    "mass_bottom": {"exp": "codata", "type": "in", "name": "mass_bottom"},
+    "mass_top": {"exp": "codata", "type": "in", "name": "mass_top"},
+    "mass_w": {"exp": "codata", "type": "in", "name": "mass_w"},
+    "mass_z": {"exp": "codata", "type": "in", "name": "mass_z"},
+    "mass_higgs": {"exp": "codata", "type": "in", "name": "mass_higgs"}
+  }
+}

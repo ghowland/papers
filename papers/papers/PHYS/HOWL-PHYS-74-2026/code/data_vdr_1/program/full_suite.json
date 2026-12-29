@@ -1,0 +1,27 @@
+{
+  "name": "full_suite",
+  "description": "Full PCTRM VDR experiment suite — 20 experiments + validation",
+  "experiments": [
+    "codata",
+    "spherical_surplus",
+    "three_layer_a2",
+    "three_layer_a3",
+    "koide_filling",
+    "topology_moduli",
+    "zeta_subtraction",
+    "surplus_ratio_matrix",
+    "correction_48_49",
+    "toroidal_activation",
+    "cross_topology_ratios",
+    "channel_decomposition",
+    "moduli_from_pctrm",
+    "a4_toroidal",
+    "gauge_weighted_surplus",
+    "dag_moduli",
+    "mass_spectrum_scan",
+    "compound_semiconductors",
+    "si_bridge",
+    "full_matrix",
+    "validation"
+  ]
+}

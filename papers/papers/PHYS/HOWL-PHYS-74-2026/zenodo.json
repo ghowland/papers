@@ -1,0 +1,70 @@
+{
+  "title": "The 3D L1 Octahedron",
+  "upload_type": "publication",
+  "publication_type": "article",
+  "description": "[@HOWL-PHYS-72-2026] proves by exhaustion that the PCTRM substrate's hop arithmetic is uniquely L1-equivalent (square-equivalent). This paper extends the result from 2D to 3D. The 3D L1 unit ball is the regular octahedron (cross-polytope), with vertices at (\u00b11,0,0), (0,\u00b11,0), (0,0,\u00b11). Its combinatorial properties \u2014 6 vertices, 8 faces, 12 edges, 3 axis-aligned square cross-sections \u2014 reproduce every structural number in the PCTRM framework.\n\nThe vertex count 2D = 6 equals the channel ceiling from the CKW tangle budget. The face count 2^D = 8 equals the L1 circumference from the MATH-11 foundation integral. The cross-section count C(D,2) = 3 equals the gauge index N_max, the partition part count, and the spatial dimension D. The vertex-plus-hierarchy count V+1 = 7 produces the 48/49 correction to the fine-structure constant through (V+1)\u00b2 = 49. The pairwise count C(V+1,2) = 21 matches the QED cancellation ratio at 3.09%.\n\nThe 3D octahedral structure generates predictions at the CODATA observable level. The proton lattice factor C = vertex_count \u00d7 \u03b2 = 6\u03b2 = 3\u03c0/2 = 4.712 matches the BMW lattice determination 4.7 \u00b1 0.5 at 0.025\u03c3. The QCD string tension ratio = face_count \u00d7 \u03b2 / D = 8\u03b2/3 = 2\u03c0/3 = 2.094 matches measurement at 0.04%. The dark matter density fraction \u03a9_DM = \u03b2/D = \u03c0/12 = 0.2618 matches Planck at 0.37\u03c3. Each cross-section of the octahedron carries the 2D \u03b2 = \u03c0/4 proven in PHYS-72, connecting the hop arithmetic to the 3D physics through the cross-polytope geometry.\n\nSeven VDR exact-arithmetic experiments (117 outputs) confirm all results: 27 exact matches and 5 observational matches within stated tolerances (32/32 total). One error in prior work is corrected: 8\u03c0 = 32\u03b2 (not 32\u03b2\u00b2 as stated in some MATH-11 tables).",
+  "version": "1.0",
+  "publication_date": "2026-04",
+  "access_right": "open",
+  "license": "CC0-1.0",
+  "keywords": [
+    "HOWL framework",
+    "howland archive",
+    "physics"
+  ],
+  "notes": "HOWL ARCHIVE PAPER - Registry ID: HOWL-PHYS-73-2026.\n\nDependencies: HOWL Foundation Only.\n\n",
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/ghowland/papers/tree/main/papers/papers/papers/PHYS/HOWL-PHYS-73-2026",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Howland, Geoffrey",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0009-7752-341X"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Howland, Geoffrey",
+      "type": "ContactPerson",
+      "affiliation": "Independent Researcher"
+    },
+    {
+      "name": "Claude Opus 4.6",
+      "type": "Researcher",
+      "affiliation": "Anthropic PBC"
+    }
+  ],
+  "communities": [
+    {
+      "identifier": "zenodo"
+    },
+    {
+      "identifier": "howland-archive"
+    }
+  ],
+  "subjects": [
+    {
+      "term": "Computer Science",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh89003285",
+      "scheme": "url"
+    },
+    {
+      "term": "Information Theory",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh85066288",
+      "scheme": "url"
+    },
+    {
+      "term": "Philosophy of Science",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh85101258",
+      "scheme": "url"
+    }
+  ],
+  "language": "eng",
+  "method": "Dependencies: HOWL Foundation Only.\n\n"
+}
