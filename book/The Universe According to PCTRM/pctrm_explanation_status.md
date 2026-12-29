@@ -105,9 +105,49 @@ The framework has been tested against 105 specific predictions across six paper 
 
 PCTRM is designed to match all Standard Model observables and all established rules — the Born rule, Bell inequalities, CPT symmetry, Lorentz invariance, gauge invariance, unitarity. It does match them. Each match is verified by exact arithmetic, not by curve fitting, not by parameter adjustment, and not by approximation. The framework has zero free parameters to adjust.
 
-The one committed prediction that differs from the Standard Model expectation is N_eff = 2.71 (the effective number of neutrino species), against the standard prediction of 3.044. This prediction is testable by the CMB-S4 experiment (expected 2028–2030) at greater than 10σ significance if the standard value is confirmed. This is the framework's primary falsification target.
+The committed prediction that most directly separates the framework from the Standard Model expectation is N_eff = 2.71 (the effective number of neutrino species), against the standard prediction of 3.044. This prediction is testable by the CMB-S4 experiment (expected 2028–2030) at greater than 10σ significance if the standard value is confirmed.
 
-### 0.8 — What This Book Does
+However, N_eff is not the only falsification target. Every derived quantity in the framework is a falsification target. If any future measurement moves outside the framework's stated tolerance for that quantity, the derivation chain that produced it is broken. The framework has no free parameters to adjust and no mechanism for absorbing a discrepancy. A single confirmed miss kills the specific derivation chain, and because the chains share a common root, a miss in one chain constrains or kills others.
+
+The seven immediate kill shots — detection of a fourth gauge force, observation of proton decay, direct detection of dark matter particles, detection of an axion, a quantum gate operating below sin²(π/8), confirmation of N_eff = 3.044 ± 0.03, or measured variation of 1/α₂ exceeding 1% — would each invalidate a core structural claim. Beyond these, every entry in the 105-prediction table of Appendix C is a standing falsification target. Every VDR battery test is a standing falsification target. Every match to CODATA, Planck, PDG, or BMW data is a standing falsification target. The framework presents hundreds of opportunities to be proven wrong, and it has survived all of them so far.
+
+### 0.8 — The Domains
+
+The qualification "sub-Standard-Model" requires that the framework operate across every domain the Standard Model covers. PCTRM does. The 105 confirmed predictions span the following domains:
+
+**Gauge field theory.** The gauge group SU(3)×SU(2)×U(1), all three gauge indices, all three coupling costs, the channel ceiling, gauge saturation, and proton stability.
+
+**Quantum electrodynamics.** The fine-structure constant to 0.006%, the three-layer QED decomposition through four loops, the electron anomalous magnetic moment series inversion, and the cross-topology ratio of Laporta master integrals.
+
+**Electroweak theory.** The weak mixing angle, the SU(2) coupling constant to 0.011%, the K mirror symmetry, the K ordering across all three gauge groups, and the Cabibbo hypercharge.
+
+**Strong interaction physics.** The string tension ratio to 0.04%, the proton lattice factor to 0.025σ of the BMW result, confinement from dimensional match, and the one-loop beta coefficients.
+
+**Particle physics.** Per-particle spatial resolution for every SM particle, the parity-dimension correlation, the photon's two polarisation states from D = 2, and the confinement criterion distinguishing free from confined gauge bosons.
+
+**Lepton mass spectrum.** The Koide relation K = 2/3 to 9 ppm, the lepton mass ratios m_μ/m_e and m_τ/m_e to 0.007%, and the Koide parameters a² = 2 and θ = 2/9 from D = 3.
+
+**General relativity.** The D/K classification of 18 classical GR tests, the GPS time dilation decomposition to 0.36%, gravitational time dilation as 1/γ, and the sector splitting formula connecting gauge beta coefficients to gravitational potential.
+
+**Special relativity.** The speed of light as an arithmetic identity, the Higgs partition v_lat² + v_hier² = 1, and the Lorentz factor γ = E/m.
+
+**Cosmology.** All three density parameters (baryonic, dark matter, dark energy) to within 0.37σ of Planck, the dark-matter-to-baryon ratio to 0.72%, the H₀ tension ratio 12/11, primordial deuterium abundance to 0.14%, and primordial helium abundance to 1.5%.
+
+**Quantum mechanics.** The Born rule from round-trip metric closure and Gleason's theorem, Bell inequalities from the CKW tangle bound, measurement as environmental channel-merger (one dynamics, no collapse postulate), and the sub-quantum floor limiting quantum gate fidelity.
+
+**Quantum computation.** The minimum tangle per quantum gate sin²(π/8), the ceiling limitation on simultaneous entanglement, and the predicted Shor scaling limit from gate floor accumulation.
+
+**Thermodynamics.** The arrow of time from counting irreversibility, the Stefan-Boltzmann law's β power = D + 2 = 5, and entropy increase from tick-counting monotonicity.
+
+**Nuclear physics.** Proton stability from ceiling saturation, the strong CP parameter θ_QCD = 0 from substrate ground state symmetry, and nuclear binding from residual strong channel mechanics.
+
+**Atomic and molecular physics.** Atomic shell structure from channel hierarchy, chemical bonding from shared channel patterns, and the periodic table from ceiling-constrained electron configurations.
+
+**Metrology.** The speed of light in SI units to 0.0%, and the framework for deriving the complete CODATA table from substrate inputs (Phase 9 of the derivation priority).
+
+No other sub-Standard-Model framework operates across all of these domains simultaneously. Most beyond-Standard-Model frameworks operate in one or two. The breadth of domain coverage from a single root with zero free parameters is the framework's principal structural claim.
+
+### 0.9 — What This Book Does
 
 This book explains all of physics through the PCTRM framework. Every chapter builds on the previous chapters. Every derivation traces back to the five primitives and β = π/4. No prior knowledge of physics is assumed beyond basic algebra and geometry.
 
