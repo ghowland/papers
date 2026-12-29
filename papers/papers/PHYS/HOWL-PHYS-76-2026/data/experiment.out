@@ -380,3 +380,536 @@ Running sensitivity_forecast...
   Values: 26
 
 Program complete.
+Running program: PHYS-76b Viable Kappa Candidates with Laporta Moduli
+  Test alpha^3, alpha^2*(1-k83), alpha^2*(1-k81) against EEP bounds and compute detection sigma for Th-229 and Cs clock pairs at three altitudes.
+  5 experiments
+
+Running codata...
+======================================================================
+  CODATA CONSTANTS VAULT
+  117 constants loaded
+======================================================================
+  a1_schwinger                                       0.5
+  a2_pi2_coeff                                       0.08333333333
+  a2_pi2ln2_coeff                                    -0.5
+  a2_rational                                        1.368055556
+  a2_z3_coeff                                        0.75
+  a3_li4_coeff                                       33.33333333
+  a3_pi2_coeff                                       21.11234568
+  a3_pi2ln2_coeff                                    -33.11111111
+  a3_pi2z3_coeff                                     1.152777778
+  a3_pi4_coeff                                       -0.1106481481
+  a3_rational                                        5.451195988
+  a3_z3_coeff                                        7.722222222
+  a3_z5_coeff                                        -8.958333333
+  a4_shift_ppb                                       -48.076
+  a4_total                                           -1.912245765
+  a4_vs_harvard_ratio                                42.822
+  alpha_inv_codata                                   137.0359992
+  alpha_tree_inv_3_over_sin4                         139.88225
+  bandgap_diamond                                    5470
+  bandgap_gaas                                       1424
+  bandgap_gan                                        3400
+  bandgap_ge                                         660
+  bandgap_inp                                        1344
+  bandgap_si                                         1120
+  bandgap_sic4h                                      3260
+  beta                                               0.7853981634
+  beta_squared                                       0.6168502751
+  ceiling                                            6
+  ceiling_plus_one                                   7
+  correction_48_49                                   0.9795918367
+  cost_su2                                           0.5
+  cost_su3                                           0.8535533906
+  cost_u1                                            0.1464466094
+  e_channel_num                                      0.1591549431
+  ea_si_al                                           67
+  ea_si_as                                           54
+  ea_si_b                                            45
+  ea_si_bi                                           69
+  ea_si_ga                                           72
+  ea_si_in                                           155
+  ea_si_n_deep                                       189
+  ea_si_n_shallow                                    17
+  ea_si_o_thermal                                    70
+  ea_si_p                                            45
+  ea_si_sb                                           43
+  ea_si_se                                           250
+  effmass_si_cb_electron                             1.08
+  effmass_si_vb_heavy_hole                           0.537
+  k81_extracted                                      0.9999937804
+  k81_spread_ppb                                     167
+  k83_extracted                                      0.997130312
+  k83_spread_ppm                                     25
+  koide_two_thirds                                   0.6666666667
+  laporta_c81a_magnitude                             116.6945858
+  laporta_c81b_magnitude                             8.748320324
+  laporta_c81c_magnitude                             0.2360852771
+  laporta_c83a_magnitude                             2.771191986
+  laporta_c83b_magnitude                             0.8078473533
+  laporta_c83c_magnitude                             0.4347026185
+  ln2                                                0.6931471806
+  mass_bottom                                        4180
+  mass_charm                                         1270
+  mass_down                                          4.67
+  mass_electron                                      0.51099895
+  mass_higgs                                         125250
+  mass_muon                                          105.6583755
+  mass_neutron                                       939.5654205
+  mass_pion_0                                        134.9768
+  mass_pion_pm                                       139.57039
+  mass_proton                                        938.2720882
+  mass_ratio_sq_muon_electron                        42753.123
+  mass_strange                                       93.4
+  mass_tau                                           1776.86
+  mass_top                                           172300
+  mass_up                                            2.16
+  mass_w                                             80377
+  mass_z                                             91187.6
+  partition_1                                        1
+  partition_2                                        2
+  partition_3                                        3
+  pi_cubed                                           31.00627668
+  pi_fourth                                          97.40909103
+  pi_num                                             3.141592654
+  pi_squared                                         9.869604401
+  r2_filling                                         0.7853981634
+  r3_filling                                         0.5235987756
+  r4_filling                                         0.3084251375
+  r_budget                                           1
+  rydberg_ev                                         13.60569
+  sensitivity_ratio_muon_electron                    1
+  sin2_pi8_num                                       0.1464466094
+  sin2_tw_tree                                       0.2265444015
+  sin4_pi8                                           0.02144660941
+  sqrt2_num                                          1.414213562
+  sub_c81a_form_pq_num                               5.4
+  sub_c81a_zeta_int                                  2
+  sub_c81a_zeta_type                                 3
+  sub_c81b_form_pq_num                               -0.04
+  sub_c81b_zeta_int                                  -5
+  sub_c81b_zeta_type                                 5
+  sub_c81c_form_pq_num                               0.2608695652
+  sub_c81c_zeta_int                                  2
+  sub_c81c_zeta_type                                 5
+  sub_c83a_form_pq_num                               -0.1666666667
+  sub_c83a_zeta_int                                  -3
+  sub_c83a_zeta_type                                 3
+  sub_c83b_form_pq_num                               1.260869565
+  sub_c83b_zeta_int                                  4
+  sub_c83b_zeta_type                                 3
+  sub_c83c_form_pq_num                               -0.04
+  sub_c83c_zeta_int                                  -2
+  sub_c83c_zeta_type                                 5
+  toroidal_scaling_muon                              2304.006
+  two_pi_num                                         6.283185307
+  two_rydberg_ev                                     27.21138
+  zeta3                                              1.202056903
+  zeta5                                              1.036927755
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-76-2026/code/data_vdr_1/exp/codata/out/results.json
+  Values: 117
+
+Running gauge_decomposition...
+======================================================================
+  GAUGE DECOMPOSITION — Clock Transition Sector Weights
+======================================================================
+
+  Beta coefficients:
+    b1(U1)  = 4.1000
+    b2(SU2) = -3.1666
+    b3(SU3) = -7
+
+  Electronic transitions (H 1S-2S, Sr, Yb, Al+):
+    h_1s2s: w1=1 w2=0 w3=0  delta_beta=4.1000
+    sr: w1=1 w2=0 w3=0  delta_beta=4.1000
+    yb: w1=1 w2=0 w3=0  delta_beta=4.1000
+    al: w1=1 w2=0 w3=0  delta_beta=4.1000
+
+  All electronic delta_beta equal?  PASS
+  Splitting between electronic pairs = 0?  PASS
+
+  Result: electronic clocks cannot test sector splitting
+  against each other. Only nuclear transitions (Cs, Th-229)
+  produce nonzero differential splitting vs electronic clocks.
+
+  PASS: 2
+======================================================================
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-76-2026/code/data_vdr_1/exp/gauge_decomposition/out/results.json
+  Values: 23
+
+Running nuclear_gauge_fractions...
+======================================================================
+  NUCLEAR GAUGE FRACTIONS — Cs Hyperfine and Th-229
+======================================================================
+
+  Proton magnetic moment decomposition:
+    Anomalous fraction = 0.6419
+    Dirac fraction     = 0.3580
+
+  Caesium hyperfine (alpha^4 * mu_I):
+    w1(U1)  = 0.871611
+    w2(SU2) = 0
+    w3(SU3) = 0.128388
+    Closure = PASS
+    delta_beta(Cs) = 2.674887
+
+  Thorium-229 nuclear isomer:
+    w1(U1)  = 0.100000
+    w2(SU2) = 0
+    w3(SU3) = 0.900000
+    Closure = PASS
+    delta_beta(Th-229) = -5.890000
+
+  Spread (Cs - Th229) = 8.564887
+  Spread nonzero?  PASS
+
+  PASS: 3
+======================================================================
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-76-2026/code/data_vdr_1/exp/nuclear_gauge_fractions/out/results.json
+  Values: 16
+
+Running eep_violation_check...
+======================================================================
+  EEP VIOLATION CHECK — Existing Constraints on Kappa
+======================================================================
+
+  h_1s2s vs cs:
+    |delta_beta diff| = 1.425112
+    EEP limit         = 0.00020000
+    kappa_max         = 0.00014033
+    Status: CONSTRAINS
+
+  sr vs cs:
+    |delta_beta diff| = 1.425112
+    EEP limit         = 0.00000100
+    kappa_max         = 0.00000070
+    Status: CONSTRAINS
+
+  yb vs sr:
+    |delta_beta diff| = 0
+    EEP limit         = 0.00000050
+    Status: SKIP (zero diff)
+
+  Has constraining pair?  PASS
+  Tightest bound: kappa < 0.00000070
+  From pair: sr vs cs
+
+  Theory survives existing constraints?  PASS
+
+  PASS: 2
+======================================================================
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-76-2026/code/data_vdr_1/exp/eep_violation_check/out/results.json
+  Values: 18
+
+Running kappa_viable...
+======================================================================
+  VIABLE KAPPA CANDIDATES — Laporta-Connected Predictions
+======================================================================
+
+  Components:
+    alpha         = 0.0072973525
+    alpha^2       = 0.0000532513
+    alpha^3       = 0.0000003885
+    1 - k_83      = 0.0028696880
+    1 - k_81      = 0.0000062195
+    kappa_max     = 0.0000007016
+
+  Candidates vs kappa_max:
+  Expression              Value            Survives    Margin    
+  --------------------------------------------------------------
+  alpha^3                 0.0000003885     PASS        1.80x     
+  alpha^2 (1-k83)         0.0000001528     PASS        4.59x     
+  alpha^2 (1-k81)         0.0000000003     PASS        2118.65x  
+
+  Key pair delta_beta differences:
+    Th-229 vs Sr: 9.990000
+    Cs vs Sr:     1.425112
+
+  Gravitational potentials:
+    Skytree:  0.00000000000004911793
+    Mountain: 0.00000000000032745291
+    ISS:      0.00000000070000000000
+
+  Predicted sigma count (signal / optical precision):
+
+  kappa = alpha^3:
+  Pair          Skytree          Mountain         ISS            
+  ------------------------------------------------------------
+  th_sr         0.1906           1.2711           2717.4371      
+  cs_sr         0.0272           0.1813           387.6529       
+  Detectable (>5 sigma anywhere)?  PASS
+  Best sigma: 2717.4371
+
+  kappa = alpha^2 (1-k83):
+  Pair          Skytree          Mountain         ISS            
+  ------------------------------------------------------------
+  th_sr         0.0749           0.4998           1068.6337      
+  cs_sr         0.0106           0.0713           152.4447       
+  Detectable (>5 sigma anywhere)?  PASS
+  Best sigma: 1068.6337
+
+  kappa = alpha^2 (1-k81):
+  Pair          Skytree          Mountain         ISS            
+  ------------------------------------------------------------
+  th_sr         0.0001           0.0010           2.3160         
+  cs_sr         0.0000           0.0001           0.3303         
+  Detectable (>5 sigma anywhere)?  FAIL
+  Best sigma: 2.3160
+
+  PASS: 5  FAIL: 1
+======================================================================
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-76-2026/code/data_vdr_1/exp/kappa_viable/out/results.json
+  Values: 65
+
+Program complete.
+
+Running program: PHYS-76c Null Redshift Test Against Published Data
+  Compare PCTRM sector splitting kappa candidates against Ashby-Parker-Patla (2018) H vs Cs null redshift measurement. Test whether alpha^2*(1-k83) matches the central value.
+  4 experiments
+
+Running codata...
+======================================================================
+  CODATA CONSTANTS VAULT
+  117 constants loaded
+======================================================================
+  a1_schwinger                                       0.5
+  a2_pi2_coeff                                       0.08333333333
+  a2_pi2ln2_coeff                                    -0.5
+  a2_rational                                        1.368055556
+  a2_z3_coeff                                        0.75
+  a3_li4_coeff                                       33.33333333
+  a3_pi2_coeff                                       21.11234568
+  a3_pi2ln2_coeff                                    -33.11111111
+  a3_pi2z3_coeff                                     1.152777778
+  a3_pi4_coeff                                       -0.1106481481
+  a3_rational                                        5.451195988
+  a3_z3_coeff                                        7.722222222
+  a3_z5_coeff                                        -8.958333333
+  a4_shift_ppb                                       -48.076
+  a4_total                                           -1.912245765
+  a4_vs_harvard_ratio                                42.822
+  alpha_inv_codata                                   137.0359992
+  alpha_tree_inv_3_over_sin4                         139.88225
+  bandgap_diamond                                    5470
+  bandgap_gaas                                       1424
+  bandgap_gan                                        3400
+  bandgap_ge                                         660
+  bandgap_inp                                        1344
+  bandgap_si                                         1120
+  bandgap_sic4h                                      3260
+  beta                                               0.7853981634
+  beta_squared                                       0.6168502751
+  ceiling                                            6
+  ceiling_plus_one                                   7
+  correction_48_49                                   0.9795918367
+  cost_su2                                           0.5
+  cost_su3                                           0.8535533906
+  cost_u1                                            0.1464466094
+  e_channel_num                                      0.1591549431
+  ea_si_al                                           67
+  ea_si_as                                           54
+  ea_si_b                                            45
+  ea_si_bi                                           69
+  ea_si_ga                                           72
+  ea_si_in                                           155
+  ea_si_n_deep                                       189
+  ea_si_n_shallow                                    17
+  ea_si_o_thermal                                    70
+  ea_si_p                                            45
+  ea_si_sb                                           43
+  ea_si_se                                           250
+  effmass_si_cb_electron                             1.08
+  effmass_si_vb_heavy_hole                           0.537
+  k81_extracted                                      0.9999937804
+  k81_spread_ppb                                     167
+  k83_extracted                                      0.997130312
+  k83_spread_ppm                                     25
+  koide_two_thirds                                   0.6666666667
+  laporta_c81a_magnitude                             116.6945858
+  laporta_c81b_magnitude                             8.748320324
+  laporta_c81c_magnitude                             0.2360852771
+  laporta_c83a_magnitude                             2.771191986
+  laporta_c83b_magnitude                             0.8078473533
+  laporta_c83c_magnitude                             0.4347026185
+  ln2                                                0.6931471806
+  mass_bottom                                        4180
+  mass_charm                                         1270
+  mass_down                                          4.67
+  mass_electron                                      0.51099895
+  mass_higgs                                         125250
+  mass_muon                                          105.6583755
+  mass_neutron                                       939.5654205
+  mass_pion_0                                        134.9768
+  mass_pion_pm                                       139.57039
+  mass_proton                                        938.2720882
+  mass_ratio_sq_muon_electron                        42753.123
+  mass_strange                                       93.4
+  mass_tau                                           1776.86
+  mass_top                                           172300
+  mass_up                                            2.16
+  mass_w                                             80377
+  mass_z                                             91187.6
+  partition_1                                        1
+  partition_2                                        2
+  partition_3                                        3
+  pi_cubed                                           31.00627668
+  pi_fourth                                          97.40909103
+  pi_num                                             3.141592654
+  pi_squared                                         9.869604401
+  r2_filling                                         0.7853981634
+  r3_filling                                         0.5235987756
+  r4_filling                                         0.3084251375
+  r_budget                                           1
+  rydberg_ev                                         13.60569
+  sensitivity_ratio_muon_electron                    1
+  sin2_pi8_num                                       0.1464466094
+  sin2_tw_tree                                       0.2265444015
+  sin4_pi8                                           0.02144660941
+  sqrt2_num                                          1.414213562
+  sub_c81a_form_pq_num                               5.4
+  sub_c81a_zeta_int                                  2
+  sub_c81a_zeta_type                                 3
+  sub_c81b_form_pq_num                               -0.04
+  sub_c81b_zeta_int                                  -5
+  sub_c81b_zeta_type                                 5
+  sub_c81c_form_pq_num                               0.2608695652
+  sub_c81c_zeta_int                                  2
+  sub_c81c_zeta_type                                 5
+  sub_c83a_form_pq_num                               -0.1666666667
+  sub_c83a_zeta_int                                  -3
+  sub_c83a_zeta_type                                 3
+  sub_c83b_form_pq_num                               1.260869565
+  sub_c83b_zeta_int                                  4
+  sub_c83b_zeta_type                                 3
+  sub_c83c_form_pq_num                               -0.04
+  sub_c83c_zeta_int                                  -2
+  sub_c83c_zeta_type                                 5
+  toroidal_scaling_muon                              2304.006
+  two_pi_num                                         6.283185307
+  two_rydberg_ev                                     27.21138
+  zeta3                                              1.202056903
+  zeta5                                              1.036927755
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-76-2026/code/data_vdr_1/exp/codata/out/results.json
+  Values: 117
+
+Running gauge_decomposition...
+======================================================================
+  GAUGE DECOMPOSITION — Clock Transition Sector Weights
+======================================================================
+
+  Beta coefficients:
+    b1(U1)  = 4.1000
+    b2(SU2) = -3.1666
+    b3(SU3) = -7
+
+  Electronic transitions (H 1S-2S, Sr, Yb, Al+):
+    h_1s2s: w1=1 w2=0 w3=0  delta_beta=4.1000
+    sr: w1=1 w2=0 w3=0  delta_beta=4.1000
+    yb: w1=1 w2=0 w3=0  delta_beta=4.1000
+    al: w1=1 w2=0 w3=0  delta_beta=4.1000
+
+  All electronic delta_beta equal?  PASS
+  Splitting between electronic pairs = 0?  PASS
+
+  Result: electronic clocks cannot test sector splitting
+  against each other. Only nuclear transitions (Cs, Th-229)
+  produce nonzero differential splitting vs electronic clocks.
+
+  PASS: 2
+======================================================================
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-76-2026/code/data_vdr_1/exp/gauge_decomposition/out/results.json
+  Values: 23
+
+Running nuclear_gauge_fractions...
+======================================================================
+  NUCLEAR GAUGE FRACTIONS — Cs Hyperfine and Th-229
+======================================================================
+
+  Proton magnetic moment decomposition:
+    Anomalous fraction = 0.6419
+    Dirac fraction     = 0.3580
+
+  Caesium hyperfine (alpha^4 * mu_I):
+    w1(U1)  = 0.871611
+    w2(SU2) = 0
+    w3(SU3) = 0.128388
+    Closure = PASS
+    delta_beta(Cs) = 2.674887
+
+  Thorium-229 nuclear isomer:
+    w1(U1)  = 0.100000
+    w2(SU2) = 0
+    w3(SU3) = 0.900000
+    Closure = PASS
+    delta_beta(Th-229) = -5.890000
+
+  Spread (Cs - Th229) = 8.564887
+  Spread nonzero?  PASS
+
+  PASS: 3
+======================================================================
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-76-2026/code/data_vdr_1/exp/nuclear_gauge_fractions/out/results.json
+  Values: 16
+
+Running null_redshift_codata...
+======================================================================
+  NULL REDSHIFT TEST — Ashby-Parker-Patla vs PCTRM
+======================================================================
+
+  Published measurement (Nature Physics 2018):
+    H maser vs Cs fountain at NIST Boulder
+    Annual solar modulation, delta_phi/c^2 = 3.3e-10
+    delta_beta(H,Cs) = (2.20 +/- 2.50) x 10^-7
+
+  PCTRM gauge decomposition:
+    delta_beta(H)  = 4.1000 (purely EM)
+    delta_beta(Cs) = 2.6748 (87% EM, 13% QCD)
+    |db_H - db_Cs| = 1.425112
+
+  Part A: Kappa extracted from Ashby central value
+    kappa = delta_beta_meas / |db_H - db_Cs|
+    kappa = 0.0000001543
+    sigma = 0.0000001754
+    1-sigma range: [-0.0000000210, 0.0000003297]
+
+  Part B: PCTRM candidates vs extracted kappa
+  Candidate               Value            Miss%       Within 1σ   N sigma   
+  ------------------------------------------------------------------------
+  alpha^3                 0.0000003885     151.7227    FAIL        1.3351    
+  alpha^2(1-k83)          0.0000001528     -1.0099     PASS        0.0088    
+  alpha^2(1-k81)          0.0000000003     -99.7854    PASS        0.8781    
+
+  Part C: Predicted delta_beta for each candidate
+    alpha^3: delta_beta = 0.0000005537
+    alpha^2(1-k83): delta_beta = 0.0000002177
+    alpha^2(1-k81): delta_beta = 0.0000000004
+    Measured:               0.0000002200 +/- 0.0000002500
+
+  Part D: Rb vs Cs cross-check (SYRTE)
+    Measured: (7.40 +/- 6.50) x 10^-7
+    Consistent with zero (both hyperfine)?  FAIL
+    (Expected: Rb and Cs have similar gauge content,
+     so their splitting should be near zero)
+
+  Part E: Forward prediction for Th-229 vs Sr
+    |db_Th - db_Sr| = 9.990000
+    alpha^3: annual delta_beta = 0.0000038820
+    alpha^3: freq modulation   = 0.00000000000000128107
+    alpha^2(1-k83): annual delta_beta = 0.0000015266
+    alpha^2(1-k83): freq modulation   = 0.00000000000000050378
+
+  PASS: 2  FAIL: 2
+======================================================================
+
+  Output: /mnt/c/Users/Geoff/work/papers/papers/papers/PHYS/HOWL-PHYS-76-2026/code/data_vdr_1/exp/null_redshift_codata/out/results.json
+  Values: 36
+
+Program complete.
