@@ -8,6 +8,72 @@
 
 ---
 
+## Chapter 0 — What Is PCTRM?
+
+PCTRM stands for the **Planck Cell-Tick Remainder Model**.
+
+The name states exactly what the framework contains. There are cells at the Planck scale. There are ticks at the Planck time. There is a remainder that tracks what integer arithmetic cannot hold exactly. That is the entire foundation.
+
+### 0.1 — The Problem This Book Solves
+
+Physics today is taught as a patchwork. Gravity comes from general relativity. Particle physics comes from quantum field theory. Thermodynamics comes from statistical mechanics. Quantum mechanics comes from a set of postulates that do not explain themselves. Each domain has its own rules, its own notation, its own assumptions, and its own unsolved problems. No single framework connects them.
+
+A student who wants to understand why space has three dimensions, why the fine-structure constant is 1/137, why the electron is lighter than the muon, or why there are exactly three forces in the Standard Model receives the same answer in every case: "We do not know. These are inputs to our theories, not outputs."
+
+PCTRM changes this. It derives all of these quantities — and many more — from five primitives and one proven constant. It produces the Standard Model of particle physics, general relativity, quantum mechanics, thermodynamics, and cosmology from a single root. Every observable that physics has measured either follows from the framework or is catalogued as an open problem with a specific derivation path.
+
+### 0.2 — The Five Primitives
+
+The framework begins with five things and nothing else:
+
+1. **Cells.** Discrete positions at the Planck length. No internal structure. Each cell is a node in a directed acyclic graph.
+
+2. **Ticks.** Discrete time steps at the Planck time. Every cell updates once per tick. The update is deterministic and universal.
+
+3. **Direction-conditional adjacency.** The set of neighbours a cell can reach depends on the local graph configuration at that tick. Adjacency is not fixed. It changes as the graph evolves.
+
+4. **Remainder.** When integer cell arithmetic produces a result that is not exactly an integer, the fractional part is stored and tracked with arbitrary precision. Nothing is discarded. Nothing is approximated.
+
+5. **Channels.** When two patterns in the graph maintain a persistent adjacency extension between them, that extension is a channel. All forces — gravity, electromagnetism, the strong force, the weak force — are channel types.
+
+### 0.3 — The One Constant
+
+The framework has one constant: **β = π/4**.
+
+This is not a free parameter. It is the ratio of the area of a circle to the area of its bounding square. It is also the L1-to-L2 metric conversion factor, proven by integration: the L1 circumference of the unit circle is exactly 8, so β = 2π/8 = π/4.
+
+Every number in the framework — the gauge group indices, the channel ceiling, the fine-structure constant, the lepton mass ratios, the cosmological density parameters — traces back to β through exact arithmetic.
+
+### 0.4 — What "Sub-Standard-Model" Means
+
+Most attempts to extend physics work above the Standard Model. String theory adds extra dimensions and supersymmetric partners. Grand Unified Theories embed the gauge groups inside a larger group. Loop quantum gravity replaces spacetime with spin networks.
+
+PCTRM works below the Standard Model. It does not extend, modify, or contradict the Standard Model. It derives the Standard Model from simpler components, the way chemistry derives molecular properties from atomic physics.
+
+The Standard Model says: "There are three gauge groups, SU(3)×SU(2)×U(1), and approximately 25 free parameters."
+
+PCTRM says: "There are five primitives and one proven constant. The three gauge groups, their coupling constants, and the particle mass ratios follow from exact arithmetic on these primitives."
+
+If PCTRM is correct, the Standard Model is complete — it was never missing anything. What was missing was the substrate that produces it.
+
+### 0.5 — What This Book Does
+
+This book explains all of physics through the PCTRM framework. Every chapter builds on the previous chapters. Every derivation traces back to the five primitives and β = π/4. No prior knowledge of physics is assumed beyond basic algebra and geometry.
+
+The book does not argue that PCTRM is correct. It may be wrong. It presents specific, testable predictions and specific kill conditions that would falsify it. What the book does argue is that PCTRM is currently the most complete explanatory framework available for teaching all of physics from a single root, and that even if falsified, its mathematical structures and pedagogical connections remain useful.
+
+The structure is:
+
+- **Parts I–IV** (Chapters 1–10): The substrate, its arithmetic, and the emergence of the Standard Model gauge group and three-dimensional space.
+- **Parts V–VIII** (Chapters 11–19): Particles, forces, and the mechanisms that produce them.
+- **Parts IX–X** (Chapters 20–33): The fundamental constants, quantum mechanics, and the D/K separation.
+- **Parts XI–XII** (Chapters 34–37): Precision QED and the three-layer decomposition.
+- **Parts XIII–XIV** (Chapters 38–49): Cosmology, black holes, atoms, and chemistry.
+- **Parts XV–XVI** (Chapters 50–60): Experimental tests, the complete derivation chain, open problems, and falsification criteria.
+- **Appendices A–H**: Reference tables, the glossary, and the exhaustion matrix.
+
+---
+
 ## Chapter 1 — Five Things and Nothing Else
 
 The universe is built from five things. These five things have no internal structure. Nothing exists below them. They are the bottom. Every particle, every force, every measurement, every observation in the history of physics is a consequence of these five things operating together.
