@@ -288,6 +288,7 @@
 | **[HOWL-PHYS-70-2026](papers/papers/PHYS/HOWL-PHYS-70-2026/manuscript.md)** | **Toroidal Doping Classification** | A Channel-Budget Tool for IC Engineers. |
 | **[HOWL-PHYS-71-2026](papers/papers/PHYS/HOWL-PHYS-71-2026/manuscript.md)** | **The Toroidal Probe Limitation on the Fine-Structure Constant** | Why Light Returns 98% of α: Remainder Overflow, Channel Geometry, and the D = 2 Photon. |
 | **[HOWL-PHYS-72-2026](papers/papers/PHYS/HOWL-PHYS-72-2026/manuscript.md)** | **Square-Equivalent Hop Arithmetic of the Planck Cell** | Exhaustive Proof that L1 is the Unique Metric Signature of the PCTRM Substrate. |
+| **[HOWL-PHYS-73-2026](papers/papers/PHYS/HOWL-PHYS-73-2026/manuscript.md)** | ** Planck Cell** | Substrate. |
 
 ---
 

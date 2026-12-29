@@ -1,0 +1,142 @@
+{
+  "min_cost_L1": {
+    "v": 146446609406726,
+    "d": 1000000000000000,
+    "r": 0
+  },
+  "min_cost_float_L1": 0.1464466094,
+  "ceiling_L1": {
+    "v": 6,
+    "d": 1,
+    "r": 0
+  },
+  "inv_min_cost_float_L1": 6.828427,
+  "match_ceiling_L1": "MATCH",
+  "alpha_tree_inv_L1": {
+    "v": 139882251,
+    "d": 1000000,
+    "r": 0
+  },
+  "correction_L1": {
+    "v": 48,
+    "d": 49,
+    "r": 0
+  },
+  "alpha_corrected_L1": {
+    "v": 137027511,
+    "d": 1000000,
+    "r": 0
+  },
+  "min_cost_L2": {
+    "v": 229848847065930,
+    "d": 1000000000000000,
+    "r": 0
+  },
+  "min_cost_float_L2": 0.2298488471,
+  "ceiling_L2": {
+    "v": 4,
+    "d": 1,
+    "r": 0
+  },
+  "inv_min_cost_float_L2": 4.350685,
+  "match_ceiling_L2": "MISMATCH",
+  "alpha_tree_inv_L2": {
+    "v": 56785388,
+    "d": 1000000,
+    "r": 0
+  },
+  "correction_L2": {
+    "v": 24,
+    "d": 25,
+    "r": 0
+  },
+  "alpha_corrected_L2": {
+    "v": 54513972,
+    "d": 1000000,
+    "r": 0
+  },
+  "min_cost_Linf": {
+    "v": 277992079836893,
+    "d": 1000000000000000,
+    "r": 0
+  },
+  "min_cost_float_Linf": 0.2779920798,
+  "ceiling_Linf": {
+    "v": 3,
+    "d": 1,
+    "r": 0
+  },
+  "inv_min_cost_float_Linf": 3.597225,
+  "match_ceiling_Linf": "MISMATCH",
+  "alpha_tree_inv_Linf": {
+    "v": 38820078,
+    "d": 1000000,
+    "r": 0
+  },
+  "correction_Linf": {
+    "v": 15,
+    "d": 16,
+    "r": 0
+  },
+  "alpha_corrected_Linf": {
+    "v": 36393824,
+    "d": 1000000,
+    "r": 0
+  },
+  "min_cost_hex": {
+    "v": 250000000000000,
+    "d": 1000000000000000,
+    "r": 0
+  },
+  "min_cost_float_hex": 0.25,
+  "ceiling_hex": {
+    "v": 4,
+    "d": 1,
+    "r": 0
+  },
+  "inv_min_cost_float_hex": 4.0,
+  "match_ceiling_hex": "MISMATCH",
+  "alpha_tree_inv_hex": {
+    "v": 48000000,
+    "d": 1000000,
+    "r": 0
+  },
+  "correction_hex": {
+    "v": 24,
+    "d": 25,
+    "r": 0
+  },
+  "alpha_corrected_hex": {
+    "v": 46080000,
+    "d": 1000000,
+    "r": 0
+  },
+  "min_cost_tri": {
+    "v": 250000000000000,
+    "d": 1000000000000000,
+    "r": 0
+  },
+  "min_cost_float_tri": 0.25,
+  "ceiling_tri": {
+    "v": 4,
+    "d": 1,
+    "r": 0
+  },
+  "inv_min_cost_float_tri": 4.0,
+  "match_ceiling_tri": "MISMATCH",
+  "alpha_tree_inv_tri": {
+    "v": 48000000,
+    "d": 1000000,
+    "r": 0
+  },
+  "correction_tri": {
+    "v": 24,
+    "d": 25,
+    "r": 0
+  },
+  "alpha_corrected_tri": {
+    "v": 46080000,
+    "d": 1000000,
+    "r": 0
+  }
+}

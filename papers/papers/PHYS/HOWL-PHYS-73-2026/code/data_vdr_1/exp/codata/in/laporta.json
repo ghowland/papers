@@ -1,0 +1,35 @@
+{
+  "data": {
+    "laporta_c81a_magnitude": {"v": 116694585791187, "d": 1000000000000, "r": 0},
+    "laporta_c81b_magnitude": {"v": 8748320323815, "d": 1000000000000, "r": 0},
+    "laporta_c81c_magnitude": {"v": 236085277120, "d": 1000000000000, "r": 0},
+    "laporta_c83a_magnitude": {"v": 2771191986146, "d": 1000000000000, "r": 0},
+    "laporta_c83b_magnitude": {"v": 807847353264, "d": 1000000000000, "r": 0},
+    "laporta_c83c_magnitude": {"v": 434702618544, "d": 1000000000000, "r": 0},
+    "k81_extracted": {"v": 999993780427, "d": 1000000000000, "r": 0},
+    "k83_extracted": {"v": 997130312, "d": 1000000000, "r": 0},
+    "k81_spread_ppb": {"v": 167, "d": 1, "r": 0},
+    "k83_spread_ppm": {"v": 25, "d": 1, "r": 0},
+    "zeta3": {"v": 1202056903159594, "d": 1000000000000000, "r": 0},
+    "zeta5": {"v": 1036927755143370, "d": 1000000000000000, "r": 0},
+    "sub_c81a_zeta_int": {"v": 2, "d": 1, "r": 0},
+    "sub_c81a_zeta_type": {"v": 3, "d": 1, "r": 0},
+    "sub_c81b_zeta_int": {"v": -5, "d": 1, "r": 0},
+    "sub_c81b_zeta_type": {"v": 5, "d": 1, "r": 0},
+    "sub_c81c_zeta_int": {"v": 2, "d": 1, "r": 0},
+    "sub_c81c_zeta_type": {"v": 5, "d": 1, "r": 0},
+    "sub_c83a_zeta_int": {"v": -3, "d": 1, "r": 0},
+    "sub_c83a_zeta_type": {"v": 3, "d": 1, "r": 0},
+    "sub_c83b_zeta_int": {"v": 4, "d": 1, "r": 0},
+    "sub_c83b_zeta_type": {"v": 3, "d": 1, "r": 0},
+    "sub_c83c_zeta_int": {"v": -2, "d": 1, "r": 0},
+    "sub_c83c_zeta_type": {"v": 5, "d": 1, "r": 0},
+    "sub_c81a_form_pq_num": {"v": 27, "d": 5, "r": 0},
+    "sub_c81b_form_pq_num": {"v": -1, "d": 25, "r": 0},
+    "sub_c81c_form_pq_num": {"v": 6, "d": 23, "r": 0},
+    "sub_c83a_form_pq_num": {"v": -1, "d": 6, "r": 0},
+    "sub_c83b_form_pq_num": {"v": 29, "d": 23, "r": 0},
+    "sub_c83c_form_pq_num": {"v": -1, "d": 25, "r": 0}
+  }
+}
+

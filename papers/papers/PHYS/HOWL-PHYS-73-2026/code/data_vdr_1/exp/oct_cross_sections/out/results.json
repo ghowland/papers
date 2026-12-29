@@ -1,0 +1,51 @@
+{
+  "cross_section_count": {
+    "v": 3,
+    "d": 1,
+    "r": 0
+  },
+  "diamond_area": {
+    "v": 2,
+    "d": 1,
+    "r": 0
+  },
+  "bounding_square_area": {
+    "v": 4,
+    "d": 1,
+    "r": 0
+  },
+  "diamond_to_bounding": {
+    "v": 1,
+    "d": 2,
+    "r": 0
+  },
+  "circle_area": {
+    "v": 314159265358979323846,
+    "d": 100000000000000000000,
+    "r": 0
+  },
+  "circle_to_bounding": {
+    "v": 157079632679489661923,
+    "d": 200000000000000000000,
+    "r": 0
+  },
+  "cross_count_eq_3": "MATCH",
+  "circle_ratio_miss_beta": {
+    "v": 1923,
+    "d": 1570796326794896600,
+    "r": 0
+  },
+  "circle_ratio_eq_beta": "MATCH",
+  "partition_part_count": {
+    "v": 3,
+    "d": 1,
+    "r": 0
+  },
+  "cross_eq_partition_parts": "MATCH",
+  "n_max": {
+    "v": 3,
+    "d": 1,
+    "r": 0
+  },
+  "cross_eq_n_max": "MATCH"
+}

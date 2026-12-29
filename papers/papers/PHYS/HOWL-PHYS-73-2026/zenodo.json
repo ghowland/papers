@@ -1,0 +1,70 @@
+{
+  "title": "Square-Equivalent Hop Arithmetic of the Planck Cell",
+  "upload_type": "publication",
+  "publication_type": "article",
+  "description": "The Planck Cell-Tick Remainder Model (PCTRM) [@HOWL-PHYS-66-2026] is a sub-Standard-Model theory built from five substrate primitives and one proven constant: \u03b2 = \u03c0/4, the conversion factor between L1 (taxicab) and L2 (Euclidean) metrics on circular geometry [@HOWL-MATH-11-2026]. Every derived quantity in the framework \u2014 the channel cost function sin\u00b2(N\u03c0/8), the entanglement channel ceiling = 6, the gauge group SU(3) \u00d7 SU(2) \u00d7 U(1), the tree-level inverse fine-structure constant 1/\u03b1 = 139.882, and the toroidal probe correction 48/49 \u2014 depends on \u03b2 = \u03c0/4 and therefore on the substrate metric being L1.\n\nThis paper asks whether L1 is the only metric consistent with these values. The answer is yes, proven by exhaustion. Five candidate hop arithmetics \u2014 L1 (rectilinear), L2 (Euclidean), L\u221e (Chebyshev), hexagonal, and triangular \u2014 are tested against ten diagnostic quantities drawn from the PCTRM/MATH framework. Only L1 matches all ten. The closest competitor (L\u221e) matches three. No other candidate matches any.\n\nThe result does not assign a geometric shape to the Planck cell. The cell is pre-dimensional: it has no axes, no faces, no orientation. Dimension is an observer property that emerges from gauge content at scales far above the single cell [@HOWL-PHYS-67-2026]. What the result establishes is that the arithmetic of crossing one cell \u2014 the remainder decomposition during transit \u2014 is uniquely L1-equivalent. The hop cost is isotropic (c = 1 cell/tick in every direction), but the remainder bookkeeping decomposes into independent orthogonal components whose absolute values sum to 1. This is the L1 distance function. It produces the mathematical signature of a square region when aggregated over many hops.\n\nThe cell's hop arithmetic is square-equivalent. Five VDR exact-arithmetic experiments (201 outputs, 5/5 batteries PASS) confirm the result.",
+  "version": "1.0",
+  "publication_date": "2026-04",
+  "access_right": "open",
+  "license": "CC0-1.0",
+  "keywords": [
+    "HOWL framework",
+    "howland archive",
+    "0"
+  ],
+  "notes": "HOWL ARCHIVE PAPER - Registry ID: HOWL-0-2026.\n\nDependencies: HOWL Foundation Only.\n\n",
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/ghowland/papers/tree/main/papers/papers/papers/PHYS/HOWL-PHYS-72-2026",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Howland, Geoffrey",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0009-7752-341X"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Howland, Geoffrey",
+      "type": "ContactPerson",
+      "affiliation": "Independent Researcher"
+    },
+    {
+      "name": "Claude Opus 4.6",
+      "type": "Researcher",
+      "affiliation": "Anthropic PBC"
+    }
+  ],
+  "communities": [
+    {
+      "identifier": "zenodo"
+    },
+    {
+      "identifier": "howland-archive"
+    }
+  ],
+  "subjects": [
+    {
+      "term": "Computer Science",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh89003285",
+      "scheme": "url"
+    },
+    {
+      "term": "Information Theory",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh85066288",
+      "scheme": "url"
+    },
+    {
+      "term": "Philosophy of Science",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh85101258",
+      "scheme": "url"
+    }
+  ],
+  "language": "eng",
+  "method": "Dependencies: HOWL Foundation Only.\n\n"
+}

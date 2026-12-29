@@ -1,0 +1,12 @@
+{
+  "data": {
+    "dimension": {"v": 3, "d": 1, "r": 0}
+  },
+  "import": {
+    "beta": {"exp": "codata", "type": "out", "name": "beta"},
+    "pi_num": {"exp": "codata", "type": "out", "name": "pi_num"},
+    "partition_3": {"exp": "codata", "type": "out", "name": "partition_3"},
+    "partition_2": {"exp": "codata", "type": "out", "name": "partition_2"},
+    "partition_1": {"exp": "codata", "type": "out", "name": "partition_1"}
+  }
+}
