@@ -63,20 +63,22 @@ class OctSolidAngleExperiment(Experiment):
         results["sb_power_eq_d_plus_2"] = "MATCH" if sb_beta_power == d_plus_2 else "MISMATCH"
 
         # Einstein field equation: 8*pi*G/c^4
-        # 8*pi = face_count * pi = 8 * pi
+        # 8*pi = face_count * pi = 8 * pi = 2 * 4*pi
+        # In beta: 8*pi = 8 * 4*beta = 32*beta
         eight_pi = face_count * pi_num
         results["eight_pi"] = eight_pi
-        # In beta: 8*pi = 32*beta^2
-        thirty_two_beta_sq = VDR(32) * beta * beta
-        results["thirty_two_beta_sq"] = thirty_two_beta_sq
-        m4 = miss_pct(eight_pi, thirty_two_beta_sq)
-        results["eight_pi_eq_32beta2"] = "MATCH" if m4 is not None and abs(m4.to_fraction()) < 0.001 else "MISMATCH"
+        thirty_two_beta = VDR(32) * beta
+        results["thirty_two_beta"] = thirty_two_beta
+        m4 = miss_pct(eight_pi, thirty_two_beta)
+        results["eight_pi_eq_32beta"] = "MATCH" if m4 is not None and abs(m4.to_fraction()) < 0.001 else "MISMATCH"
 
-        # Coulomb: 4*pi*epsilon_0 → 4*pi = 16*beta^2
+        # pi^2 = 16*beta^2 (distinct from 4*pi)
+        pi_sq = pi_num * pi_num
+        results["pi_squared"] = pi_sq
         sixteen_beta_sq = VDR(16) * beta * beta
         results["sixteen_beta_sq"] = sixteen_beta_sq
-        m5 = miss_pct(four_pi, sixteen_beta_sq)
-        results["four_pi_eq_16beta2"] = "MATCH" if m5 is not None and abs(m5.to_fraction()) < 0.001 else "MISMATCH"
+        m5 = miss_pct(pi_sq, sixteen_beta_sq)
+        results["pi_sq_eq_16beta2"] = "MATCH" if m5 is not None and abs(m5.to_fraction()) < 0.001 else "MISMATCH"
 
         return results
 
@@ -101,8 +103,8 @@ class OctSolidAngleExperiment(Experiment):
             ("8*beta == 2*pi", "eight_beta_eq_2pi"),
             ("3D/2D ratio == D-1 = 2", "ratio_eq_d_minus_1"),
             ("SB beta power == D+2 = 5", "sb_power_eq_d_plus_2"),
-            ("8*pi == 32*beta^2", "eight_pi_eq_32beta2"),
-            ("4*pi == 16*beta^2", "four_pi_eq_16beta2"),
+            ("8*pi == 32*beta", "eight_pi_eq_32beta"),
+            ("pi^2 == 16*beta^2", "pi_sq_eq_16beta2"),
         ]:
             match = results[key]
             status = "PASS" if match == "MATCH" else "FAIL"

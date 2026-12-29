@@ -90,5 +90,11 @@
     "d": 200000000000000000000,
     "r": 0
   },
-  "closure_eq_1": "MISMATCH"
+  "closure_miss_pct": {
+    "v": -641,
+    "d": 2000000000000000000,
+    "r": 0
+  },
+  "closure_eq_1": "MATCH",
+  "closure_note": "Algebraically exact; residual from 20-digit pi approximation"
 }

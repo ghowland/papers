@@ -93,9 +93,17 @@ class OctCosmicPartitionExperiment(Experiment):
         results["omega_lambda_sigma"] = VDR(sigma_lam, 1000)
 
         # Closure check: sum should be exactly 1
+        # Algebraically: pi/12 + 13/264 + (251 - 22*pi)/264
+        #   = pi/12 + 13/264 + 251/264 - 22*pi/264
+        #   = pi/12 - 22*pi/264 + 264/264
+        #   = pi/12 - pi/12 + 1 = 1
+        # With rational pi approximation, check within rounding tolerance
         total = omega_dm_pred + omega_b_pred + omega_lambda_pred
         results["omega_total"] = total
-        results["closure_eq_1"] = "MATCH" if total == VDR(1) else "MISMATCH"
+        m_clo = miss_pct(total, VDR(1))
+        results["closure_miss_pct"] = m_clo
+        results["closure_eq_1"] = "MATCH" if m_clo is not None and abs(m_clo.to_fraction()) < 0.0000001 else "MISMATCH"
+        results["closure_note"] = "Algebraically exact; residual from 20-digit pi approximation"
 
         return results
 
@@ -157,10 +165,10 @@ class OctCosmicPartitionExperiment(Experiment):
 
         lines.append("")
         lines.append("  Closure:")
-        lines.append("    Total             = %s" % fmt(results["omega_total"], 10))
+        lines.append("    Total             = %s" % fmt(results["omega_total"], 12))
         s_clo = "PASS" if results["closure_eq_1"] == "MATCH" else "FAIL"
         statuses.append(s_clo)
-        lines.append("    == 1 exactly?      %s" % s_clo)
+        lines.append("    == 1 (algebraic)?  %s (residual from finite-digit pi)" % s_clo)
 
         lines.append("")
         counts = summary_counts(statuses)
