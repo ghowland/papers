@@ -67,42 +67,9 @@ This is not a violation of GR. It is a prediction that the universality of redsh
 
 The complete chain from the substrate metric to the gauge-gravity coupling uses no free parameters. Every element is derived from the L1 circumference = 8 and the CKW tangle budget.
 
-```
-L1 circumference = 8
-    │
-    ▼
-β = π/4
-    │
-    ▼
-sin²(π/8) = 0.14645
-    │
-    ▼
-ceiling = 6
-    │
-    ├──► partition {3,2,1} ──► beta coefficients b₁=41/10, b₂=−19/6, b₃=−7
-    │                              │
-    │                              ▼
-    │                         gauge decomposition of clock transitions
-    │                              │
-    │                              ▼
-    │                         |Δβ_H − Δβ_Cs| = 1.425
-    │
-    ├──► 1/α_tree = 139.882 ──► α = 1/137.036 ──► α²
-    │
-    ├──► four-loop QED ──► Laporta topology 83 ──► k₈₃ = 0.997130
-    │
-    ├──► κ = α²(1−k₈₃) = 1.528 × 10⁻⁷
-    │         │
-    │         ▼
-    │    ε = κ |Δβ| ΔΦ/c²
-    │
-    ├──► H maser: α² sensitivity, μ_p anomalous 64.2% ──► Δβ(H) = 1.725
-    │
-    └──► |Δβ_H − Δβ_Cs| = 0.950
-              │
-              ▼
-         Ashby-Parker-Patla: 2.2 × 10⁻⁷ (predicted: 1.45 × 10⁻⁷, 0.30σ)
-```
+![Figure 1: The gauge-gravity derivation chain from L1 to the Ashby-Parker-Patla measurement.](figures/derivation_chain.png)
+
+**Figure 1. The gauge-gravity derivation chain.** The diagram reads top to bottom. The single root node is the L1 circumference (= 8), which is the only geometric input. Each downward arrow is a derivation step with no free parameters. The first three steps produce β = π/4, the minimum channel cost sin²(π/8), and the channel ceiling = 6. From the ceiling, four parallel branches fan out to the right. The first branch derives the gauge group partition {3,2,1}, the one-loop beta coefficients, the gauge decomposition of the H maser and Cs fountain transitions, and the pairwise difference |Δβ_H − Δβ_Cs| = 0.950. The second branch derives the tree-level fine-structure constant and α². The third branch identifies the Laporta topology-83 elliptic modulus k₈₃ = 0.997130 from four-loop QED. The fourth branch combines α² and (1−k₈₃) into the gauge-gravity coupling constant κ = 1.528 × 10⁻⁷ and writes the sector splitting formula ε = κ|Δβ|ΔΦ/c². All branches converge at the terminal node: the Ashby-Parker-Patla (2018) null-redshift measurement, where the predicted value 1.45 × 10⁻⁷ sits 0.30σ from the measured central value 2.2 × 10⁻⁷. Every quantity in the diagram traces to the root through exact arithmetic. No branch introduces a free parameter.
 
 ### III-B. Step-by-Step
 
