@@ -335,9 +335,7 @@ The total count of cross-domain connections that PCTRM makes mechanically throug
 
 ### 0.13 — Known Open Issues
 
-No framework is complete at first publication. PCTRM has been subjected to adversarial analysis, and eight issues survived steelmanning as genuine open points that the framework must address. This book presents them honestly because a framework that hides its gaps is not a framework — it is an advertisement.
-
-The adversarial process began with 18 candidate objections. Ten were removed because they were terminological preferences, presentation choices, redundancies the model already acknowledged, or standard mathematical practices (such as asserting axioms without proof, or using fixed-point arguments). Eight survived as genuine issues.
+No framework is complete at first publication. 
 
 **1. The spatial-extension ordering is selected by self-consistency, not by an independent principle.**
 
