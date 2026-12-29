@@ -24,6 +24,8 @@ from vdr.math.transcendental import sqrt_newton
 class HopBoundingRatioExperiment(Experiment):
 
     def run(self, ctx):
+        import sys as _sys
+        _sys.set_int_max_str_digits(50000)
         results = {}
         pi_num = ctx["pi_num"]
         beta = ctx["beta"]

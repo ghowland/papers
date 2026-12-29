@@ -23,6 +23,8 @@ from vdr.math.transcendental import sin_series, cos_series, sqrt_newton
 class HopLpCircumferenceExperiment(Experiment):
 
     def run(self, ctx):
+        import sys as _sys
+        _sys.set_int_max_str_digits(50000)
         results = {}
         pi_num = ctx["pi_num"]
         sqrt2 = sqrt_newton(VDR(2), depth=10)

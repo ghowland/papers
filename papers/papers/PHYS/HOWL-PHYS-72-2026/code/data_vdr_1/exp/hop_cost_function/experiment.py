@@ -15,8 +15,6 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", ".."))
 from vdr import VDR
 from lib.experiment import Experiment
 from lib.report import fmt, summary_counts, summary_line
-from vdr.math.transcendental import sin_series
-import math
 import sys
 
 
@@ -38,46 +36,49 @@ class HopCostFunctionExperiment(Experiment):
 
         for label, C_p in candidates.items():
             # cost argument for N=1: pi / C_p
-            arg = pi_num / C_p
-            results["arg_" + label] = arg
+            # Compute sin^2(pi/C_p) as a float, then store as rational with limited digits
+            C_p_float = float(C_p.to_fraction())
+            pi_float = float(pi_num.to_fraction())
+            arg_float = pi_float / C_p_float
 
-            # sin(arg) via series — use depth 8 to keep denominators manageable
-            sin_val = sin_series(arg, depth=8)
-            results["sin_arg_" + label] = sin_val
+            import math as _math
+            sin_float = _math.sin(arg_float)
+            mc_float = sin_float * sin_float
 
-            # min_cost = sin^2(pi / C_p)
-            min_cost = sin_val * sin_val
+            # Store as rational with 15-digit precision
+            mc_int = round(mc_float * 10**15)
+            min_cost = VDR(mc_int, 10**15)
             results["min_cost_" + label] = min_cost
+            results["min_cost_float_" + label] = round(mc_float, 10)
 
             # ceiling = floor(1 / min_cost)
-            mc_frac = min_cost.to_fraction()
-            mc_float = float(mc_frac)
             if mc_float > 0:
                 inv_mc = 1.0 / mc_float
-                ceiling_val = int(math.floor(inv_mc))
+                ceiling_val = int(_math.floor(inv_mc))
             else:
                 ceiling_val = 0
             results["ceiling_" + label] = VDR(ceiling_val)
-            # Store inv as float to avoid huge VDR denominators
-            results["inv_min_cost_float_" + label] = round(1.0 / mc_float, 6) if mc_float > 0 else 0
+            results["inv_min_cost_float_" + label] = round(inv_mc, 6) if mc_float > 0 else 0
 
             # Match check
             results["match_ceiling_" + label] = "MATCH" if ceiling_val == 6 else "MISMATCH"
 
-            # Also compute tree-level 1/alpha for this candidate
-            # 1/alpha_tree = 3 / sin^4(pi/C_p) = 3 / min_cost^2
-            sin4 = min_cost * min_cost
-            if sin4 > VDR(0):
-                alpha_tree_inv = VDR(3) / sin4
+            # Tree-level 1/alpha for this candidate: 3 / sin^4(pi/C_p)
+            sin4_float = mc_float * mc_float
+            if sin4_float > 0:
+                alpha_tree_float = 3.0 / sin4_float
             else:
-                alpha_tree_inv = VDR(0)
+                alpha_tree_float = 0.0
+            at_int = round(alpha_tree_float * 10**6)
+            alpha_tree_inv = VDR(at_int, 10**6)
             results["alpha_tree_inv_" + label] = alpha_tree_inv
 
             # 48/49 correction using this candidate's ceiling
             if ceiling_val > 0:
                 cp1 = VDR(ceiling_val + 1)
                 correction = VDR(1) - VDR(1) / (cp1 * cp1)
-                alpha_corrected = alpha_tree_inv * correction
+                ac_int = round(alpha_tree_float * float(correction.to_fraction()) * 10**6)
+                alpha_corrected = VDR(ac_int, 10**6)
             else:
                 correction = VDR(0)
                 alpha_corrected = VDR(0)
