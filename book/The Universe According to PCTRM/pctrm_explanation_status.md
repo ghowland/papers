@@ -56,7 +56,29 @@ PCTRM says: "There are five primitives and one proven constant. The three gauge 
 
 If PCTRM is correct, the Standard Model is complete — it was never missing anything. What was missing was the substrate that produces it.
 
-### 0.5 — What This Book Does
+### 0.5 — VDR: The Arithmetic System
+
+Every number in this framework is computed using VDR — Value, Denominator, Remainder — an exact rational arithmetic system.
+
+Standard floating-point arithmetic discards digits past a precision limit. VDR discards nothing. Every computation carries three fields: the integer value, the denominator, and the exact remainder. The remainder is never rounded, never truncated, never approximated. When a chain of operations produces a result, that result is exact to arbitrary precision.
+
+This matters because the framework's claims are arithmetic claims. When PCTRM states that the tree-level inverse fine-structure constant is 3/sin⁴(π/8), that is not an approximation. It is an exact rational expression evaluated in VDR. When the corrected value 137.028 is compared to the CODATA value 137.036, the miss of 0.006% is a property of the derivation chain, not of rounding error.
+
+VDR exists because the substrate itself uses exact arithmetic. Cells hold integer states. Remainders accumulate without loss. The arithmetic system that analyses the framework mirrors the arithmetic the framework describes.
+
+### 0.6 — How the Papers Were Written
+
+The PCTRM papers were not written by inventing mathematics and then searching for physical matches. They were written in the opposite direction.
+
+Each paper began as a Python experiment. The experiment took known Standard Model values — measured coupling constants, measured mass ratios, measured cosmological parameters — and asked whether exact integer relationships existed among them. The Python code used arbitrary-precision arithmetic (the equivalent of VDR) to test candidate relationships to hundreds of decimal places.
+
+When a relationship held to full precision, it was recorded. When it did not, it was discarded. The papers report only the relationships that survived exact-integer testing against the Standard Model's own measured values.
+
+This is why the framework's predictions match observation so closely. The derivation chains were discovered by working backward from measurement to integer structure, then verified by working forward from the five primitives through exact arithmetic to reproduce the measurement. Both directions must agree. When they do not, the candidate relationship is rejected.
+
+The mathematics in this book is not invented. It is the Standard Model's own mathematics, re-expressed in the substrate's exact integer language. Every equation traces to a Python experiment that confirmed the relationship against published experimental data before the equation was written down.
+
+### 0.7 — What This Book Does
 
 This book explains all of physics through the PCTRM framework. Every chapter builds on the previous chapters. Every derivation traces back to the five primitives and β = π/4. No prior knowledge of physics is assumed beyond basic algebra and geometry.
 
