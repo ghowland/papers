@@ -19,6 +19,7 @@ Diagnostics:
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", ".."))
 
+import sys
 from vdr import VDR
 from lib.experiment import Experiment
 from lib.report import fmt, miss_pct, summary_counts, summary_line
@@ -27,6 +28,7 @@ from lib.report import fmt, miss_pct, summary_counts, summary_line
 class HopExhaustionMatrixExperiment(Experiment):
 
     def run(self, ctx):
+        sys.set_int_max_str_digits(10000)
         results = {}
         pi_num = ctx["pi_num"]
         beta = ctx["beta"]

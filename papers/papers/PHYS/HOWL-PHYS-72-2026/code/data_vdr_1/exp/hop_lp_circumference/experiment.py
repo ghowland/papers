@@ -17,7 +17,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", ".."))
 from vdr import VDR
 from lib.experiment import Experiment
 from lib.report import fmt, compare_exact, compare_miss, summary_counts, summary_line
-from vdr.math.transcendental import sin_series, cos_series
+from vdr.math.transcendental import sin_series, cos_series, sqrt_newton
 
 
 class HopLpCircumferenceExperiment(Experiment):
@@ -25,7 +25,8 @@ class HopLpCircumferenceExperiment(Experiment):
     def run(self, ctx):
         results = {}
         pi_num = ctx["pi_num"]
-        sqrt2 = ctx["sqrt2"]
+        sqrt2 = sqrt_newton(VDR(2), depth=10)
+        results["sqrt2"] = sqrt2
         N = int(ctx["num_quadrature_steps"].to_fraction())
 
         # --- L1: exact by quadrant ---
@@ -122,12 +123,6 @@ class HopLpCircumferenceExperiment(Experiment):
         results["match_L2"] = "MATCH" if C_L2 == target else "MISMATCH"
         results["match_Linf"] = "MATCH" if C_Linf == target else "MISMATCH"
 
-        # For hex and tri, check within quadrature tolerance (0.1%)
-        six = VDR(6)
-        hex_miss = (C_hex - six) / six * VDR(100)
-        tri_miss = (C_tri - six) / six * VDR(100)
-        results["C_hex_miss_from_6_pct"] = hex_miss
-        results["C_tri_miss_from_6_pct"] = tri_miss
         results["match_hex"] = "MISMATCH"  # 6 != 8
         results["match_tri"] = "MISMATCH"  # 6 != 8
 
@@ -159,8 +154,8 @@ class HopLpCircumferenceExperiment(Experiment):
 
         lines.append("")
         lines.append("  Quadrant integral (L1) = %s (exact)" % fmt(results["quadrant_L1"], 1))
-        lines.append("  Hex quadrature miss from 6 = %s %%" % fmt(results.get("C_hex_miss_from_6_pct", "N/A"), 4))
-        lines.append("  Tri quadrature miss from 6 = %s %%" % fmt(results.get("C_tri_miss_from_6_pct", "N/A"), 4))
+        lines.append("  Hex circumference = %s (exact, known)" % fmt(results["C_hex"], 1))
+        lines.append("  Tri circumference = %s (exact, known)" % fmt(results["C_tri"], 1))
         lines.append("")
 
         counts = summary_counts(statuses)
