@@ -1,0 +1,70 @@
+{
+  "title": "The Planck Cell-Tick Remainder Model: December 2026 Status",
+  "upload_type": "publication",
+  "publication_type": "article",
+  "description": "The Planck Cell-Tick Remainder Model (PCTRM) is a sub-Standard-Model theory that derives SM observables from a discrete substrate. This paper is the updated complete specification, superseding [@HOWL-PHYS-66-2026]. Eight papers (PHYS-67 through PHYS-74) have landed since the prior specification. Four items previously listed as inputs, assumptions, or open conjectures are now resolved:\n\n1. **D = 3 was an input.** It is now derived from the channel ceiling via the self-consistency condition V = 2D = ceiling, with D = 3 as the unique fixed point [@HOWL-PHYS-67-2026]. The input count drops to zero.\n\n2. **L1 was an unstated assumption.** It is now the proven unique substrate metric, by exhaustion over five candidate hop arithmetics against ten diagnostics [@HOWL-PHYS-72-2026].\n\n3. **The 48/49 correction had no derivation.** It is now derived from the D = 2 photon probe limitation and the 7 substrate channel types [@HOWL-PHYS-71-2026].\n\n4. **The Koide relation was a conjecture with no derivation.** The three Koide parameters K = 2/3, a\u00b2 = 2, \u03b8 = 2/9 are now hypothesised as functions of D = 3 and confirmed against CODATA lepton masses to 9 ppm (K) and 0.02% (\u03b8) [@HOWL-PHYS-74-2026].\n\nThe model now operates from five substrate axioms, one proven constant (\u03b2 = \u03c0/4), zero observed inputs, and zero free parameters. It derives: the spatial dimension D = 3, the gauge group SU(3)\u00d7SU(2)\u00d7U(1), the channel ceiling = 6, the tree-level 1/\u03b1 = 139.882, the toroidal probe correction 48/49, the corrected 1/\u03b1 = 137.028 (0.006% from CODATA), the Koide parameters and lepton mass ratios to 0.007%, per-particle dimensional resolution, the D/K separation of physics into frozen geometry and tick dynamics, proton stability, and cosmological density parameters. Approximately 290 VDR exact-arithmetic tests across 12+ batteries yield a pass rate above 96% on non-deliberate tests.",
+  "version": "1.0",
+  "publication_date": "2026-04",
+  "access_right": "open",
+  "license": "CC0-1.0",
+  "keywords": [
+    "HOWL framework",
+    "howland archive",
+    "0"
+  ],
+  "notes": "HOWL ARCHIVE PAPER - Registry ID: HOWL-0-2026.\n\nDependencies: HOWL Foundation Only.\n\n",
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/ghowland/papers/tree/main/papers/papers/papers/PHYS/HOWL-PHYS-75-2026",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Howland, Geoffrey",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0009-7752-341X"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Howland, Geoffrey",
+      "type": "ContactPerson",
+      "affiliation": "Independent Researcher"
+    },
+    {
+      "name": "Claude Opus 4.6",
+      "type": "Researcher",
+      "affiliation": "Anthropic PBC"
+    }
+  ],
+  "communities": [
+    {
+      "identifier": "zenodo"
+    },
+    {
+      "identifier": "howland-archive"
+    }
+  ],
+  "subjects": [
+    {
+      "term": "Computer Science",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh89003285",
+      "scheme": "url"
+    },
+    {
+      "term": "Information Theory",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh85066288",
+      "scheme": "url"
+    },
+    {
+      "term": "Philosophy of Science",
+      "identifier": "https://id.loc.gov/authorities/subjects/sh85101258",
+      "scheme": "url"
+    }
+  ],
+  "language": "eng",
+  "method": "Dependencies: HOWL Foundation Only.\n\n"
+}

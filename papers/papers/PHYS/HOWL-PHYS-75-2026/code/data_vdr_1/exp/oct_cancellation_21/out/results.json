@@ -1,0 +1,88 @@
+{
+  "c_vertex_plus_1_2": {
+    "v": 21,
+    "d": 1,
+    "r": 0
+  },
+  "c_vertex_2": {
+    "v": 15,
+    "d": 1,
+    "r": 0
+  },
+  "c_face_2": {
+    "v": 28,
+    "d": 1,
+    "r": 0
+  },
+  "edge_count": {
+    "v": 12,
+    "d": 1,
+    "r": 0
+  },
+  "c_ceiling_plus_1_2": {
+    "v": 21,
+    "d": 1,
+    "r": 0
+  },
+  "vertex_ceiling_agree": "MATCH",
+  "c21_vs_measured_miss_pct": {
+    "v": -6700,
+    "d": 2167,
+    "r": 0
+  },
+  "c15_vs_measured_miss_pct": {
+    "v": -66700,
+    "d": 2167,
+    "r": 0
+  },
+  "c28_vs_measured_miss_pct": {
+    "v": 63300,
+    "d": 2167,
+    "r": 0
+  },
+  "edges_vs_measured_miss_pct": {
+    "v": -96700,
+    "d": 2167,
+    "r": 0
+  },
+  "cand_CVp1_2_21_value": {
+    "v": 21,
+    "d": 1,
+    "r": 0
+  },
+  "cand_CVp1_2_21_miss": {
+    "v": -6700,
+    "d": 2167,
+    "r": 0
+  },
+  "cand_CV_2_15_value": {
+    "v": 15,
+    "d": 1,
+    "r": 0
+  },
+  "cand_CV_2_15_miss": {
+    "v": -66700,
+    "d": 2167,
+    "r": 0
+  },
+  "cand_CF_2_28_value": {
+    "v": 28,
+    "d": 1,
+    "r": 0
+  },
+  "cand_CF_2_28_miss": {
+    "v": 63300,
+    "d": 2167,
+    "r": 0
+  },
+  "cand_edges_12_value": {
+    "v": 12,
+    "d": 1,
+    "r": 0
+  },
+  "cand_edges_12_miss": {
+    "v": -96700,
+    "d": 2167,
+    "r": 0
+  }
+}

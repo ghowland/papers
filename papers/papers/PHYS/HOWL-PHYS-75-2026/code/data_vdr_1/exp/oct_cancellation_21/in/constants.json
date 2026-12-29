@@ -1,0 +1,13 @@
+{
+  "data": {
+    "measured_leakage_ratio": {"v": 2167, "d": 100, "r": 0},
+    "dimension": {"v": 3, "d": 1, "r": 0}
+  },
+  "import": {
+    "ceiling": {"exp": "codata", "type": "out", "name": "ceiling"},
+    "ceiling_plus_one": {"exp": "codata", "type": "out", "name": "ceiling_plus_one"},
+    "vertex_count": {"exp": "oct_vertex_ceiling", "type": "out", "name": "vertex_count"},
+    "face_count": {"exp": "oct_vertex_ceiling", "type": "out", "name": "face_count"},
+    "edge_count": {"exp": "oct_vertex_ceiling", "type": "out", "name": "edge_count"}
+  }
+}

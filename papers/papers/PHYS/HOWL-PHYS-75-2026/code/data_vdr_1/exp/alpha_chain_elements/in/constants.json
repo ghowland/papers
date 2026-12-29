@@ -1,0 +1,27 @@
+{
+  "data": {
+    "dimension": {"v": 3, "d": 1, "r": 0},
+    "codata_alpha_inv": {"v": 137035999177, "d": 1000000000, "r": 0},
+    "four": {"v": 4, "d": 1, "r": 0},
+    "eight": {"v": 8, "d": 1, "r": 0},
+    "three_halves": {"v": 3, "d": 2, "r": 0},
+    "forty_eight_forty_nine": {"v": 48, "d": 49, "r": 0}
+  },
+  "import": {
+    "pi_num": {"exp": "codata", "type": "out", "name": "pi_num"},
+    "beta": {"exp": "codata", "type": "out", "name": "beta"},
+    "ceiling": {"exp": "codata", "type": "out", "name": "ceiling"},
+    "ceiling_plus_one": {"exp": "codata", "type": "out", "name": "ceiling_plus_one"},
+    "sin2_pi8_num": {"exp": "codata", "type": "out", "name": "sin2_pi8_num"},
+    "sin4_pi8": {"exp": "codata", "type": "out", "name": "sin4_pi8"},
+    "cost_u1": {"exp": "codata", "type": "out", "name": "cost_u1"},
+    "cost_su2": {"exp": "codata", "type": "out", "name": "cost_su2"},
+    "cost_su3": {"exp": "codata", "type": "out", "name": "cost_su3"},
+    "partition_3": {"exp": "codata", "type": "out", "name": "partition_3"},
+    "partition_2": {"exp": "codata", "type": "out", "name": "partition_2"},
+    "partition_1": {"exp": "codata", "type": "out", "name": "partition_1"},
+    "C_L1": {"exp": "hop_lp_circumference", "type": "out", "name": "C_L1"},
+    "vertex_count": {"exp": "oct_vertex_ceiling", "type": "out", "name": "vertex_count"},
+    "face_count": {"exp": "oct_vertex_ceiling", "type": "out", "name": "face_count"}
+  }
+}

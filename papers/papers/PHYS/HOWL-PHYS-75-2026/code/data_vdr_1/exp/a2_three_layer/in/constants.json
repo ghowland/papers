@@ -1,0 +1,12 @@
+{
+  "data": {},
+  "import": {
+    "pi_squared": {"exp": "codata", "type": "out", "name": "pi_squared"},
+    "zeta3": {"exp": "codata", "type": "out", "name": "zeta3"},
+    "ln2": {"exp": "codata", "type": "out", "name": "ln2"},
+    "a2_rational": {"exp": "codata", "type": "out", "name": "a2_rational"},
+    "a2_pi2_coeff": {"exp": "codata", "type": "out", "name": "a2_pi2_coeff"},
+    "a2_pi2ln2_coeff": {"exp": "codata", "type": "out", "name": "a2_pi2ln2_coeff"},
+    "a2_z3_coeff": {"exp": "codata", "type": "out", "name": "a2_z3_coeff"}
+  }
+}

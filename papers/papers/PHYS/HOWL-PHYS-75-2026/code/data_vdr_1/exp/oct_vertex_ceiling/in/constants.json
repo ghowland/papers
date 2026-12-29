@@ -1,0 +1,9 @@
+{
+  "data": {
+    "dimension": {"v": 3, "d": 1, "r": 0}
+  },
+  "import": {
+    "ceiling": {"exp": "codata", "type": "out", "name": "ceiling"},
+    "C_L1": {"exp": "hop_lp_circumference", "type": "out", "name": "C_L1"}
+  }
+}
