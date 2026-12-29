@@ -4,7 +4,9 @@
     "mountain_height_m": {"v": 3000, "d": 1, "r": 0},
     "iss_delta_phi_c2": {"v": 7, "d": 10000000000, "r": 0},
     "current_optical_precision": {"v": 1, "d": 1000000000000000000, "r": 0},
-    "current_cs_precision": {"v": 1, "d": 10000000000000000, "r": 0}
+    "current_cs_precision": {"v": 1, "d": 10000000000000000, "r": 0},
+    "g_earth_ms2": {"v": 981, "d": 100, "r": 0},
+    "c_ms": {"v": 299792458, "d": 1, "r": 0}
   },
   "import": {
     "delta_beta_h_1s2s": {"exp": "gauge_decomposition", "type": "out", "name": "delta_beta_h_1s2s"},
@@ -13,8 +15,6 @@
     "delta_beta_al": {"exp": "gauge_decomposition", "type": "out", "name": "delta_beta_al"},
     "delta_beta_cs": {"exp": "nuclear_gauge_fractions", "type": "out", "name": "delta_beta_cs"},
     "delta_beta_th229": {"exp": "nuclear_gauge_fractions", "type": "out", "name": "delta_beta_th229"},
-    "surviving_kappas": {"exp": "pctrm_kappa_candidates", "type": "out", "name": "surviving_kappas"},
-    "g_earth_ms2": {"exp": "eep_violation_check", "type": "in_file", "file": "eep_limits.json", "name": "g_earth_ms2"},
-    "c_ms": {"exp": "eep_violation_check", "type": "in_file", "file": "eep_limits.json", "name": "c_ms"}
+    "surviving_kappas": {"exp": "pctrm_kappa_candidates", "type": "out", "name": "surviving_kappas"}
   }
 }

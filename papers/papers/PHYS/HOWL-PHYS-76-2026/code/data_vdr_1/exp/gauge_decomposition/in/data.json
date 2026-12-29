@@ -1,11 +1,11 @@
 {
   "data": {
+    "b1_u1": {"v": 41, "d": 10, "r": 0},
+    "b2_su2": {"v": -19, "d": 6, "r": 0},
+    "b3_su3": {"v": -7, "d": 1, "r": 0},
     "num_transitions": {"v": 6, "d": 1, "r": 0}
   },
   "import": {
-    "b1_u1": {"exp": "gauge_decomposition", "type": "in_file", "file": "beta_coefficients.json", "name": "b1_u1"},
-    "b2_su2": {"exp": "gauge_decomposition", "type": "in_file", "file": "beta_coefficients.json", "name": "b2_su2"},
-    "b3_su3": {"exp": "gauge_decomposition", "type": "in_file", "file": "beta_coefficients.json", "name": "b3_su3"},
     "alpha_inv_codata": {"exp": "codata", "type": "out", "name": "alpha_inv_codata"},
     "sin2_pi8_num": {"exp": "codata", "type": "out", "name": "sin2_pi8_num"},
     "sin4_pi8": {"exp": "codata", "type": "out", "name": "sin4_pi8"},
