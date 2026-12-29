@@ -16,7 +16,7 @@ class KoideFromOctahedronExperiment(Experiment):
 
     def run(self, ctx):
         import sys as _sys
-        _sys.set_int_max_str_digits(200000)
+        _sys.set_int_max_str_digits(500000)
         r = {}
         D = ctx["dimension"]
         pi = ctx["pi_num"]
@@ -37,9 +37,21 @@ class KoideFromOctahedronExperiment(Experiment):
         sum_m = me + mmu + mtau
         r["sum_m"] = sum_m
 
-        sqrt_me = sqrt_newton(me, depth=6)
-        sqrt_mmu = sqrt_newton(mmu, depth=6)
-        sqrt_mtau = sqrt_newton(mtau, depth=6)
+        # Use Python float sqrt as initial guess, then refine with VDR Newton
+        import math as _math
+        def sqrt_vdr(val, depth=12):
+            """sqrt via Newton with float-seeded initial guess for fast convergence."""
+            fval = float(val.to_fraction())
+            guess = VDR(int(_math.isqrt(int(fval * 10**12))), 1000000)
+            x = guess
+            for _ in range(depth):
+                x = (x + val / x) / VDR(2)
+            return x
+
+        sqrt_me = sqrt_vdr(me)
+        sqrt_mmu = sqrt_vdr(mmu)
+        sqrt_mtau = sqrt_vdr(mtau)
+
         r["sqrt_me"] = sqrt_me
         r["sqrt_mmu"] = sqrt_mmu
         r["sqrt_mtau"] = sqrt_mtau
@@ -75,7 +87,7 @@ class KoideFromOctahedronExperiment(Experiment):
         sqrt2 = sqrt_newton(VDR(2), depth=6)
 
         # Extract theta using tau (i=0, largest mass) for best numerical stability
-        y_tau = sqrt_newton(mtau * VDR(3) / sum_m, depth=6)
+        y_tau = sqrt_vdr(mtau * VDR(3) / sum_m)
         r["y_tau"] = y_tau
 
         cos_theta = (y_tau * sqrt3 - VDR(1)) / sqrt2
