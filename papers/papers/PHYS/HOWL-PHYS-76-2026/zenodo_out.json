@@ -1,0 +1,130 @@
+{
+  "created": "2026-12-29T10:02:57.579536+00:00",
+  "modified": "2026-12-29T10:02:57.697384+00:00",
+  "id": 25749162,
+  "conceptrecid": "25749161",
+  "metadata": {
+    "title": "The Planck Cell-Tick Remainder Model: December 2026 Status",
+    "publication_date": "2026-04",
+    "description": "Paternal Operationalism: A Philosophy Born from Necessity\n\nThe Five Pillars and Their Distinction from Established Frameworks\n\nPaternal Operationalism emerged from forty-three years of operational practice under a singular constraint: the immediate responsibility to provide for dependent children. Unlike most philosophical frameworks that begin with abstract principles and derive applications to reality, this philosophy inverts the traditional approach\u2014it starts with concrete necessity and extracts principles from what actually works.\n\nThe foundational axiom is deceptively simple: \"I am a man with children to feed.\" This statement establishes a unique philosophical position between two extremes. Kings, who control everything and have others provide for them, can afford the luxury of detachment from outcomes. Slaves, who control nothing and cannot change their circumstances, must accept powerlessness. A man with children occupies the middle ground\u2014he controls some things but not everything, cannot afford detachment because his children's hunger is physically real, and cannot accept powerlessness because he possesses the capability to provide. This is the position where philosophy must demonstrate practical efficacy rather than theoretical elegance.\n\nPackage Contents:\n* `manuscript.md`: Paper\n* `README.md`: Overview\n\n**Status:** Architectural Blueprint for Independent Implementation",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Howland, Geoffrey",
+        "affiliation": "Independent Researcher",
+        "orcid": "0009-0009-7752-341X"
+      }
+    ],
+    "contributors": [
+      {
+        "name": "Howland, Geoffrey",
+        "affiliation": "Independent Researcher",
+        "type": "ContactPerson"
+      },
+      {
+        "name": "Claude Opus 4.6",
+        "affiliation": "Anthropic PBC",
+        "type": "Researcher"
+      }
+    ],
+    "keywords": [
+      "HOWL framework",
+      "howland archive",
+      "0"
+    ],
+    "subjects": [
+      {
+        "term": "Computer Science",
+        "identifier": "https://id.loc.gov/authorities/subjects/sh89003285",
+        "scheme": "url"
+      },
+      {
+        "term": "Information Theory",
+        "identifier": "https://id.loc.gov/authorities/subjects/sh85066288",
+        "scheme": "url"
+      },
+      {
+        "term": "Philosophy of Science",
+        "identifier": "https://id.loc.gov/authorities/subjects/sh85101258",
+        "scheme": "url"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/ghowland/papers/tree/main/papers/papers/papers/PHYS/HOWL-PHYS-75-2026",
+        "relation": "isSupplementedBy",
+        "resource_type": "software",
+        "scheme": "url"
+      }
+    ],
+    "version": "1.0",
+    "language": "eng",
+    "license": "cc-zero",
+    "imprint_publisher": "Zenodo",
+    "communities": [
+      {
+        "identifier": "howland-archive"
+      },
+      {
+        "identifier": "zenodo"
+      }
+    ],
+    "notes": "HOWL ARCHIVE PAPER - Registry ID: HOWL-0-2026.\n\nDependencies: HOWL Foundation Only.",
+    "method": "Dependencies: HOWL Foundation Only.",
+    "upload_type": "publication",
+    "publication_type": "article",
+    "prereserve_doi": {
+      "doi": "10.5281/zenodo.25749162",
+      "recid": 25749162
+    }
+  },
+  "title": "The Planck Cell-Tick Remainder Model: December 2026 Status",
+  "links": {
+    "self": "https://zenodo.org/api/deposit/depositions/25749162",
+    "html": "https://zenodo.org/deposit/25749162",
+    "badge": "https://zenodo.org/badge/doi/.svg",
+    "files": "https://zenodo.org/api/deposit/depositions/25749162/files",
+    "bucket": "https://zenodo.org/api/files/60262d7d-242e-4042-9a6a-fa02d9538ae1",
+    "thumb250": "https://zenodo.org/record/25749162/thumb250",
+    "thumbs": {
+      "10": "https://zenodo.org/record/25749162/thumb10",
+      "50": "https://zenodo.org/record/25749162/thumb50",
+      "100": "https://zenodo.org/record/25749162/thumb100",
+      "250": "https://zenodo.org/record/25749162/thumb250",
+      "750": "https://zenodo.org/record/25749162/thumb750",
+      "1200": "https://zenodo.org/record/25749162/thumb1200"
+    },
+    "latest_draft": "https://zenodo.org/api/deposit/depositions/25749162",
+    "latest_draft_html": "https://zenodo.org/deposit/25749162",
+    "publish": "https://zenodo.org/api/deposit/depositions/25749162/actions/publish",
+    "edit": "https://zenodo.org/api/deposit/depositions/25749162/actions/edit",
+    "discard": "https://zenodo.org/api/deposit/depositions/25749162/actions/discard",
+    "newversion": "https://zenodo.org/api/deposit/depositions/25749162/actions/newversion"
+  },
+  "record_id": 25749162,
+  "owner": 1539729,
+  "files": [
+    {
+      "id": "21bf4f21-47f3-4e9f-a65d-0707588d585b",
+      "filename": "!manuscript.pdf",
+      "filesize": 465586,
+      "checksum": "520fd488190aab2586a7b275bbe0804e",
+      "links": {
+        "self": "https://zenodo.org/api/deposit/depositions/25749162/files/21bf4f21-47f3-4e9f-a65d-0707588d585b",
+        "download": "https://zenodo.org/api/records/25749162/draft/files/!manuscript.pdf/content"
+      }
+    },
+    {
+      "id": "de58c10d-f53c-4a7c-bd26-a3bb69981c14",
+      "filename": "HOWL-PHYS-75-2026.zip",
+      "filesize": 1376454,
+      "checksum": "f5ecba590b4e69afb9e3cf8e0ea53b35",
+      "links": {
+        "self": "https://zenodo.org/api/deposit/depositions/25749162/files/de58c10d-f53c-4a7c-bd26-a3bb69981c14",
+        "download": "https://zenodo.org/api/records/25749162/draft/files/HOWL-PHYS-75-2026.zip/content"
+      }
+    }
+  ],
+  "state": "unsubmitted",
+  "submitted": false
+}

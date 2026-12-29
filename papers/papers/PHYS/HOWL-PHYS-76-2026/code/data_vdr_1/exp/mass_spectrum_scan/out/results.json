@@ -1,0 +1,204 @@
+{
+  "K81_over_pi": {
+    "v": 2520619246257817,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "K83_over_pi": {
+    "v": 1423318792295546,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "K81_x_K83_over_pi2": {
+    "v": 3186468636880401,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "target_mu_e": {
+    "v": 2113167510,
+    "d": 10219979,
+    "r": 0
+  },
+  "target_tau_e": {
+    "v": 35537200000,
+    "d": 10219979,
+    "r": 0
+  },
+  "target_tau_mu": {
+    "v": 3553720000,
+    "d": 211316751,
+    "r": 0
+  },
+  "target_charm_up": {
+    "v": 15875,
+    "d": 27,
+    "r": 0
+  },
+  "target_top_up": {
+    "v": 2153750,
+    "d": 27,
+    "r": 0
+  },
+  "target_top_charm": {
+    "v": 17230,
+    "d": 127,
+    "r": 0
+  },
+  "kpi_scan_mu_e_expr": "(K81/\u03c0)^4 \u00d7 (K83/\u03c0)^4",
+  "kpi_scan_mu_e_miss_pct": {
+    "v": 6897,
+    "d": 100,
+    "r": 0
+  },
+  "kpi_scan_mu_e_value": {
+    "v": 72233597257765808,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "kpi_scan_tau_e_expr": "(K81/\u03c0)^4 \u00d7 (K83/\u03c0)^4",
+  "kpi_scan_tau_e_miss_pct": {
+    "v": 9815,
+    "d": 100,
+    "r": 0
+  },
+  "kpi_scan_tau_e_value": {
+    "v": 72233597257765808,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "kpi_scan_tau_mu_expr": "(K81/\u03c0)^4 \u00d7 (K83/\u03c0)^-2",
+  "kpi_scan_tau_mu_miss_pct": {
+    "v": 652,
+    "d": 100,
+    "r": 0
+  },
+  "kpi_scan_tau_mu_value": {
+    "v": 17698026534832956,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "kpi_scan_charm_up_expr": "(K81/\u03c0)^4 \u00d7 (K83/\u03c0)^4",
+  "kpi_scan_charm_up_miss_pct": {
+    "v": 8908,
+    "d": 100,
+    "r": 0
+  },
+  "kpi_scan_charm_up_value": {
+    "v": 72233597257765808,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "kpi_scan_top_up_expr": "(K81/\u03c0)^4 \u00d7 (K83/\u03c0)^4",
+  "kpi_scan_top_up_miss_pct": {
+    "v": 9991,
+    "d": 100,
+    "r": 0
+  },
+  "kpi_scan_top_up_value": {
+    "v": 72233597257765808,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "kpi_scan_top_charm_expr": "(K81/\u03c0)^4 \u00d7 (K83/\u03c0)^4",
+  "kpi_scan_top_charm_miss_pct": {
+    "v": 5271,
+    "d": 100,
+    "r": 0
+  },
+  "kpi_scan_top_charm_value": {
+    "v": 72233597257765808,
+    "d": 1125899906842624,
+    "r": 0
+  },
+  "extended_scan_mu_e_expr": "(K81/\u03c0)^0\u00d7(K83/\u03c0)^3\u00d7(s1/s4)^4",
+  "extended_scan_mu_e_miss_pct": {
+    "v": 36,
+    "d": 100,
+    "r": 0
+  },
+  "extended_scan_tau_e_expr": "(K81/\u03c0)^1\u00d7(K83/\u03c0)^0\u00d7(s1/s5)^2",
+  "extended_scan_tau_e_miss_pct": {
+    "v": 29,
+    "d": 100,
+    "r": 0
+  },
+  "extended_scan_tau_mu_expr": "(K81/\u03c0)^-2\u00d7(K83/\u03c0)^2\u00d7(s2/s4)^4",
+  "extended_scan_tau_mu_miss_pct": {
+    "v": 16,
+    "d": 100,
+    "r": 0
+  },
+  "extended_scan_charm_up_expr": "(K81/\u03c0)^3\u00d7(K83/\u03c0)^0\u00d7(s2/s4)^4",
+  "extended_scan_charm_up_miss_pct": {
+    "v": 49,
+    "d": 100,
+    "r": 0
+  },
+  "extended_scan_top_up_expr": "(K81/\u03c0)^0\u00d7(K83/\u03c0)^1\u00d7(s1/s5)^3",
+  "extended_scan_top_up_miss_pct": {
+    "v": 256,
+    "d": 100,
+    "r": 0
+  },
+  "extended_scan_top_charm_expr": "(K81/\u03c0)^-3\u00d7(K83/\u03c0)^-1\u00d7(s4/s5)^3",
+  "extended_scan_top_charm_miss_pct": {
+    "v": 43,
+    "d": 100,
+    "r": 0
+  },
+  "koide_delta_target": {
+    "v": 2,
+    "d": 9,
+    "r": 0
+  },
+  "delta_test_sin2/r2_miss_pct": {
+    "v": -2531963267948966192300,
+    "d": 157079632679489661923,
+    "r": 0
+  },
+  "delta_test_sin2/r2_value": {
+    "v": 29280000000000000000,
+    "d": 157079632679489661923,
+    "r": 0
+  },
+  "delta_test_s4/s1_miss_pct": {
+    "v": 434858597459318875,
+    "d": 10450703414486282,
+    "r": 0
+  },
+  "delta_test_s4/s1_value": {
+    "v": 6577461950701987,
+    "d": 20901406828972564,
+    "r": 0
+  },
+  "delta_test_s5/s3_miss_pct": {
+    "v": -107464925228142530,
+    "d": 1329979628293373,
+    "r": 0
+  },
+  "delta_test_s5/s3_value": {
+    "v": 283700417791053,
+    "d": 6649898141466865,
+    "r": 0
+  },
+  "delta_test_beta_over_pi_miss_pct": {
+    "v": 1963495408493620557700,
+    "d": 157079632679489661923,
+    "r": 0
+  },
+  "delta_test_beta_over_pi_value": {
+    "v": 39269908169872415000,
+    "d": 157079632679489661923,
+    "r": 0
+  },
+  "delta_test_1_over_ceiling_minus_1_miss_pct": {
+    "v": -10,
+    "d": 1,
+    "r": 0
+  },
+  "delta_test_1_over_ceiling_minus_1_value": {
+    "v": 1,
+    "d": 5,
+    "r": 0
+  }
+}

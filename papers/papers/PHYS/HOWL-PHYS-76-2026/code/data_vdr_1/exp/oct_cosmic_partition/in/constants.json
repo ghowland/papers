@@ -1,0 +1,19 @@
+{
+  "data": {
+    "dimension": {"v": 3, "d": 1, "r": 0},
+    "omega_dm_planck": {"v": 264, "d": 1000, "r": 0},
+    "omega_dm_unc": {"v": 6, "d": 1000, "r": 0},
+    "omega_b_planck": {"v": 493, "d": 10000, "r": 0},
+    "omega_b_unc": {"v": 6, "d": 10000, "r": 0},
+    "omega_lambda_planck": {"v": 689, "d": 1000, "r": 0},
+    "omega_lambda_unc": {"v": 4, "d": 1000, "r": 0},
+    "integer_13": {"v": 13, "d": 1, "r": 0},
+    "integer_22": {"v": 22, "d": 1, "r": 0},
+    "integer_251": {"v": 251, "d": 1, "r": 0},
+    "integer_264": {"v": 264, "d": 1, "r": 0}
+  },
+  "import": {
+    "pi_num": {"exp": "codata", "type": "out", "name": "pi_num"},
+    "beta": {"exp": "codata", "type": "out", "name": "beta"}
+  }
+}

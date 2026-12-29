@@ -1,0 +1,13 @@
+{
+  "data": {},
+  "import": {
+    "delta_beta_h_1s2s": {"exp": "gauge_decomposition", "type": "out", "name": "delta_beta_h_1s2s"},
+    "delta_beta_sr": {"exp": "gauge_decomposition", "type": "out", "name": "delta_beta_sr"},
+    "delta_beta_cs": {"exp": "nuclear_gauge_fractions", "type": "out", "name": "delta_beta_cs"},
+    "delta_beta_th229": {"exp": "nuclear_gauge_fractions", "type": "out", "name": "delta_beta_th229"},
+    "kappa_max": {"exp": "eep_violation_check", "type": "out", "name": "kappa_max"},
+    "best_constraint_pair": {"exp": "eep_violation_check", "type": "out", "name": "best_constraint_pair"},
+    "gpa_delta_phi_c2": {"exp": "eep_violation_check", "type": "in_file", "file": "eep_limits.json", "name": "gpa_delta_phi_c2"},
+    "skytree_delta_phi_c2": {"exp": "eep_violation_check", "type": "in_file", "file": "eep_limits.json", "name": "skytree_delta_phi_c2"}
+  }
+}
