@@ -173,7 +173,105 @@ A massive particle in motion splits its advance: some goes lateral (spatial velo
 
 The equation v_lat² + v_hier² = 1 is Einstein's energy-momentum relation E² = p² + m² divided by E². Special relativity emerges from the substrate's update rule.
 
-### 0.10 — What This Book Does
+### 0.10 — What the Fine-Structure Constant Actually Is
+
+The fine-structure constant α ≈ 1/137 appears in every electromagnetic calculation in physics. It sets the strength of the interaction between charged particles and photons. For a century, no framework has explained why it has the value it has. Richard Feynman called it "one of the greatest damn mysteries of physics."
+
+In PCTRM, the mystery dissolves. The fine-structure constant is not a free parameter. It is a ratio of geometric quantities that the substrate forces into existence.
+
+Here is what α measures, stated mechanically:
+
+**α is the fraction of the tangle budget that a single U(1) channel consumes, raised to the power that accounts for the probe's dimensionality, corrected for the fraction of the coupling geometry that the probe can see.**
+
+Each piece of that sentence has a specific origin:
+
+**The tangle budget.** Every cell has a bilateral tangle budget of 1. This is the CKW bound. No cell can exceed it.
+
+**The U(1) channel cost.** A U(1) electromagnetic channel consumes sin²(π/8) = 0.14645 of the budget. This cost comes from the channel cost function sin²(Nπ/8) evaluated at N = 1. The function itself comes from the L1 circumference of 8 dividing the full angle into 8 equal steps.
+
+**The ceiling.** The maximum number of simultaneous gauge channels is floor(1/sin²(π/8)) = 6. This determines the gauge group through the unique three-part partition {3,2,1}.
+
+**The tree-level coupling.** The tree-level inverse fine-structure constant is:
+
+1/α_tree = N_max / sin⁴(π/8) = 3 / sin⁴(π/8) = 139.882
+
+The sin⁴ (fourth power) arises because electromagnetic coupling is a charge-squared interaction measured by a charge-squared probe. Each factor of sin² represents one passage through the L1/L2 metric boundary — one for the source charge, one for the probe charge. Two factors of the channel cost, squared: sin⁴.
+
+The factor of 3 in the numerator is N_max, the largest gauge index carried by matter. It counts the number of independent rotation planes available for the coupling to distribute across.
+
+**The 48/49 correction.** The photon resolves D = 2 spatial dimensions. The electromagnetic coupling has two geometric components: a spherical (circular, in-plane) component and a toroidal (out-of-plane wrap) component. The D = 2 photon can encode the spherical component but cannot trace the toroidal wrap. The invisible fraction is 1/(C+1)² = 1/49, where C+1 = 7 counts the six gauge channel types plus one hierarchy channel type. The visible fraction is 48/49.
+
+**The corrected coupling.**
+
+1/α = 139.882 × 48/49 = 137.028
+
+CODATA measures 137.036. The miss is 0.006%.
+
+So α is not a mysterious number. It is a machine ratio. It tells you: of the total tangle budget available to a cell, how much does a single electromagnetic channel consume, as seen by a probe that can only resolve two spatial dimensions and therefore misses the toroidal fraction of the coupling geometry? The answer is 1/137.028.
+
+The reason α is close to 1/137 and not 1/10 or 1/1000 is that the L1 circumference is 8 (not 6 or 12), the ceiling is 6 (not 4 or 8), the unique partition is {3,2,1} (not {2,1} or {4,2,1}), the photon resolves D = 2 (not D = 3), and the toroidal invisibility fraction is 1/49 (not 1/25 or 1/64). Each of these numbers is forced by the substrate geometry. None can be adjusted.
+
+### 0.11 — The Solved Mysteries
+
+The Standard Model contains approximately 25 quantities that must be measured and inserted by hand. It also contains structural features that it uses but does not explain. These are the "mysteries" of fundamental physics. In PCTRM, each one has a mechanical answer.
+
+**Why are there three spatial dimensions?**
+
+In the Standard Model, D = 3 is an input. In PCTRM, it is derived. The gauge group requires N_max = 3 (the largest gauge index carried by matter). The relationship C(D,2) = N_max has exactly one positive integer solution: D = 3. This is proven by exhaustion over D = 1, 2, 3, 4. Only D = 3 supports a composite observer that can measure the gauge group that produced it. It is a self-consistency fixed point.
+
+**Why are there exactly three generations of fermions?**
+
+The three generations correspond to the three parts of the partition {3,2,1}. Each part defines a hierarchy boundary with a topology-specific modulus. The three charged leptons (electron, muon, tau) occupy these three boundaries, and their mass ratios are determined by the Koide relation K = 2/3, which follows from D = 3. Three generations is not a coincidence — it is the partition count.
+
+**Why does only the weak force violate parity?**
+
+Parity violation correlates with non-integer per-particle dimensionality. The gauge index N = 2 (SU(2)) is the only non-triangular number in the partition {3,2,1}. Non-triangular N produces non-integer D through the quadratic C(D,2) = N_max. The fractional dimension creates an asymmetry between left-handed and right-handed configurations that the integer-dimension gauge groups (U(1) at D = 2, SU(3) at D = 3) do not have. Parity violation is a geometric consequence of the number 2 not being triangular.
+
+**Why is gravity so much weaker than the other forces?**
+
+This is the hierarchy problem. In the Standard Model, the ratio of the gravitational coupling to the electromagnetic coupling is approximately 10⁻³⁶, and no explanation is offered. In PCTRM, gravity is not a gauge force. The three gauge forces consume tangle budget from a cell's bilateral allocation. Gravity operates through the parent-child hierarchy drain — a completely different mechanism that does not use tangle. It is weak because it is a residual effect of the hierarchical nesting of solitons across many orders of magnitude in scale. The ratio 10⁻³⁶ reflects the number of hierarchy levels between the Planck scale and the macroscopic scale, not a fine-tuning problem.
+
+**Why is the strong CP angle zero?**
+
+The strong CP parameter θ_QCD has been measured to be less than 10⁻¹⁰. The Standard Model provides no reason for it to be zero, leading to the "strong CP problem" and the postulation of the axion. In PCTRM, θ_QCD = 0 is forced by the substrate's ground state symmetry. The DAG has no mechanism for introducing a CP-violating phase into the strong sector. The axion does not exist because it is not needed. PCTRM predicts the axion will never be found.
+
+**Why is the cosmological constant so small but nonzero?**
+
+In quantum field theory, the predicted vacuum energy density exceeds the observed value by approximately 10¹²⁰. This is called the worst prediction in physics. In PCTRM, the dark energy density Ω_Λ = (251 − 22π)/264 = 0.68896 follows from the substrate's total tangle budget minus the baryonic and dark matter allocations. It is a remainder, not a vacuum energy calculation. There is no 10¹²⁰ discrepancy because the calculation never involves summing zero-point modes to infinity. The substrate is discrete and finite at every scale.
+
+**What is dark matter?**
+
+The Standard Model says dark matter is an unknown particle. Decades of direct detection experiments have found nothing. In PCTRM, the dark matter density Ω_DM = π/12 = β/D is a structural effect of the toroidal flow geometry at cosmological scales. Dark matter is not a particle. It is the fraction of the substrate's tangle budget allocated to toroidal channel structure that does not emit photons because the photon (D = 2) cannot encode toroidal geometry. PCTRM predicts that dark matter particle searches will continue to return null results.
+
+**What is dark energy?**
+
+Dark energy is the remainder of the tangle budget after baryonic and dark matter allocations. Ω_Λ = (251 − 22π)/264. It is not a new field, not a cosmological constant inserted by hand, and not vacuum energy. It is an algebraic consequence of the budget summing to 1.
+
+**Why do the Hubble constant measurements disagree?**
+
+The local measurement (SH0ES: H₀ ≈ 73) and the cosmological measurement (Planck: H₀ ≈ 67) differ by approximately 9%. This "Hubble tension" has no explanation in the Standard Model. In PCTRM, the two methods probe different hierarchy levels with different local Planck scales. The transit-counting correction between hierarchy levels is 12/11 = 1.091. The ratio 73/67 = 1.090. The tension is not an error. It is a hierarchy effect.
+
+**Why is the proton stable?**
+
+Grand Unified Theories predict proton decay at rates that have been experimentally excluded. In PCTRM, the proton is stable because the gauge ceiling is saturated at 3 + 2 + 1 = 6. A leptoquark channel (which would mediate proton decay) would require a channel of index N = 4 or higher, which exceeds the ceiling. No such channel can exist. Proton stability is absolute, not approximate.
+
+**Why does the measurement problem exist in quantum mechanics?**
+
+The Standard Model has two dynamical rules: smooth unitary evolution (the Schrödinger equation) and discontinuous collapse (the measurement postulate). No explanation exists for when or why collapse occurs. In PCTRM, there is one dynamics: the per-tick update applied uniformly to every cell. Measurement is not a special event. It is the environmental channel-merger that occurs when a small system's channels merge with a large system's channels. The Born rule follows from round-trip metric closure and Gleason's theorem. The measurement problem does not exist because there is no second dynamics to explain.
+
+**Why is the speed of light the universal speed limit?**
+
+In the Standard Model, c is a postulate. In PCTRM, c = 1 cell per tick. The substrate updates once per tick. One update moves a pattern one cell. No mechanism exists for two cells in one tick. The speed limit is arithmetic, not physical law.
+
+**Why does E = mc²?**
+
+In the Standard Model, mass-energy equivalence is derived from special relativity, which is itself postulated. In PCTRM, every soliton moves at c through the DAG. A soliton at rest spends its entire per-tick budget on hierarchical pattern maintenance (v_hier = 1). The energy of that maintenance is the soliton's mass. E = mc² states that the energy of internal pattern maintenance equals the mass times the square of the update rate. It is an accounting identity of the per-tick budget.
+
+**Why do Bell inequalities hold?**
+
+Bell's theorem shows that no local hidden variable theory can reproduce quantum correlations. In PCTRM, the CKW tangle bound (total bilateral tangle ≤ 1) is a postulate of the framework. Bell inequalities are a direct consequence of this bound. The substrate is not a local hidden variable theory — it is a tangle-budget theory, and the budget constraint produces exactly the quantum correlations that Bell's theorem requires.
+
+### 0.12 — What This Book Does
 
 This book explains all of physics through the PCTRM framework. Every chapter builds on the previous chapters. Every derivation traces back to the five primitives and β = π/4. No prior knowledge of physics is assumed beyond basic algebra and geometry.
 
