@@ -223,6 +223,44 @@ So α is not a mysterious number. It is a machine ratio. It tells you: of the to
 
 The reason α is close to 1/137 and not 1/10 or 1/1000 is that the L1 circumference is 8 (not 6 or 12), the ceiling is 6 (not 4 or 8), the unique partition is {3,2,1} (not {2,1} or {4,2,1}), the photon resolves D = 2 (not D = 3), and the toroidal invisibility fraction is 1/49 (not 1/25 or 1/64). Each of these numbers is forced by the substrate geometry. None can be adjusted.
 
+## Why Every Number in the 1/α Derivation Is Physically Motivated
+
+The inverse fine-structure constant 1/α = 3/sin⁴(π/8) × 48/49 = 137.028 contains five numbers: 8, 3, 4 (the exponent), 48, and 49. Each one is forced by a physical constraint of the substrate. None is selected to match the output.
+
+### The 8
+
+The substrate computes in L1 (taxicab) arithmetic. Each hop decomposes into independent orthogonal components that sum linearly: |Δa| + |Δb| = 1. The L1 circumference of the unit circle is the integral ∫₀²π (|sinθ| + |cosθ|)dθ = 8. This is a proven result of the L1 metric applied to circular geometry. The number 8 is not chosen — it is computed. Under any other metric (L2, L∞, hexagonal, triangular), the circumference is different (6.283, 5.657, 6, 6), and every downstream quantity changes.
+
+### The sin²(π/8)
+
+The substrate's tangle budget (from the CKW inequality) is 1. Gauge channels are equally spaced around the L1 circumference of 8, placing each channel at angular position Nπ/8. The tangle consumed by one channel at gauge index N is the squared concurrence at that angle: sin²(Nπ/8). At the minimum gauge index N = 1, the cost is sin²(π/8) = (2−√2)/4. This is the minimum tangle any single gauge channel can consume. The function, the denominator 8, and the evaluation point N = 1 are all determined by the metric and the tangle bound.
+
+### The exponent 4
+
+A bilateral interaction in a directed acyclic graph with unique parents crosses two edges — one from each participant. Each edge crossing through the L1/L2 metric boundary costs sin²(π/8) in tangle. Two edge crossings cost sin²(π/8) × sin²(π/8) = sin⁴(π/8). The exponent 4 is 2 × 2: two edges, each contributing squared concurrence. The two edges are the irreducible structure of a bilateral interaction in a DAG. The squaring within each factor is the CKW definition of tangle as concurrence squared. Neither the edge count nor the squaring is adjustable.
+
+### The 3
+
+The channel ceiling is floor(1/sin²(π/8)) = floor(6.828) = 6. A unique-parent DAG has three irreducible structural features: edge crossing, edge orientation, and sibling structure. Three features require three gauge groups. The only partition of 6 into three distinct positive integers is {3, 2, 1}. The largest part is 3. This is N_max — the largest gauge index carried by baryonic matter. It equals the number of independent rotation planes C(D,2) = 3, the spatial dimension D = 3, and the number of axis-aligned cross-sections of the 3D L1 unit ball (the octahedron). The electromagnetic coupling distributes across these three independent rotation planes. The numerator 3 counts how many planes are available.
+
+### The 48/49
+
+The ceiling is 6 gauge channels. The substrate has one additional channel type that is not a gauge channel: the gravitational hierarchy drain. The total channel count is 6 + 1 = 7. The +1 is not arbitrary — gravity is the parent-child relationship of the DAG, and every cell in a DAG with unique parents has exactly one parent. The hierarchy channel is the structure of the graph itself. A bilateral electromagnetic interaction (which involves e², two edge crossings) loses the fraction that leaks into the hierarchy channel. The leak fraction per edge is 1/7. The leak fraction per bilateral interaction is (1/7)² = 1/49. The measured coupling is the total coupling minus the hierarchy leak: 1 − 1/49 = 48/49. The squaring matches the same edge-pair structure that produces sin⁴ — both arise from the bilateral (two-edge) nature of the interaction.
+
+### Why these numbers and no others
+
+Each number traces to a constraint that permits no alternative:
+
+- 8 is the L1 circumference. Proven by integration. No free parameter.
+- sin²(π/8) is the channel cost at minimum gauge index. Determined by the circumference and the CKW bound.
+- 4 (the exponent) is two edges times squared concurrence. Determined by DAG topology and the CKW tangle definition.
+- 3 is the unique N_max from the unique three-part partition of the ceiling. Determined by the ceiling, the DAG feature count, and the self-consistency condition V = 2D = ceiling.
+- 48/49 is the bilateral leak correction from 7 total channel types. Determined by the ceiling plus the unique-parent hierarchy.
+
+Change any one constraint and the output changes by tens of percent. Set the circumference to 6 (hexagonal): ceiling becomes 4, no three-part partition exists, the gauge group fails. Set the exponent to 2 (one edge instead of two): 1/α_tree = 3/sin²(π/8) = 20.5, off by 85%. Set N_max to 2: 1/α_tree = 2/sin⁴(π/8) = 93.3, off by 32%. Remove the hierarchy channel (use 6 instead of 7): correction becomes 35/36 instead of 48/49, and 1/α = 135.99, off by 0.76% — a larger miss than the actual derivation's 0.006%.
+
+The derivation is rigid. Every number is forced by the substrate's geometry and topology. The result 137.028 is what you get when you combine these constraints. The 0.006% residual from CODATA 137.036 is the gap between the structural (D-type) value and the full value including perturbative (K-type) corrections from the QED loop expansion.
+
 ### 0.11 — The Solved Mysteries
 
 The Standard Model contains approximately 25 quantities that must be measured and inserted by hand. It also contains structural features that it uses but does not explain. These are the "mysteries" of fundamental physics. In PCTRM, each one has a mechanical answer.
