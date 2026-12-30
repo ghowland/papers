@@ -1,0 +1,24 @@
+{
+  "data": {
+    "sin2_tw_pdg": {"v": 23122, "d": 100000, "r": 0}
+  },
+  "import": {
+    "cost_u1": {"exp": "codata", "type": "out", "name": "cost_u1"},
+    "cost_su2": {"exp": "codata", "type": "out", "name": "cost_su2"},
+    "cost_su3": {"exp": "codata", "type": "out", "name": "cost_su3"},
+    "correction_48_49": {"exp": "codata", "type": "out", "name": "correction_48_49"},
+    "ceiling": {"exp": "codata", "type": "out", "name": "ceiling"},
+    "ceiling_plus_one": {"exp": "codata", "type": "out", "name": "ceiling_plus_one"},
+    "koide_two_thirds": {"exp": "codata", "type": "out", "name": "koide_two_thirds"},
+    "sin4_pi8": {"exp": "codata", "type": "out", "name": "sin4_pi8"},
+    "pi_num": {"exp": "codata", "type": "out", "name": "pi_num"},
+    "alpha_inv_codata": {"exp": "codata", "type": "out", "name": "alpha_inv_codata"},
+    "mass_electron": {"exp": "codata", "type": "out", "name": "mass_electron"},
+    "mass_muon": {"exp": "codata", "type": "out", "name": "mass_muon"},
+    "mass_tau": {"exp": "codata", "type": "out", "name": "mass_tau"},
+    "partition_1": {"exp": "codata", "type": "out", "name": "partition_1"},
+    "partition_2": {"exp": "codata", "type": "out", "name": "partition_2"},
+    "partition_3": {"exp": "codata", "type": "out", "name": "partition_3"},
+    "sqrt2_num": {"exp": "codata", "type": "out", "name": "sqrt2_num"}
+  }
+}

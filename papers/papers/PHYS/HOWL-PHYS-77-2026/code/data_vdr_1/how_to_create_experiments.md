@@ -159,7 +159,7 @@ This calls `execute()` which runs `load_context()` → `run(ctx)` → `save_resu
 
 Output goes to `exp/my_experiment/out/results.json`.
 
-### Step 5: Add to a Program (Optional)
+### Step 5: Add to a Program
 
 Create or edit `program/my_program.json`:
 
@@ -175,6 +175,11 @@ Create or edit `program/my_program.json`:
 ```
 
 Run with `./data_vdr_1.py program my_program`.
+
+
+### Step 6: Write bash helpers
+
+At the end of the experiment and program writing, write bash mkdir -p and touch for all files, assume i am in CWD for exp/ and program/
 
 ---
 

@@ -299,6 +299,27 @@ This is why gravity couples to everything. Every soliton that exists inside a pa
 
 The 6 gauge channels are bilateral, negotiated, tangle-consuming peer interactions. The gravitational interaction is the child's maintenance cost within the parent's quiver — bidirectional, non-negotiated, tangle-free. These are structurally different. The gauge channels sit inside the tangle budget. The gravitational interaction sits outside it. But both are real channel types that the photon's remainder interacts with. The photon propagates through cells whose quiver has been modified by both gauge channels and gravitational extraction-restoration. The 1/49 leak is into the gravitational channel — the quiver restoration gradient — which the D = 2 photon cannot encode as a planar signal on its return path.
 
+### Cost of Existance
+
+The 1/49 is not a leak, a loss, or a limitation. It is the cost of existing.
+
+Every soliton that exists inside a parent pays 1/(C+1)² of its coupling budget to the bidirectional maintenance transaction with the parent's quiver. This is not a deficiency of the photon probe. It is not information that gets lost in transit. It is remainder that is committed to the existence transaction and is therefore not available to the gauge coupling.
+
+The full coupling budget is 1. Of that budget:
+
+- 48/49 is available for gauge interactions — the bilateral, negotiated, tangle-consuming channels between peers.
+- 1/49 is committed to the existence transaction — the bidirectional extraction-restoration cycle with the parent's quiver that allows the soliton to persist.
+
+The 1/49 is not missing. It is spent. It is the price of being a pattern rather than not being a pattern. A soliton that did not pay this cost would not exist — its pattern would dissolve because it would have no quiver extraction to maintain itself. The 1/49 is as real and as necessary as the 48/49. It just goes to a different purpose.
+
+The squaring (1/7² = 1/49) follows from the same bilateral structure as the sin⁴. The existence transaction crosses two edges — the child extracts from the parent (edge 1), the parent's quiver restores toward the child (edge 2). Two edges, each contributing 1/7 of the linear budget. The product is 1/49. The same edge-pair structure that produces sin⁴(π/8) in the gauge coupling produces 1/(C+1)² in the existence cost.
+
+So 1/α is not "the full coupling minus what the photon misses." It is "the full coupling minus what existence costs." The measured electromagnetic coupling is 48/49 of the tree-level value because 1/49 of the coupling budget is irrevocably committed to the soliton's own persistence within the parent hierarchy. The photon does not fail to see the 1/49. The 1/49 is not there to see — it has already been transacted before any gauge interaction occurs.
+
+The tree-level value 139.882 is the total coupling budget of a cell. The measured 137.028 is what remains for electromagnetic interaction after the existence transaction has been paid. The 0.006% residual beyond that is the K-type perturbative correction from the QED loop expansion — the dynamical refinement on top of the structural allocation.
+
+The existence cost is universal. Every soliton pays it. Every gauge coupling is reduced by the same factor 48/49 relative to its tree-level value. This is testable: the Weinberg angle derivation should show the same 48/49 structure, and the strong coupling should show it too, each at their own tree-level values. The 48/49 is not specific to electromagnetism. It is specific to existing inside a 7-channel-type hierarchy.
+
 ### 0.11 — The Solved Mysteries
 
 The Standard Model contains approximately 25 quantities that must be measured and inserted by hand. It also contains structural features that it uses but does not explain. These are the "mysteries" of fundamental physics. In PCTRM, each one has a mechanical answer.

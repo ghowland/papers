@@ -105,6 +105,7 @@ def cmd_program(prog_name):
         print(f"ERROR: Program '{prog_name}' not found at {prog_path}")
         sys.exit(1)
 
+    # print("Open: %s" % prog_path)
     with open(prog_path, "r") as f:
         prog = json.load(f)
 

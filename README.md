@@ -292,6 +292,7 @@
 | **[HOWL-PHYS-74-2026](papers/papers/PHYS/HOWL-PHYS-74-2026/manuscript.md)** | **The Alpha-Koide Chain from D = 3** | End-to-End Verification of 1/α = 137.028 and Lepton Mass Ratios from the PCTRM Channel Ceiling. |
 | **[HOWL-PHYS-75-2026](papers/papers/PHYS/HOWL-PHYS-75-2026/manuscript.md)** | **The Planck Cell-Tick Remainder Model: December 2026 Status** | Zero-Input Specification, the Alpha-Koide Chain, and Complete Test Programme. |
 | **[HOWL-PHYS-76-2026](papers/papers/PHYS/HOWL-PHYS-76-2026/manuscript.md)** | **Gauge-Sector Splitting in Gravitational Redshift** | A Zero-Free-Parameter Connection Between the Standard Model and Gravity from the PCTRM Substrate. |
+| **[HOWL-PHYS-77-2026](papers/papers/PHYS/HOWL-PHYS-77-2026/manuscript.md)** | **The Existence Cost: Universal Gauge Budget Reduction and the Koide-Gauge Reciprocal Identity** | 48/49 as the Transaction Cost of Existing, and K × Total Gauge Cost = 1 from D = 3. |
 
 ---
 

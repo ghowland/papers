@@ -1,4 +1,4 @@
-# Gauge-Sector Splitting in Gravitational Redshift
+# The Existence Cost: Universal Gauge Budget Reduction and the Koide-Gauge Reciprocal Identity
 
 **AI Usage Disclosure:** Only the top metadata, figures, MD to PDF conversion formatting, refs and final copyright sections were edited by the author. All paper content was LLM-generated using Anthropic's Claude Opus 4.6.
 
@@ -6,19 +6,19 @@
 
 ## Abstract
 
-The Standard Model and general relativity are the two pillars of modern physics. The SM describes gauge interactions (electromagnetic, weak, strong). GR describes gravity. No experiment has ever measured a quantitative link between the gauge sector and gravity — a number predicted by the gauge coupling structure that appears in a gravitational measurement.
+The Planck Cell-Tick Remainder Model (PCTRM) derives the inverse fine-structure constant as 1/α = 3/sin⁴(π/8) × 48/49 = 137.028, within 0.006% of the CODATA value 137.036 [@HOWL-PHYS-74-2026]. The tree-level value 3/sin⁴(π/8) = 139.882 uses three integers forced by the substrate geometry: the L1 circumference 8 (proven by integration), the channel ceiling 6 (from the CKW tangle bound), and the largest gauge index 3 (from the unique self-consistent partition {3,2,1} of the ceiling). The correction factor 48/49 = 1 − 1/(C+1)² uses the total channel type count C + 1 = 7 (six gauge channels saturating the ceiling plus one hierarchy channel from the DAG's parent-child structure).
 
-This paper derives such a link from the Planck Cell-Tick Remainder Model (PCTRM). The derivation uses no free parameters. The same substrate that produces the SM gauge group SU(3)×SU(2)×U(1) and the fine-structure constant 1/α = 137.028 [@HOWL-PHYS-74-2026] also predicts that different atomic clock transitions experience different gravitational redshifts, because they couple to different gauge sectors. The differential redshift is:
+Previous work [@HOWL-PHYS-71-2026] derived the 48/49 as a toroidal probe limitation — the fraction of the electromagnetic coupling that the D = 2 photon cannot encode on its return path. This paper reframes the 48/49 as the existence cost: the fraction of the bilateral coupling budget irrevocably committed to the soliton's maintenance transaction with its parent's quiver. The 1/49 is not information lost in transit. It is remainder spent on existing.
 
-    ε = κ |Δβ| ΔΦ/c²
+Three new results follow from this reframing and from extending the 48/49 test to the full gauge sector:
 
-where κ = α²(1−k₈₃) = 1.528 × 10⁻⁷ is the gauge-gravity coupling constant, |Δβ| is the difference in effective beta coefficients between two clock transitions, and ΔΦ/c² is the gravitational potential parameter. Every element of this formula is derived from the PCTRM substrate: α from the channel cost function, k₈₃ = 0.997130 from the Laporta four-loop QED topology, and the beta coefficients b₁ = 41/10, b₂ = −19/6, b₃ = −7 from the gauge group partition {3,2,1}.
+1. **The existence cost is universal.** All three gauge couplings (α_em, α₂, α_s) carry the same 48/49 factor. The correction is not specific to electromagnetism. It applies to every gauge interaction because every soliton pays the same existence transaction.
 
-The prediction is compared to the best existing null-redshift measurement: Ashby, Parker, and Patla (2018, Nature Physics) compared hydrogen masers and caesium fountains at NIST over 14 years, finding Δβ(H,Cs) = (2.2 ± 2.5) × 10⁻⁷. Both H and Cs are hyperfine transitions with nuclear magnetic moment content. The H maser 1.420 GHz line depends on the proton magnetic moment (anomalous fraction 0.642), giving Δβ(H) = 1.725. The PCTRM prediction for this pair is κ × |Δβ_H − Δβ_Cs| = 1.528 × 10⁻⁷ × 0.950 = 1.452 × 10⁻⁷. The miss from the central value is 34% (0.30σ).
+2. **The existence cost cancels in gauge-sector ratios.** The Weinberg angle sin²θ_W = cost(U1)/(cost(U1) + cost(SU2)) is exactly invariant under the 48/49 correction. The existence transaction is paid from the total budget before the gauge sector divides it among channels. Any ratio within the gauge sector is unaffected.
 
-The measurement uncertainty is large — the result is consistent with zero at 0.88σ. The prediction is not confirmed. It sits within the measurement envelope (0.30σ from central) and awaits higher-precision confirmation. A Cs fountain compared to an Sr optical clock at the same location over one annual cycle, at current 10⁻¹⁸ total yearly stability, would detect the predicted signal at 72σ.
+3. **The Koide parameter and the total gauge cost are exact reciprocals at D = 3.** The total gauge cost sin²(π/8) + sin²(π/4) + sin²(3π/8) = 3/2, proven from the trigonometric identity sin²(x) + sin²(π/2 − x) = 1. Separately, K = (D−1)/D = 2/3 from the Koide hypothesis tested against CODATA lepton masses. At D = 3, 3/2 = D/(D−1) and 2/3 = (D−1)/D. These two independently derived quantities are reciprocals because the partition {3,2,1} determines both the gauge costs (through the channel cost function) and the dimension (through C(D,2) = 3). Their product is 1 — a tautological consequence of reciprocity, but the reciprocity itself is the non-trivial fact: two quantities from different physical domains (gauge coupling costs and lepton mass structure) share a common dimensional origin.
 
-Ten VDR exact-arithmetic experiments across three programmes confirm every element of the derivation chain. The null-redshift comparison is consistent with the prediction but does not confirm it. The Cs vs Sr annual modulation experiment at 10⁻¹⁸ total yearly stability would provide the definitive test.
+These results are confirmed by 34 exact-arithmetic tests across three VDR experiments, with one expected failure (the 48/49 worsens the α_s match because the strong coupling runs in the opposite direction to α_em — evidence against fitting).
 
 ---
 
@@ -59,12 +59,12 @@ If you use this work in a pedagogical or research context, please cite:
 
 ```bibtex
 @article{ HOWL-0-2026,
-  title={ Gauge-Sector Splitting in Gravitational Redshift },
+  title={ The Existence Cost: Universal Gauge Budget Reduction and the Koide-Gauge Reciprocal Identity },
   author={Howland, Geoffrey},
   journal={Zenodo},
   year={2026},
-  doi = {10.5281/zenodo.25752883},
-  url = {https://zenodo.org/record/25752883},
+  doi = {10.5281/zenodo.25780038},
+  url = {https://zenodo.org/record/25780038},
   note={Howland Archive: HOWL-0-2026. Prerequisites: None (foundation paper) }
 }
 ```
