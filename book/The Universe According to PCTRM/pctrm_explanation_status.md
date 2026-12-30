@@ -261,6 +261,44 @@ Change any one constraint and the output changes by tens of percent. Set the cir
 
 The derivation is rigid. Every number is forced by the substrate's geometry and topology. The result 137.028 is what you get when you combine these constraints. The 0.006% residual from CODATA 137.036 is the gap between the structural (D-type) value and the full value including perturbative (K-type) corrections from the QED loop expansion.
 
+## Soliton Hierarchy and Gravity
+
+A soliton maintains its pattern by extracting from the quiver each tick. The quiver is the substrate's per-tick baseline activity. The quiver is not the soliton's property — it is the parent soliton's internal activity. The child exists inside the parent. The child's quiver is the parent's substrate.
+
+The process is bidirectional:
+
+**Child extracts from parent's quiver.** The child soliton needs remainder each tick to maintain its pattern (the Higgs tick-cost) and to advance its position. It gets this remainder from the quiver at its current cell. That quiver activity belongs to the parent — it is the parent soliton's internal baseline. The child is a pattern inside the parent, drawing on the parent's resources to persist.
+
+**Parent's quiver restores toward baseline.** The parent's quiver has a baseline — a natural equilibrium activity level at every cell. When the child extracts remainder from a cell, that cell's quiver is depleted below baseline. The parent's quiver activity at neighbouring cells acts to restore the depleted cell toward baseline. This restoration pulls remainder back toward where the child extracted it — which is where the child is.
+
+The combined effect: the child extracts from the parent's quiver to exist. The parent's quiver restoration pulls back toward the child. The child is drawn toward the parent's centre because the restoration gradient points inward — the parent's quiver baseline is densest at the parent's centre (where the most substrate activity occurs), so the restoration gradient always points toward the centre.
+
+This is not a drain. It is a maintenance cost. The child pays for its existence by consuming the parent's quiver, and the parent's quiver restoration creates the inward gradient that we measure as gravity. The child does not fall because it is pulled. The child falls because existing inside the parent costs quiver, and the quiver restoration creates a gradient that biases the child's direction vector toward the parent's centre.
+
+**Why this is bidirectional, not unilateral:**
+
+The child affects the parent: the child's extraction depletes the parent's quiver locally. The parent's quiver is different because the child is there. This is measurable — the gravitational field of the child (the depletion it causes in the parent's quiver) affects other children nearby. The Moon depletes Earth's quiver. The Sun depletes the galactic quiver. Each child modifies the parent's internal state by its presence.
+
+The parent affects the child: the quiver restoration gradient biases the child's direction vector. The child's trajectory curves toward the parent's centre. This is what we call gravitational acceleration.
+
+Both directions are real. Both are physical. Neither is primary. The interaction is: child needs parent's quiver to exist, parent's quiver responds to child's extraction, the response biases the child's motion. It is a coupled system, not a one-way drain.
+
+**Why this produces 1/r²:**
+
+The parent's quiver restoration spreads over the spherical surface area at distance r from the extraction point. The restoration intensity per unit area falls as 1/r². This is geometric — any isotropic restoration in 3D dilutes over 4πr². The force law is not imposed. It follows from the geometry of the restoration in D = 3.
+
+**Why this is different from a gauge force:**
+
+A gauge force is a bilateral channel between two peer solitons. Both peers contribute tangle from their CKW budget. The channel is negotiated — it requires both endpoints to allocate entanglement resources. It can be turned on or off. It has a gauge index and a cost.
+
+The gravitational interaction is not negotiated. The child does not choose to extract from the parent's quiver. It must extract to exist. The parent's quiver does not choose to restore. It restores because that is what the quiver does — it maintains baseline. No tangle is allocated. No channel is negotiated. No gauge index is assigned. The interaction arises from the child's existence inside the parent, not from a bilateral agreement between peers.
+
+This is why gravity couples to everything. Every soliton that exists inside a parent must extract from the parent's quiver. There is no opt-out. Charge is optional — not every soliton carries electromagnetic charge. Colour is optional — not every soliton carries colour charge. But quiver extraction is not optional. If you exist as a pattern, you extract. If you extract, the quiver restores. If the quiver restores, you experience gravity. The universality of gravity is the universality of existence.
+
+**How this connects to the +1 in C+1 = 7:**
+
+The 6 gauge channels are bilateral, negotiated, tangle-consuming peer interactions. The gravitational interaction is the child's maintenance cost within the parent's quiver — bidirectional, non-negotiated, tangle-free. These are structurally different. The gauge channels sit inside the tangle budget. The gravitational interaction sits outside it. But both are real channel types that the photon's remainder interacts with. The photon propagates through cells whose quiver has been modified by both gauge channels and gravitational extraction-restoration. The 1/49 leak is into the gravitational channel — the quiver restoration gradient — which the D = 2 photon cannot encode as a planar signal on its return path.
+
 ### 0.11 — The Solved Mysteries
 
 The Standard Model contains approximately 25 quantities that must be measured and inserted by hand. It also contains structural features that it uses but does not explain. These are the "mysteries" of fundamental physics. In PCTRM, each one has a mechanical answer.
