@@ -1,0 +1,11 @@
+{
+  "name": "PHYS-76b Viable Kappa Candidates with Laporta Moduli",
+  "description": "Test alpha^3, alpha^2*(1-k83), alpha^2*(1-k81) against EEP bounds and compute detection sigma for Th-229 and Cs clock pairs at three altitudes.",
+  "experiments": [
+    "codata",
+    "gauge_decomposition",
+    "nuclear_gauge_fractions",
+    "eep_violation_check",
+    "kappa_viable"
+  ]
+}

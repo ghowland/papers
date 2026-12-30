@@ -1,0 +1,21 @@
+{
+  "data": {
+    "ashby_h_cs_central": {"v": 22, "d": 100000000, "r": 0},
+    "ashby_h_cs_sigma": {"v": 25, "d": 100000000, "r": 0},
+    "syrte_rb_cs_central": {"v": 74, "d": 100000000, "r": 0},
+    "syrte_rb_cs_sigma": {"v": 65, "d": 100000000, "r": 0},
+    "solar_dphi_c2_amplitude": {"v": 33, "d": 100000000000, "r": 0}
+  },
+  "import": {
+    "alpha_inv_codata": {"exp": "codata", "type": "out", "name": "alpha_inv_codata"},
+    "k83_extracted": {"exp": "codata", "type": "out", "name": "k83_extracted"},
+    "k81_extracted": {"exp": "codata", "type": "out", "name": "k81_extracted"},
+    "delta_beta_h_1s2s": {"exp": "gauge_decomposition", "type": "out", "name": "delta_beta_h_1s2s"},
+    "delta_beta_sr": {"exp": "gauge_decomposition", "type": "out", "name": "delta_beta_sr"},
+    "delta_beta_cs": {"exp": "nuclear_gauge_fractions", "type": "out", "name": "delta_beta_cs"},
+    "delta_beta_th229": {"exp": "nuclear_gauge_fractions", "type": "out", "name": "delta_beta_th229"},
+    "b1_u1": {"exp": "gauge_decomposition", "type": "out", "name": "b1_u1"},
+    "b2_su2": {"exp": "gauge_decomposition", "type": "out", "name": "b2_su2"},
+    "b3_su3": {"exp": "gauge_decomposition", "type": "out", "name": "b3_su3"}
+  }
+}

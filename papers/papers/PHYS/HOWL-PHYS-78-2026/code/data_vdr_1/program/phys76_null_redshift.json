@@ -1,0 +1,10 @@
+{
+  "name": "PHYS-76c Null Redshift Test Against Published Data",
+  "description": "Compare PCTRM sector splitting kappa candidates against Ashby-Parker-Patla (2018) H vs Cs null redshift measurement. Test whether alpha^2*(1-k83) matches the central value.",
+  "experiments": [
+    "codata",
+    "gauge_decomposition",
+    "nuclear_gauge_fractions",
+    "null_redshift_codata"
+  ]
+}

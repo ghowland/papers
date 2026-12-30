@@ -1,0 +1,12 @@
+{
+  "data": {
+    "bandgap_si": {"v": 1120, "d": 1, "r": 0},
+    "bandgap_ge": {"v": 660, "d": 1, "r": 0},
+    "bandgap_gaas": {"v": 1424, "d": 1, "r": 0},
+    "bandgap_gan": {"v": 3400, "d": 1, "r": 0},
+    "bandgap_sic4h": {"v": 3260, "d": 1, "r": 0},
+    "bandgap_diamond": {"v": 5470, "d": 1, "r": 0},
+    "bandgap_inp": {"v": 1344, "d": 1, "r": 0}
+  }
+}
+

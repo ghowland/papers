@@ -1,0 +1,12 @@
+{
+  "data": {
+    "sin2_tw_pdg": {"v": 23122, "d": 100000, "r": 0}
+  },
+  "import": {
+    "cost_u1": {"exp": "codata", "type": "out", "name": "cost_u1"},
+    "cost_su2": {"exp": "codata", "type": "out", "name": "cost_su2"},
+    "correction_48_49": {"exp": "codata", "type": "out", "name": "correction_48_49"},
+    "ceiling": {"exp": "codata", "type": "out", "name": "ceiling"},
+    "ceiling_plus_one": {"exp": "codata", "type": "out", "name": "ceiling_plus_one"}
+  }
+}

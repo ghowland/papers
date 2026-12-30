@@ -1,0 +1,15 @@
+{
+  "data": {
+    "codata_alpha_inv": {"v": 137035999177, "d": 1000000000, "r": 0},
+    "a1_schwinger": {"v": 1, "d": 2, "r": 0}
+  },
+  "import": {
+    "pi_num": {"exp": "codata", "type": "out", "name": "pi_num"},
+    "beta": {"exp": "codata", "type": "out", "name": "beta"},
+    "sin2_pi8_num": {"exp": "codata", "type": "out", "name": "sin2_pi8_num"},
+    "ceiling": {"exp": "codata", "type": "out", "name": "ceiling"},
+    "ceiling_plus_one": {"exp": "codata", "type": "out", "name": "ceiling_plus_one"},
+    "R1_tree": {"exp": "alpha_chain_assembly", "type": "out", "name": "R1_tree"},
+    "R1_corrected": {"exp": "alpha_chain_assembly", "type": "out", "name": "R1_corrected"}
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "delta_beta_h_1s2s": {
+    "v": 41,
+    "d": 10,
+    "r": 0
+  },
+  "delta_beta_sr": {
+    "v": 41,
+    "d": 10,
+    "r": 0
+  },
+  "delta_beta_yb": {
+    "v": 41,
+    "d": 10,
+    "r": 0
+  },
+  "delta_beta_al": {
+    "v": 41,
+    "d": 10,
+    "r": 0
+  },
+  "delta_beta_cs": {
+    "v": 933819125981,
+    "d": 349105918075,
+    "r": 0
+  },
+  "delta_beta_th229": {
+    "v": -589,
+    "d": 100,
+    "r": 0
+  },
+  "diff_h_1s2s_vs_sr": {
+    "v": 0,
+    "d": 1,
+    "r": 0
+  },
+  "diff_h_1s2s_vs_yb": {
+    "v": 0,
+    "d": 1,
+    "r": 0
+  },
+  "diff_h_1s2s_vs_al": {
+    "v": 0,
+    "d": 1,
+    "r": 0
+  },
+  "diff_h_1s2s_vs_cs": {
+    "v": 995030276253,
+    "d": 698211836150,
+    "r": 0
+  },
+  "diff_h_1s2s_vs_th229": {
+    "v": 999,
+    "d": 100,
+    "r": 0
+  },
+  "diff_sr_vs_yb": {
+    "v": 0,
+    "d": 1,
+    "r": 0
+  },
+  "diff_sr_vs_al": {
+    "v": 0,
+    "d": 1,
+    "r": 0
+  },
+  "diff_sr_vs_cs": {
+    "v": 995030276253,
+    "d": 698211836150,
+    "r": 0
+  },
+  "diff_sr_vs_th229": {
+    "v": 999,
+    "d": 100,
+    "r": 0
+  },
+  "diff_yb_vs_al": {
+    "v": 0,
+    "d": 1,
+    "r": 0
+  },
+  "diff_yb_vs_cs": {
+    "v": 995030276253,
+    "d": 698211836150,
+    "r": 0
+  },
+  "diff_yb_vs_th229": {
+    "v": 999,
+    "d": 100,
+    "r": 0
+  },
+  "diff_al_vs_cs": {
+    "v": 995030276253,
+    "d": 698211836150,
+    "r": 0
+  },
+  "diff_al_vs_th229": {
+    "v": 999,
+    "d": 100,
+    "r": 0
+  },
+  "diff_cs_vs_th229": {
+    "v": 11960211933771,
+    "d": 1396423672300,
+    "r": 0
+  },
+  "total_pairs": {
+    "v": 15,
+    "d": 1,
+    "r": 0
+  },
+  "nonzero_pairs": {
+    "v": 9,
+    "d": 1,
+    "r": 0
+  },
+  "has_nonzero_pairs": "PASS",
+  "ratio_sr_cs_ref_th229": {
+    "v": 125678130507,
+    "d": 107749657061,
+    "r": 0
+  },
+  "ratio_h_cs_ref_th229": {
+    "v": 125678130507,
+    "d": 107749657061,
+    "r": 0
+  },
+  "largest_pair": "th229 vs electronic (all equal)",
+  "smallest_nonzero_pair": "cs vs electronic"
+}

@@ -1,0 +1,36 @@
+{
+  "vertex_count": {
+    "v": 6,
+    "d": 1,
+    "r": 0
+  },
+  "face_count": {
+    "v": 8,
+    "d": 1,
+    "r": 0
+  },
+  "edge_count": {
+    "v": 12,
+    "d": 1,
+    "r": 0
+  },
+  "euler": {
+    "v": 2,
+    "d": 1,
+    "r": 0
+  },
+  "vertex_eq_ceiling": "MATCH",
+  "face_eq_C_L1": "MATCH",
+  "edge_eq_2ceiling": "MATCH",
+  "euler_eq_2": "MATCH",
+  "vertex_plus_hierarchy": {
+    "v": 7,
+    "d": 1,
+    "r": 0
+  },
+  "hierarchy_squared": {
+    "v": 49,
+    "d": 1,
+    "r": 0
+  }
+}

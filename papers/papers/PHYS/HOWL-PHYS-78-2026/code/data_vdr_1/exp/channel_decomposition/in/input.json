@@ -1,0 +1,18 @@
+{
+  "data": {},
+  "import": {
+    "ceiling": {"exp": "codata", "type": "in", "name": "ceiling"},
+    "e_channel": {"exp": "codata", "type": "in", "name": "e_channel_num"},
+    "r_budget": {"exp": "codata", "type": "in", "name": "r_budget"},
+    "beta_squared": {"exp": "codata", "type": "in", "name": "beta_squared"},
+    "bandgap_si": {"exp": "codata", "type": "in", "name": "bandgap_si"},
+    "ea_si_p": {"exp": "codata", "type": "in", "name": "ea_si_p"},
+    "ea_si_as": {"exp": "codata", "type": "in", "name": "ea_si_as"},
+    "ea_si_sb": {"exp": "codata", "type": "in", "name": "ea_si_sb"},
+    "ea_si_bi": {"exp": "codata", "type": "in", "name": "ea_si_bi"},
+    "ea_si_b": {"exp": "codata", "type": "in", "name": "ea_si_b"},
+    "ea_si_al": {"exp": "codata", "type": "in", "name": "ea_si_al"},
+    "ea_si_ga": {"exp": "codata", "type": "in", "name": "ea_si_ga"},
+    "ea_si_in": {"exp": "codata", "type": "in", "name": "ea_si_in"}
+  }
+}

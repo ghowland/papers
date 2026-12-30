@@ -1,0 +1,10 @@
+{
+  "name": "Existence Cost (48/49) Universality",
+  "description": "Test whether the 48/49 existence cost applies universally to all gauge couplings. The Weinberg angle (a ratio) should be invariant. The absolute couplings (alpha_em, alpha_2, alpha_s) should each carry 48/49.",
+  "experiments": [
+    "codata",
+    "weinberg_existence_cost",
+    "strong_existence_cost",
+    "koide_gauge_unity"
+  ]
+}

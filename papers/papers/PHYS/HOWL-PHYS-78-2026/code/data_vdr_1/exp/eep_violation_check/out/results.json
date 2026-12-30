@@ -1,0 +1,68 @@
+{
+  "diff_h_1s2s_cs": {
+    "v": 995030276253,
+    "d": 698211836150,
+    "r": 0
+  },
+  "limit_h_1s2s_cs": {
+    "v": 2,
+    "d": 10000,
+    "r": 0
+  },
+  "kappa_bound_h_1s2s_cs": {
+    "v": 13964236723,
+    "d": 99503027625300,
+    "r": 0
+  },
+  "status_h_1s2s_cs": "CONSTRAINS",
+  "diff_sr_cs": {
+    "v": 995030276253,
+    "d": 698211836150,
+    "r": 0
+  },
+  "limit_sr_cs": {
+    "v": 1,
+    "d": 1000000,
+    "r": 0
+  },
+  "kappa_bound_sr_cs": {
+    "v": 13964236723,
+    "d": 19900605525060000,
+    "r": 0
+  },
+  "status_sr_cs": "CONSTRAINS",
+  "diff_yb_sr": {
+    "v": 0,
+    "d": 1,
+    "r": 0
+  },
+  "limit_yb_sr": {
+    "v": 5,
+    "d": 10000000,
+    "r": 0
+  },
+  "kappa_bound_yb_sr": {
+    "v": -1,
+    "d": 1,
+    "r": 0
+  },
+  "status_yb_sr": "SKIP (zero diff)",
+  "kappa_max": {
+    "v": 13964236723,
+    "d": 19900605525060000,
+    "r": 0
+  },
+  "best_constraint_pair": {
+    "v": 1,
+    "d": 1,
+    "r": 0
+  },
+  "best_pair_name": "sr vs cs",
+  "best_delta_beta": {
+    "v": 995030276253,
+    "d": 698211836150,
+    "r": 0
+  },
+  "has_constraint": "PASS",
+  "theory_survives": "PASS"
+}

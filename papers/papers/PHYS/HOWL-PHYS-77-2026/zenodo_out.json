@@ -63,10 +63,10 @@
     "imprint_publisher": "Zenodo",
     "communities": [
       {
-        "identifier": "howland-archive"
+        "identifier": "zenodo"
       },
       {
-        "identifier": "zenodo"
+        "identifier": "howland-archive"
       }
     ],
     "notes": "HOWL ARCHIVE PAPER - Registry ID: HOWL-0-2026.\n\nDependencies: HOWL Foundation Only.",
@@ -85,6 +85,15 @@
     "badge": "https://zenodo.org/badge/doi/.svg",
     "files": "https://zenodo.org/api/deposit/depositions/25780038/files",
     "bucket": "https://zenodo.org/api/files/f466985a-06a8-4e99-a665-2429971514c5",
+    "thumb250": "https://zenodo.org/record/25780038/thumb250",
+    "thumbs": {
+      "10": "https://zenodo.org/record/25780038/thumb10",
+      "50": "https://zenodo.org/record/25780038/thumb50",
+      "100": "https://zenodo.org/record/25780038/thumb100",
+      "250": "https://zenodo.org/record/25780038/thumb250",
+      "750": "https://zenodo.org/record/25780038/thumb750",
+      "1200": "https://zenodo.org/record/25780038/thumb1200"
+    },
     "latest_draft": "https://zenodo.org/api/deposit/depositions/25780038",
     "latest_draft_html": "https://zenodo.org/deposit/25780038",
     "publish": "https://zenodo.org/api/deposit/depositions/25780038/actions/publish",
@@ -94,7 +103,28 @@
   },
   "record_id": 25780038,
   "owner": 1539729,
-  "files": [],
+  "files": [
+    {
+      "id": "b6b961db-351a-4aa6-99f8-cdc6ed2bdbec",
+      "filename": "!manuscript.pdf",
+      "filesize": 85806,
+      "checksum": "d879c712715a4a7a08935143d19b43f6",
+      "links": {
+        "self": "https://zenodo.org/api/deposit/depositions/25780038/files/b6b961db-351a-4aa6-99f8-cdc6ed2bdbec",
+        "download": "https://zenodo.org/api/records/25780038/draft/files/!manuscript.pdf/content"
+      }
+    },
+    {
+      "id": "df7babb0-ca42-4b05-a341-056cbf632643",
+      "filename": "HOWL-PHYS-77-2026.zip",
+      "filesize": 1674033,
+      "checksum": "74b93b57c85c294efeb56a8afd419fd7",
+      "links": {
+        "self": "https://zenodo.org/api/deposit/depositions/25780038/files/df7babb0-ca42-4b05-a341-056cbf632643",
+        "download": "https://zenodo.org/api/records/25780038/draft/files/HOWL-PHYS-77-2026.zip/content"
+      }
+    }
+  ],
   "state": "unsubmitted",
   "submitted": false
 }

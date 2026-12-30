@@ -1,0 +1,13 @@
+{
+  "data": {},
+  "import": {
+    "alpha_inv_codata": {"exp": "codata", "type": "out", "name": "alpha_inv_codata"},
+    "sin2_pi8_num": {"exp": "codata", "type": "out", "name": "sin2_pi8_num"},
+    "sin4_pi8": {"exp": "codata", "type": "out", "name": "sin4_pi8"},
+    "beta": {"exp": "codata", "type": "out", "name": "beta"},
+    "ceiling": {"exp": "codata", "type": "out", "name": "ceiling"},
+    "pi_num": {"exp": "codata", "type": "out", "name": "pi_num"},
+    "kappa_max": {"exp": "eep_violation_check", "type": "out", "name": "kappa_max"},
+    "best_delta_beta": {"exp": "eep_violation_check", "type": "out", "name": "best_delta_beta"}
+  }
+}

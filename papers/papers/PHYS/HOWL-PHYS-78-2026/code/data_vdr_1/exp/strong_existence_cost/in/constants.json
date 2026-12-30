@@ -1,0 +1,17 @@
+{
+  "data": {
+    "alpha_s_mz_pdg": {"v": 1179, "d": 10000, "r": 0},
+    "mass_z_gev": {"v": 911876, "d": 10000, "r": 0}
+  },
+  "import": {
+    "cost_su3": {"exp": "codata", "type": "out", "name": "cost_su3"},
+    "cost_u1": {"exp": "codata", "type": "out", "name": "cost_u1"},
+    "cost_su2": {"exp": "codata", "type": "out", "name": "cost_su2"},
+    "correction_48_49": {"exp": "codata", "type": "out", "name": "correction_48_49"},
+    "ceiling": {"exp": "codata", "type": "out", "name": "ceiling"},
+    "ceiling_plus_one": {"exp": "codata", "type": "out", "name": "ceiling_plus_one"},
+    "sin4_pi8": {"exp": "codata", "type": "out", "name": "sin4_pi8"},
+    "pi_num": {"exp": "codata", "type": "out", "name": "pi_num"},
+    "alpha_inv_codata": {"exp": "codata", "type": "out", "name": "alpha_inv_codata"}
+  }
+}
