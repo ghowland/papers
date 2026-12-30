@@ -18,6 +18,11 @@ import json
 import importlib.util
 from pathlib import Path
 
+try:
+    sys.set_int_max_str_digits(1000000)
+except Exception:
+    pass
+
 
 ROOT = Path(__file__).parent
 EXP_DIR = ROOT / "exp"
